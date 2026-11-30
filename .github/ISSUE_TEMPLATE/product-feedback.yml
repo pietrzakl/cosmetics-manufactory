@@ -1,0 +1,21 @@
+name: Informacja zwrotna
+description: ID partii, obserwacja i data
+title: "[product-feedback] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: ID partii, obserwacja i data
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

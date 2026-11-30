@@ -1,0 +1,21 @@
+name: Obserwacja stabilności
+description: Partia, warunki, data i obserwacje
+title: "[stability] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Partia, warunki, data i obserwacje
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

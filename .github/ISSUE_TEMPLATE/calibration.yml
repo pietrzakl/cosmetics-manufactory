@@ -1,0 +1,21 @@
+name: Kontrola sprzętu
+description: ID sprzętu, metoda i kryterium
+title: "[calibration] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: ID sprzętu, metoda i kryterium
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

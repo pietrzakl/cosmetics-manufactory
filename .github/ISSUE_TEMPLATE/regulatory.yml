@@ -1,0 +1,21 @@
+name: Zadanie regulacyjne
+description: Pytanie, źródło, termin
+title: "[regulatory] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Pytanie, źródło, termin
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

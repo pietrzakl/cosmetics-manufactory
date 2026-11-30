@@ -1,0 +1,21 @@
+name: Usprawnienie
+description: Problem, propozycja, kryterium sukcesu
+title: "[improvement] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Problem, propozycja, kryterium sukcesu
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

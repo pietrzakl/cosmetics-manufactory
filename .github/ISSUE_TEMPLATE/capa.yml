@@ -1,0 +1,21 @@
+name: CAPA
+description: Przyczyna, działanie, termin i weryfikacja
+title: "[capa] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Przyczyna, działanie, termin i weryfikacja
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

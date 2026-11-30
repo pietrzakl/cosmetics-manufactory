@@ -1,0 +1,21 @@
+name: Eksperyment
+description: Hipoteza, kontrola, zmienne, kryterium wyniku
+title: "[experiment] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Hipoteza, kontrola, zmienne, kryterium wyniku
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

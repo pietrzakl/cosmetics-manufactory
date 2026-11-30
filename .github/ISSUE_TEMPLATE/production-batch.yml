@@ -1,0 +1,21 @@
+name: Partia produkcyjna
+description: ID produktu, wersja receptury, planowana data i ilość
+title: "[production-batch] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: ID produktu, wersja receptury, planowana data i ilość
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

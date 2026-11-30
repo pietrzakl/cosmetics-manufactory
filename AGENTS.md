@@ -1,0 +1,2 @@
+# Zasady dla agentów
+Nie wymyślaj receptur, pomiarów, numerów partii ani dowodów. Nie deklaruj zgodności GMP ani bezpieczeństwa. Brak danych oznacz null. Nie publikuj danych prywatnych. Zachowuj historię receptur; zmiany przez PR. Dokumentacja po polsku, identyfikatory i klucze po angielsku. Uruchom walidację przed zmianą statusu. Tryb HOBBY_ONLY nie pozwala na komercyjne udostępnianie.

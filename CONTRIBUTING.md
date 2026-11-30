@@ -1,0 +1,2 @@
+# Konwencje
+Katalogi kebab-case; identyfikatory SOAP, COND, SHAM, CREAM, BATH + trzy cyfry; RM-0001, EQ-001, FAC-001, SOP-001, TM-001; EXP/DEV/CAPA-YYYY-NNN. Partia PRODUCT-YYYY-NNN. Receptura SemVer: major zmiana zasadnicza, minor zmiana składu/procesu, patch korekta dokumentacji bez zmiany procesu. Nie nadpisuj użytej receptury. Issues planują pracę, pliki przechowują dowody. Jednostki g, °C, min; daty ISO 8601. PR opisuje wpływ na bezpieczeństwo i dokumentację.

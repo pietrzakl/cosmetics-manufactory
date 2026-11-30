@@ -1,0 +1,21 @@
+name: Surowiec
+description: Nazwa, dostawca, dokumentacja
+title: "[raw-material] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Nazwa, dostawca, dokumentacja
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

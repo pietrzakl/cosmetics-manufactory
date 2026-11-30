@@ -1,0 +1,21 @@
+name: Odchylenie
+description: Partia, opis, zabezpieczenie i wpływ
+title: "[quality-deviation] "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Szczegóły
+      description: Partia, opis, zabezpieczenie i wpływ
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowody i powiązane pliki
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kryteria zakończenia
+    validations:
+      required: true

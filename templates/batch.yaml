@@ -1,0 +1,11 @@
+batch_id: null
+product_id: null
+recipe_version: null
+status: PLANNED
+manufactured_on: null
+materials: [] # material_id, lot_id, actual_g
+parameters: []
+clearance_before: null
+clearance_after: null
+qc: []
+deviations: []

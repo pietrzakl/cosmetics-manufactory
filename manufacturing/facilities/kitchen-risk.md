@@ -1,0 +1,3 @@
+# Koncepcja kuchnia + gabinet
+Status: propozycja, niezatwierdzona przez PSSE.
+Dedykowany blat, separacja czasowa, woda, wentylacja, brak domowników i zwierząt. Ryzyka: żywność, wspólny zlew, rozpryski ługu, świeża masa, kurz podczas dojrzewania. Kontrole: line clearance przed i po, dedykowany sprzęt, kuweta, zamykane magazynowanie NaOH, oznakowane strefy. Ocenić skuteczność i stanowisko PSSE przed inwestycją.

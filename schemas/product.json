@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "pattern": "^(SOAP|COND|SHAM|CREAM|BATH)-[0-9]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "regulatory_status": {
+      "enum": [
+        "HOBBY_ONLY",
+        "ASSESSMENT_PENDING",
+        "COMPLIANCE_VERIFIED",
+        "MARKET_READY"
+      ]
+    }
+  },
+  "required": [
+    "product_id",
+    "name",
+    "regulatory_status"
+  ],
+  "additionalProperties": true
+}

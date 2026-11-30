@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^(SOAP|COND|SHAM|CREAM|BATH)-[0-9]{3}$"
+    },
+    "recipe_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "PLANNED",
+        "MANUFACTURED",
+        "MATURING",
+        "QC_PENDING",
+        "QC_PASSED",
+        "QUARANTINED",
+        "REJECTED"
+      ]
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "material_id",
+          "lot_id",
+          "actual_g"
+        ],
+        "properties": {
+          "material_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lot_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actual_g": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "batch_id",
+    "product_id",
+    "recipe_version",
+    "status",
+    "materials"
+  ],
+  "additionalProperties": true
+}

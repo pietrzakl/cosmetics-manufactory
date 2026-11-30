@@ -1,0 +1,2 @@
+# Metody
+TM-001: pH – protokół do opracowania osobno dla mydeł i emulsji (stężenie próbki, temperatura, kalibracja, powtórzenia). Nie stosować jednego progu dla wszystkich produktów. Wolne alkalia, mikrobiologia i stabilność: metody do ustalenia; badania zewnętrzne odroczone.

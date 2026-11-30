@@ -1,0 +1,6 @@
+product_id: null
+version: null
+status: DRAFT
+basis: total_formula
+ingredients: [] # material_id, percent
+process_ref: null

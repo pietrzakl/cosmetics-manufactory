@@ -1,0 +1,2 @@
+# Statusy
+Receptura: DRAFT → EXPERIMENTAL → VALIDATED → APPROVED (wewnętrznie). Partia: PLANNED → MANUFACTURED → MATURING (opcjonalnie) → QC_PENDING → QC_PASSED lub QUARANTINED; REJECTED po decyzji. Regulacyjny: HOBBY_ONLY → ASSESSMENT_PENDING → COMPLIANCE_VERIFIED → MARKET_READY. Ostatnie dwa wymagają udokumentowanej oceny przez kompetentne osoby i spełnienia wymagań prawnych; automatyzacja nie nadaje ich samodzielnie.
