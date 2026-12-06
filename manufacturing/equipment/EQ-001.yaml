@@ -1,0 +1,27 @@
+equipment_id: EQ-001
+name: "Waga precyzyjna"
+category: weighing
+model: CX-298
+manufacturer: null
+serial_number: null
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+purchase_date: null
+weighing_range_max_g: null
+readability_g: null
+accuracy_g: null
+certification_status: NONE_REPORTED
+accessories:
+  - name: "Odważnik do regulacji i kontroli wskazań"
+    nominal_mass_g: 50
+    accuracy_class: null
+    calibration_certificate: null
+  - name: "Pęseta"
+measurement_control:
+  procedure_ref: "quality/sop/SOP-007-calibration.md"
+  last_check_on: null
+  status: NOT_DOCUMENTED
+  acceptance_criteria: null
+regulatory_status: HOBBY_ONLY
+data_source: "user_report, equipment_photo"
+notes: "Model CX-298 i odważnik 50 g podane przez użytkownika. Brak certyfikacji według użytkownika. Zakres, działka odczytowa i rzeczywista dokładność niepotwierdzone. Odważnik dołączony do zestawu nie stanowi dowodu wzorcowania z zachowaniem spójności pomiarowej. Przed wykorzystaniem do udokumentowanej produkcji przeprowadzić i zapisać kontrolę wskazań zgodnie z SOP-007; kryteria dobrać do zastosowania."
