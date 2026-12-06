@@ -9,8 +9,8 @@ record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_ml: 100
 purchased_quantity_ml: 100
-quantity_ml: null
-quantity_accuracy: UNKNOWN
+quantity_ml: 100
+quantity_accuracy: ESTIMATED
 purchase_channel: Allegro
 allegro_offer_id: "18910703512"
-notes: "Użytkownik potwierdził zakup 100 ml 6.11.2026 za pośrednictwem Allegro. Zakupiona ilość nie jest potwierdzeniem aktualnej ilości; saldo, numer partii producenta i termin przydatności do ustalenia z opakowania. Nie przypisano rozchodu do wcześniejszych partii bez potwierdzenia. Dane zakupu według deklaracji użytkownika; prywatny widok zamówienia niezweryfikowany."
+notes: "Użytkownik potwierdził zakup 100 ml 6.11.2026 za pośrednictwem Allegro. Użytkownik potwierdził 2026-12-06 pozostałą zawartość 100% (szacunkowo 100 ml, bez ważenia). Oznaczenie numeru partii producenta nie jest już dostępne na opakowaniu; termin przydatności niepotwierdzony. Zachowano status LEGACY ze względu na brak identyfikowalności partii producenta, mimo lepszej dokumentacji zakupu i dostępności dokumentacji dostawcy (SDS i IFRA; ich zgodność z posiadaną partią niepotwierdzona). Nie przypisano rozchodu do wcześniejszych partii bez potwierdzenia. Dane zakupu według deklaracji użytkownika; prywatny widok zamówienia niezweryfikowany."
