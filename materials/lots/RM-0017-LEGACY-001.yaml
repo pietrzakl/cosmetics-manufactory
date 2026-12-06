@@ -1,0 +1,13 @@
+lot_id: RM-0017-LEGACY-001
+material_id: RM-0017
+supplier_lot: "250.04.26.1"
+received_on: null
+expires_on: "2028-03-31"
+expiry_precision: month
+expiry_type: best_before
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 100
+quantity_g: 20
+quantity_accuracy: ESTIMATED
+notes: "20% opakowania 100 g według użytkownika. Najlepiej zużyć przed końcem 03.2028."
