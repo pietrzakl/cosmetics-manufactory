@@ -1,0 +1,14 @@
+material_id: RM-0005
+name: "Mleczan sodu"
+inci: "Sodium Lactate"
+category: humectant
+grade: cosmetic
+grade_label: "gatunek I"
+cas: "867-56-1"
+ec: "212-762-3"
+supplier: Armadillo
+supplier_address: "ul. Kwiatowa 13, 32-040 Wrząsowice"
+active_matter_percent: null
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy surowca. Stężenie niepodane na etykiecie."
