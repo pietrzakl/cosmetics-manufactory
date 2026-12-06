@@ -6,6 +6,6 @@ expires_on: null
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 5000
-quantity_g: 4500
+quantity_g: 4320
 quantity_accuracy: ESTIMATED
-notes: "90% opakowania 5 kg według użytkownika. Numer partii i data trwałości niewidoczne na zdjęciu."
+notes: "90% opakowania 5 kg według użytkownika. Numer partii i data trwałości niewidoczne na zdjęciu. Rozchód 2026-12-06-001: 180 g; saldo przed 4500, po 4320 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu."
