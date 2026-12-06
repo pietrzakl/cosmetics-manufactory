@@ -1,0 +1,15 @@
+material_id: RM-0015
+name: "D-Pantenol"
+inci: "Panthenol, Aqua, Citric Acid"
+inci_label: "Panthenol, Water, Citric Acid"
+category: humectant_active
+grade: cosmetic
+brand: "Chmara Blend"
+supplier: "Zarzeccy Drogerie Sp. z o.o."
+supplier_role: distributor
+supplier_website: "https://sklep.zrobswojkosmetyk.pl"
+cas: ["81-13-0", "7732-18-5", "77-92-9"]
+active_matter_percent: null
+specification_ref: null
+data_source: product_label
+notes: "Roztwór D-pantenolu z wodą i kwasem cytrynowym. Stężenie pantenolu niepodane na etykiecie; wymaga potwierdzenia przed przeliczeniem dawki substancji aktywnej."
