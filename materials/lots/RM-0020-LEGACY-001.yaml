@@ -1,0 +1,13 @@
+lot_id: RM-0020-LEGACY-001
+material_id: RM-0020
+supplier_lot: "26-015634"
+received_on: null
+expires_on: "2028-06-30"
+expiry_precision: month
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 1000
+quantity_g: 900
+quantity_accuracy: ESTIMATED
+notes: "90% opakowania 1 kg według użytkownika. Data ważności na etykiecie: 06.2028; zapisano koniec miesiąca."
