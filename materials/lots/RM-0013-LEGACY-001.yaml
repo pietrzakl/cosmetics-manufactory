@@ -1,0 +1,13 @@
+lot_id: RM-0013-LEGACY-001
+material_id: RM-0013
+supplier_lot: null
+supplier_lot_partial: "LOT002..."
+received_on: null
+expires_on: null
+expiry_label_partial: "24.06.202?"
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 200
+quantity_ml: 80
+quantity_accuracy: ESTIMATED
+notes: "40% opakowania 200 ml według użytkownika. Naklejka z numerem partii i datą ważności wyblakła; odczyt częściowy, bez potwierdzenia pełnego numeru i roku. Nie przeliczano objętości na masę."
