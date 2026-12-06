@@ -16,15 +16,19 @@ additional_ingredients:
   - {material_id: RM-0002, name: "Woda różana", initial_range_g: [3, 9], notes: "Dodawać stopniowo tylko w razie potrzeby, zapisać rzeczywistą ilość."}
   - {material_id: null, name: "Aromat różany LEGACY", target_g: null, notes: "Sprawdzony w praktyce według użytkownika, lecz tożsamość i limit IFRA kat. 9 nieudokumentowane. Nie dodawać bez potwierdzenia przydatności i dozowania do produktów kąpielowych."}
 process:
-  - "W suchym naczyniu połączyć składniki proszkowe; ograniczyć pylenie SCI, stosować ochronę oczu i dróg oddechowych."
+  - "W suchym naczyniu połączyć składniki proszkowe; SCI odmierzać spokojnie, ograniczyć pylenie, stosować odpowiednią ochronę oczu i dróg oddechowych. Do sprawdzenia w kolejnej próbie: mniej pyląca postać SCI lub wstępne zwilżenie odważonego SCI częścią zaplanowanej fazy tłuszczowej w osobnym naczyniu, bez dodatkowej wody."
   - "Stopić masło shea i olej kokosowy, ostudzić do płynnej konsystencji, wymieszać z proszkami."
-  - "Wodę różaną rozpylać minimalnymi porcjami, szybko mieszać, przerwać po uzyskaniu konsystencji wilgotnego piasku."
+  - "Wodę różaną rozpylać bardzo powoli, porcjami około 1 g lub mniejszymi; dokładnie wymieszać i ocenić spoistość po każdej porcji. Zważyć rozpylacz przed i po. Przerwać po uzyskaniu konsystencji wilgotnego piasku; nie dążyć do zużycia całego planowanego zakresu."
   - "Uformować kule; suszyć 24–48 h w suchym miejscu, pakować dopiero po wysuszeniu."
 evaluation:
   - "Masa i liczba kul, czas suszenia, pękanie i pęcznienie"
   - "Musowanie, pienienie, osad pigmentu i film tłuszczowy"
   - "Kontrola pH w zadanym rozcieńczeniu i warunkach testu"
   - "Brak solubilizatora: ryzyko osadu i śliskiej wanny; po zwiększeniu shea do 50 g tłuszcze stanowią około 4,28% bazy. Przeprowadzić próbę dyspersji, osadu i pienienia przed użyciem."
+lessons_learned:
+  - "Partia 2026-12-06-001: silne pylenie SCI i ryzyko osiadania na wyposażeniu; prewencyjne czyszczenie otoczenia według SOP-002."
+  - "Partia 2026-12-06-001: ok. 30 ml wody różanej i obserwowane lekkie puchnięcie oraz przywieranie masy; nie przyjmować tej dawki jako celu kolejnej partii."
+  - "Wnioski dotyczą procesu; planowane gramatury bazy zachowano dla porównania. Zmiany wymagają kolejnej próby."
 pending:
   - "Zweryfikować gatunek i przydatność surowców, w tym kwasu cytrynowego i sody oraz miki do kąpieli."
   - "Zidentyfikować aromat i potwierdzić limit dozowania IFRA kat. 9."
