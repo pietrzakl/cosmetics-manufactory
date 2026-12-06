@@ -1,0 +1,13 @@
+material_id: RM-0025
+name: "Kwasek cytrynowy — Orisa"
+inci: "Citric Acid"
+category: ph_adjuster
+supplier: Orisa
+supplier_role: distributor
+ean: "5904413368533"
+grade: null
+specification_ref: null
+data_source: product_label
+possible_allergens: ["seler", "gorczyca", "orzechy", "sezam", "soja", "gluten"]
+storage: "Przechowywać w suchym i chłodnym miejscu."
+notes: "Oddzielny surowiec od RM-0023 z uwagi na dostawcę i deklarację możliwych alergenów. Nazwa dostawcy wsparta wyszukaniem kodu EAN; INCI przypisane na podstawie nazwy surowca. Czystość i postać hydratacyjna nieustalone."
