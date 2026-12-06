@@ -1,0 +1,14 @@
+material_id: RM-0022
+name: "Olej rycynowy tłoczony na zimno"
+inci: "Ricinus Communis Seed Oil"
+category: oil
+grade: cosmetic
+grade_label: "jakości farmaceutycznej"
+processing: cold_pressed
+brand: "Lavens Pure Nature"
+supplier: Lavens
+supplier_role: distributor
+supplier_website: "https://lavens.pl"
+specification_ref: null
+data_source: product_label
+notes: "Jakość farmaceutyczna deklarowana na etykiecie, bez potwierdzenia dokumentacją."
