@@ -1,0 +1,15 @@
+lot_id: RM-0034-LEGACY-001
+material_id: RM-0034
+supplier_lot: "19158"
+received_on: null
+manufactured_on: "2026-04"
+manufacture_date_precision: month
+expires_on: "2029-04-30"
+expiry_precision: month
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 500
+quantity_ml: 475
+quantity_accuracy: ESTIMATED
+notes: "95% opakowania 500 ml według użytkownika. Data produkcji 04.2026, data ważności 04.2029; dla ważności przyjęto koniec miesiąca. Nie przeliczano objętości na masę."
