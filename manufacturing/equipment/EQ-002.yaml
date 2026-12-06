@@ -1,0 +1,23 @@
+equipment_id: EQ-002
+name: "Termometr cyfrowy z sondą"
+category: temperature_measurement
+model: TP300
+manufacturer: "Yiwu Jijing E-commerce Co., Ltd"
+serial_number: "241001001"
+manufacturer_batch: "241001001"
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+purchase_date: null
+temperature_range_c: null
+readability_c: null
+accuracy_c: null
+ce_marking: true
+calibration_certificate: null
+measurement_control:
+  procedure_ref: "quality/sop/SOP-007-calibration.md"
+  last_check_on: null
+  status: NOT_DOCUMENTED
+  acceptance_criteria: null
+regulatory_status: HOBBY_ONLY
+data_source: equipment_photo
+notes: "Model, producent, numer seryjny i numer partii odczytane z obudowy. Numer seryjny identyczny z numerem partii według etykiety. Oznakowanie CE widoczne; nie stanowi dowodu wzorcowania. Zakres, rozdzielczość i dokładność niepotwierdzone. Przed udokumentowaną produkcją sprawdzić wskazania względem wiarygodnego termometru odniesienia w zakresie temperatur roboczych i zapisać wynik."
