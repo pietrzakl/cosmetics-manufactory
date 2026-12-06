@@ -8,6 +8,6 @@ expiry_type: best_before
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 5000
-quantity_g: 750
+quantity_g: 360
 quantity_accuracy: ESTIMATED
-notes: "15% opakowania odczytanego jako 5 kg. Etykieta rozmyta; odczyt daty 02.2027 i gramatury wymaga ewentualnego potwierdzenia. Numer partii nieczytelny. Kraj pochodzenia niepotwierdzony."
+notes: "15% opakowania odczytanego jako 5 kg. Etykieta rozmyta; odczyt daty 02.2027 i gramatury wymaga ewentualnego potwierdzenia. Numer partii nieczytelny. Kraj pochodzenia niepotwierdzony. Rozchód 2026-12-06-001: 390 g; saldo przed 750, po 360 g (szacunkowe). Przypisanie robocze do Orisa na podstawie deklaracji użycia opakowania resztkowego."
