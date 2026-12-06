@@ -26,8 +26,10 @@ personal_protective_equipment:
   protective_eyewear_in_use: true
   protective_eyewear_type: integrated_full_face_visor
   planned_use_confirmed_by_user: true
-  actual_use_confirmed: null
+  actual_use_confirmed: true
   fit_check_confirmed: null
+  user_reported_seal: true
+  user_reported_breathing_resistance: increased
   filter_condition_confirmed: null
   filter_expiry_confirmed: null
   previous_configuration:
@@ -41,4 +43,4 @@ surface_cleaning:
   planned_disinfectant_ref: "manufacturing/cleaning/CLN-001.yaml"
   contact_time_confirmed: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych, przygotowanie własnego sprzętu i składników oraz dobre oświetlenie. Początkowo zadeklarowano maseczkę medyczną typu II i okulary BHP; przed produkcją zmieniono plan na maskę pełnotwarzową 3M 6800 z filtropochłaniaczami 6099 ABEK2HgP3 R. Klasa P3 R dotyczy filtracji cząstek. Przed użyciem sprawdzić szczelność dopasowania, stan i termin przydatności filtrów oraz zgodność z SDS. Użytkownik potwierdził umycie i dezynfekcję blatu przed produkcją. Czas kontaktu i faktycznie użyty preparat nie zostały osobno potwierdzone. Faktyczne użycie nowej konfiguracji ochronnej oraz zakończenie kontroli pozostają do potwierdzenia. Powiązać z kartą partii po jej utworzeniu."
+notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych, przygotowanie własnego sprzętu i składników oraz dobre oświetlenie. Początkowo zadeklarowano maseczkę medyczną typu II i okulary BHP; przed produkcją zmieniono plan na maskę pełnotwarzową 3M 6800 z filtropochłaniaczami 6099 ABEK2HgP3 R. Klasa P3 R dotyczy filtracji cząstek. Przed użyciem sprawdzić szczelność dopasowania, stan i termin przydatności filtrów oraz zgodność z SDS. Użytkownik potwierdził umycie i dezynfekcję blatu przed produkcją. Czas kontaktu i faktycznie użyty preparat nie zostały osobno potwierdzone. Użytkownik potwierdził założenie maski, odczuwaną szczelność i wyraźnie zwiększony opór oddychania. Nie potwierdzono wykonania kontroli szczelności zgodnie z instrukcją producenta; sam opór nie jest dowodem szczelności. Stan i termin przydatności filtrów oraz zakończenie kontroli pozostają do potwierdzenia. Powiązać z kartą partii po jej utworzeniu."
