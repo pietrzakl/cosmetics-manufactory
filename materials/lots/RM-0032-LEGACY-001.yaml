@@ -1,0 +1,13 @@
+lot_id: RM-0032-LEGACY-001
+material_id: RM-0032
+supplier_lot: "274.03.26.2P"
+received_on: null
+expires_on: "2028-02-29"
+expiry_precision: month
+expiry_type: best_before
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 1000
+quantity_g: 300
+quantity_accuracy: ESTIMATED
+notes: "30% opakowania 1000 g według użytkownika. Najlepiej zużyć przed końcem 02.2028. Dokładna czystość niepotwierdzona."
