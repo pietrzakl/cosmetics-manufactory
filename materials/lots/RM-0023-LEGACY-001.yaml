@@ -1,0 +1,13 @@
+lot_id: RM-0023-LEGACY-001
+material_id: RM-0023
+supplier_lot: null
+received_on: null
+opened_on: null
+expires_on: null
+shelf_life_after_opening_months: 12
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 3000
+quantity_g: 3000
+quantity_accuracy: ESTIMATED
+notes: "100% opakowania 3 kg według użytkownika. Etykieta wskazuje 12 miesięcy od otwarcia opakowania. Data otwarcia nieustalona; numer partii nieczytelny na zdjęciu."
