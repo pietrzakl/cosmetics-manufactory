@@ -1,0 +1,28 @@
+cleaning_agent_id: CLN-001
+name: "Velodes Silk"
+manufacturer: "MEDISEPT Sp. z o.o."
+category: disinfectant
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+supplier_lot: "251210 6"
+expires_on: "2028-12-10"
+expiry_type: expiry
+received_on: null
+opened_on: null
+nominal_package_ml: 5000
+quantity_ml: 1500
+quantity_accuracy: ESTIMATED
+active_substances:
+  - {name: ethanol, mass_percent: 63.7}
+  - {name: propan-2-ol, mass_percent: 6.3}
+hazard_pictograms: [GHS02, GHS07]
+un_number: "1987"
+ufi: "RG70-000A-H006-DFT7"
+ean: "5907626637564"
+product_url: "https://medisept.pl/produkty/produkty-profesjonalne/produkty-do-dezynfekcji/dezynfekcja-rak/velodes-silk"
+sds_ref: null
+procedure_ref: "quality/sop/SOP-002-cleaning.md"
+intended_use: "Dezynfekcja blatów przed i po produkcji."
+instructions: "Najpierw usunąć zabrudzenia, umyć i wysuszyć powierzchnię. Użyć zgodnie z etykietą, zachować wymagany czas kontaktu, pozostawić do wyschnięcia. Nie stosować na powierzchniach wrażliwych na alkohol. Wietrzyć i chronić przed źródłami zapłonu."
+data_source: "product_label, user_report, manufacturer_website"
+notes: "Środek pomocniczy do higieny, nie składnik kosmetyku. Ilość szacunkowa według użytkownika. Skład i dopuszczenie do dezynfekcji powierzchni według strony producenta; SDS konkretnej wersji niezweryfikowana. Użycie przed i po produkcji planowane; wykonanie rejestrować dopiero po faktycznej dezynfekcji."
