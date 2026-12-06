@@ -1,8 +1,9 @@
 lot_id: RM-0003-LEGACY-002
 material_id: RM-0003
-supplier_lot: null
+supplier_lot: "L2902202803496"
 received_on: null
-expires_on: null
+expires_on: "2028-02-29"
+expiry_type: best_before
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: null
@@ -12,4 +13,4 @@ quantity_ml: null
 quantity_remaining_percent: 100
 quantity_accuracy: ESTIMATED
 package_count: 1
-notes: "Drugie opakowanie zgłoszone przez użytkownika, napełnienie 100%. Przyjęto ten sam produkt RM-0003; gramatura, numer partii i data trwałości drugiego opakowania niepotwierdzone."
+notes: "Drugie pełne opakowanie RM-0003 (100%). Użytkownik potwierdził identyczny numer partii i datę trwałości jak pierwszego opakowania. Gramatura nadal nieustalona."
