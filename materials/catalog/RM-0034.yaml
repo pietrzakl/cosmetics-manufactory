@@ -1,0 +1,16 @@
+material_id: RM-0034
+name: "Kwas L(+) mlekowy 80%"
+inci: "Lactic Acid, Aqua"
+category: ph_adjuster
+formula: "C3H6O3"
+cas: "79-33-4"
+ec: "201-196-2"
+supplier: Biomus
+supplier_website: "https://biomus.eu"
+active_matter_percent: 80
+grade: null
+hazard_pictograms: ["GHS05"]
+un_number: "3265"
+specification_ref: null
+data_source: product_label
+notes: "Stężenie 80% według etykiety; INCI przypisane na podstawie rodzaju roztworu, pełny skład i gatunek do potwierdzenia w specyfikacji. Oznakowanie GHS05 — substancja żrąca."
