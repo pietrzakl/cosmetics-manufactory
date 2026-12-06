@@ -1,0 +1,13 @@
+material_id: RM-0032
+name: "Wodorotlenek sodu — granulki"
+inci: "Sodium Hydroxide"
+category: saponification_agent
+grade: analytical
+grade_label: "czysty do analizy"
+formula: "NaOH"
+cas: "1310-73-2"
+ec: "215-185-5"
+supplier: Armadillo
+specification_ref: null
+data_source: product_label
+notes: "Surowiec kosmetyczny według etykiety, gatunek czysty do analizy. Dokładna czystość procentowa niepodana. Oznakowanie GHS05 — substancja żrąca; przechowywać szczelnie, chronić przed wilgocią."
