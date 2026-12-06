@@ -10,5 +10,5 @@ inventory_date: "2026-12-06"
 nominal_package_g: 100
 quantity_g: 90
 quantity_accuracy: ESTIMATED
-inventory_status: EXPIRED
-notes: "90% opakowania 100 g według użytkownika. Etykieta: Best before 10/2026, dzień niepodany; przyjęto koniec miesiąca. Termin minął przed inwentaryzacją. Nie używać do nowych partii kosmetyków; odseparować od dostępnych surowców. Numer partii nieustalony."
+inventory_status: BEST_BEFORE_PASSED
+notes: "90% opakowania 100 g według użytkownika. Etykieta: Best before 10/2026, dzień niepodany; przyjęto koniec miesiąca. Data minimalnej trwałości minęła; nie jest to automatyczna dyskwalifikacja surowca. Przydatność wymaga oceny przed użyciem. Numer partii nieustalony."
