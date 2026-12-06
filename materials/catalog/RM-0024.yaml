@@ -1,0 +1,16 @@
+material_id: RM-0024
+name: "Soda oczyszczona — wodorowęglan sodu"
+inci: "Sodium Bicarbonate"
+category: ph_adjuster
+brand: "Pure Chemical — Chosa"
+supplier: "Chosa Sp. z o.o."
+supplier_role: distributor
+supplier_website: "https://chosa.pl"
+cas: "144-55-8"
+ec: "205-633-8"
+formula: "NaHCO3"
+purity_min_percent: 99
+grade: null
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy i CAS. Czystość minimum 99% według etykiety; oznaczenie E500b nie stanowi potwierdzenia gatunku spożywczego ani kosmetycznego."
