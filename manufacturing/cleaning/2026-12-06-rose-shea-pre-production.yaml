@@ -1,0 +1,28 @@
+record_id: "CL-2026-12-06-001"
+date: "2026-12-06"
+stage: pre_production
+regulatory_status: HOBBY_ONLY
+recipe_ref: "products/bath-bombs/drafts/2026-12-06-rose-shea-premium.yaml"
+batch_id: null
+procedure_refs:
+  - "quality/sop/SOP-001-hygiene.md"
+  - "quality/sop/SOP-002-cleaning.md"
+  - "manufacturing/facilities/kitchen-risk.md"
+data_source: user_report
+line_clearance:
+  food_removed: true
+  unrelated_kitchen_items_removed: true
+  production_equipment_present: true
+  production_materials_present: true
+  task_lighting_enabled: true
+personal_protective_equipment:
+  mask_in_use: true
+  mask_type: null
+  protective_eyewear_in_use: true
+surface_cleaning:
+  washing_confirmed: null
+  disinfection_confirmed: null
+  planned_disinfectant_ref: "manufacturing/cleaning/CLN-001.yaml"
+  contact_time_confirmed: null
+status: PARTIALLY_DOCUMENTED
+notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych ze stanowiska, przygotowanie własnego sprzętu i składników, włączenie dobrego oświetlenia oraz stosowanie maseczki i okularów. Nie potwierdzono jeszcze mycia i dezynfekcji blatu, rodzaju maseczki ani zakończenia kontroli przedprodukcyjnej. Powiązać z kartą partii po jej utworzeniu."
