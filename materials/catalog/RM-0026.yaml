@@ -1,0 +1,13 @@
+material_id: RM-0026
+name: "Sól Epsom — siarczan magnezu siedmiowodny"
+inci: "Magnesium Sulfate"
+category: bath_salt
+formula: "MgSO4·7H2O"
+cas: "10034-99-8"
+ec: "231-298-2"
+supplier: "Mstone Michał Gawlik"
+supplier_role: distributor
+grade: null
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy chemicznej. Etykieta wskazuje zastosowanie do kąpieli i SPA; stopień czystości niepodany."
