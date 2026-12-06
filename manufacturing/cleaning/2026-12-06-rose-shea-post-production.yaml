@@ -1,0 +1,21 @@
+record_id: "CL-2026-12-06-002"
+date: "2026-12-06"
+stage: post_production
+regulatory_status: HOBBY_ONLY
+working_batch_ref: "manufacturing/batches/BATH-001/2026/2026-12-06-001-working-log.md"
+procedure_refs:
+  - "quality/sop/SOP-002-cleaning.md"
+  - "manufacturing/facilities/kitchen-risk.md"
+data_source: user_report
+surface_cleaning:
+  washing_confirmed: true
+  disinfection_confirmed: true
+  planned_disinfectant_ref: "manufacturing/cleaning/CLN-001.yaml"
+  actual_disinfectant_ref: null
+  contact_time_confirmed: null
+line_clearance:
+  kitchen_returned_to_household_use: true
+  equipment_and_surrounding_surfaces_dust_check: null
+  product_removed_from_food_preparation_area: null
+status: PARTIALLY_DOCUMENTED
+notes: "Użytkownik potwierdził umycie i dezynfekcję stanowiska po produkcji oraz przekazanie kuchni do użytkowania domownikom. Nie potwierdzono osobno kontroli osiadłego pyłu SCI na sąsiednich urządzeniach, usunięcia produktu z obszaru przygotowywania żywności, zastosowanego środka i czasu kontaktu. Nie jest to niezależna weryfikacja bezpieczeństwa ani formalne zatwierdzenie GMP."
