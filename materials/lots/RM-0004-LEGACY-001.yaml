@@ -1,0 +1,12 @@
+lot_id: RM-0004-LEGACY-001
+material_id: RM-0004
+supplier_lot: "08.2025-a"
+received_on: null
+expires_on: "2027-08-31"
+expiry_precision: month
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 150
+quantity_g: 150
+quantity_accuracy: ESTIMATED
+notes: "100% opakowania według użytkownika. Termin na etykiecie: 08.2027; dzień niepodany, zapisano koniec miesiąca. Zawartość substancji aktywnej nieustalona."
