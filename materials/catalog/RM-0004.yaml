@@ -1,0 +1,10 @@
+material_id: RM-0004
+name: "SCI"
+inci: "Sodium Cocoyl Isethionate"
+category: anionic_surfactant
+grade: cosmetic
+supplier: "Mydlane Rewolucje"
+supplier_website: "https://mydlanerewolucje.pl"
+active_matter_percent: null
+specification_ref: null
+data_source: product_label
