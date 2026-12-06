@@ -1,0 +1,13 @@
+lot_id: RM-0031-LEGACY-001
+material_id: RM-0031
+supplier_lot: "10/2027"
+received_on: null
+expires_on: "2027-10-31"
+expiry_precision: month
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 10
+quantity_g: 5
+quantity_accuracy: ESTIMATED
+notes: "50% opakowania 10 g według użytkownika. Data ważności i numer partii odczytane jako 10/2027 z lekko rozmytej etykiety; dla daty przyjęto koniec miesiąca."
