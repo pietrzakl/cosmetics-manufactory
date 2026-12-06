@@ -32,6 +32,22 @@ personal_protective_equipment:
   user_reported_breathing_resistance: increased
   filter_condition_confirmed: true
   filter_expiry_confirmed: true
+  gloves:
+    brand: "Mercator"
+    model: "dermagel coated"
+    product_ref: "RD10006004_3000"
+    size: L
+    material: natural_latex
+    powder_free: true
+    single_use: true
+    supplier_lot: "MM000063280"
+    expires_on: "2031-04-06"
+    gtin: "05906615041283"
+    intended_use: hygiene_barrier
+    actual_use_confirmed: null
+    chemical_resistance_for_specific_substances: NOT_VERIFIED
+    data_source: "product_label, manufacturer_product_page"
+    product_ref_url: "https://emercator.com/pl/product/dermagel-coated-100-szt-rekawice-diagnostyczne-i-ochronne-lateksowe-bezpudrowe-kremowe"
   previous_configuration:
     mask_type: "medical Type II, TW PLAST Praesidium"
     mask_bfe_percent_label: ">98%"
@@ -43,4 +59,4 @@ surface_cleaning:
   planned_disinfectant_ref: "manufacturing/cleaning/CLN-001.yaml"
   contact_time_confirmed: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych, przygotowanie własnego sprzętu i składników oraz dobre oświetlenie. Początkowo zadeklarowano maseczkę medyczną typu II i okulary BHP; przed produkcją zmieniono plan na maskę pełnotwarzową 3M 6800 z filtropochłaniaczami 6099 ABEK2HgP3 R. Klasa P3 R dotyczy filtracji cząstek. Przed użyciem sprawdzić szczelność dopasowania, stan i termin przydatności filtrów oraz zgodność z SDS. Użytkownik potwierdził umycie i dezynfekcję blatu przed produkcją. Czas kontaktu i faktycznie użyty preparat nie zostały osobno potwierdzone. Użytkownik potwierdził założenie maski, odczuwaną szczelność i wyraźnie zwiększony opór oddychania. W odpowiedzi na prośbę o kontrolę szczelności zgodnie z instrukcją oraz wskazanie niepotwierdzonego stanu i terminu przydatności filtrów użytkownik odpowiedział „Potwierdzam”. Zapisano jako deklarację wykonania tych kontroli i pozytywnego wyniku, nie jako niezależne wzorcowanie lub formalny fit test. Dokładna data trwałości filtrów niepodana. Zakończenie kontroli przedprodukcyjnej pozostaje do potwierdzenia. Powiązać z kartą partii po jej utworzeniu."
+notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych, przygotowanie własnego sprzętu i składników oraz dobre oświetlenie. Początkowo zadeklarowano maseczkę medyczną typu II i okulary BHP; przed produkcją zmieniono plan na maskę pełnotwarzową 3M 6800 z filtropochłaniaczami 6099 ABEK2HgP3 R. Klasa P3 R dotyczy filtracji cząstek. Przed użyciem sprawdzić szczelność dopasowania, stan i termin przydatności filtrów oraz zgodność z SDS. Użytkownik potwierdził umycie i dezynfekcję blatu przed produkcją. Czas kontaktu i faktycznie użyty preparat nie zostały osobno potwierdzone. Użytkownik potwierdził założenie maski, odczuwaną szczelność i wyraźnie zwiększony opór oddychania. W odpowiedzi na prośbę o kontrolę szczelności zgodnie z instrukcją oraz wskazanie niepotwierdzonego stanu i terminu przydatności filtrów użytkownik odpowiedział „Potwierdzam”. Zapisano jako deklarację wykonania tych kontroli i pozytywnego wyniku, nie jako niezależne wzorcowanie lub formalny fit test. Dokładna data trwałości filtrów niepodana. Zakończenie kontroli przedprodukcyjnej pozostaje do potwierdzenia. Powiązać z kartą partii po jej utworzeniu. Użytkownik przedstawił opakowanie rękawic Mercator dermagel coated. Numer partii i termin ważności odczytano z UDI (10) i (17). Materiał i brak pudru potwierdzone na stronie producenta. Faktyczne założenie czystej pary oraz odporność na konkretne chemikalia niepotwierdzone."
