@@ -3,14 +3,14 @@ date: "2026-12-06"
 status: DRAFT
 regulatory_status: HOBBY_ONLY
 basis: base_formula
-base_total_g: 1500
+base_total_g: 1520
 ingredients:
-  - {material_id: RM-0024, name: "Soda oczyszczona", percent_of_base: 52, target_g: 780}
-  - {material_id: RM-0023, name: "Kwas cytrynowy", percent_of_base: 26, target_g: 390}
-  - {material_id: RM-0026, name: "Sól Epsom", percent_of_base: 12, target_g: 180}
-  - {material_id: RM-0004, name: "SCI", percent_of_base: 7, target_g: 105}
-  - {material_id: RM-0020, name: "Masło shea rafinowane", percent_of_base: 2, target_g: 30}
-  - {material_id: RM-0003, name: "Olej kokosowy", percent_of_base: 1, target_g: 15}
+  - {material_id: RM-0024, name: "Soda oczyszczona", percent_of_base: 51.316, target_g: 780}
+  - {material_id: RM-0023, name: "Kwas cytrynowy", percent_of_base: 25.658, target_g: 390}
+  - {material_id: RM-0026, name: "Sól Epsom", percent_of_base: 11.842, target_g: 180}
+  - {material_id: RM-0004, name: "SCI", percent_of_base: 6.908, target_g: 105}
+  - {material_id: RM-0020, name: "Masło shea rafinowane", percent_of_base: 3.289, target_g: 50}
+  - {material_id: RM-0003, name: "Olej kokosowy", percent_of_base: 0.987, target_g: 15}
 additional_ingredients:
   - {material_id: RM-0029, name: "Mika różana", target_range_g: [1.5, 3], notes: "Potwierdzić przydatność pigmentu do zastosowania kąpielowego."}
   - {material_id: RM-0002, name: "Woda różana", initial_range_g: [3, 9], notes: "Dodawać stopniowo tylko w razie potrzeby, zapisać rzeczywistą ilość."}
@@ -24,7 +24,7 @@ evaluation:
   - "Masa i liczba kul, czas suszenia, pękanie i pęcznienie"
   - "Musowanie, pienienie, osad pigmentu i film tłuszczowy"
   - "Kontrola pH w zadanym rozcieńczeniu i warunkach testu"
-  - "Brak solubilizatora: ryzyko osadu i śliskiej wanny"
+  - "Brak solubilizatora: ryzyko osadu i śliskiej wanny; po zwiększeniu shea do 50 g tłuszcze stanowią około 4,28% bazy. Przeprowadzić próbę dyspersji, osadu i pienienia przed użyciem."
 pending:
   - "Zweryfikować gatunek i przydatność surowców, w tym kwasu cytrynowego i sody oraz miki do kąpieli."
   - "Zidentyfikować aromat i potwierdzić limit dozowania IFRA kat. 9."
