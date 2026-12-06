@@ -1,0 +1,11 @@
+material_id: RM-0010
+name: "Olivem 1000"
+inci: "Cetearyl Olivate (and) Sorbitan Olivate"
+category: nonionic_emulsifier
+grade: cosmetic
+supplier: Armadillo
+supplier_address: "ul. Kwiatowa 13, 32-040 Wrząsowice"
+cas: ["348616-34-2", "223706-40-9"]
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy handlowej i numerów CAS; nie wydrukowano go na widocznej etykiecie. Proporcje składników nieustalone."
