@@ -1,0 +1,11 @@
+material_id: RM-0017
+name: "Lanolina bezwodna"
+inci: "Lanolin"
+category: animal_wax
+grade: cosmetic
+cas: "8006-54-0"
+ec: "232-348-6"
+supplier: Armadillo
+supplier_address: "ul. Kwiatowa 13, 32-040 Wrząsowice"
+specification_ref: null
+data_source: product_label
