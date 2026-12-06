@@ -1,0 +1,30 @@
+material_id: RM-0036
+name: "Olejek eteryczny lawendowy — lawandyna Grosso"
+inci: "Lavandula Hybrida Grosso Herb Oil"
+category: fragrance
+botanical_name: "Lavandula × intermedia 'Grosso'"
+cas: "8022-15-9"
+brand: "AromaPosh"
+supplier: "Natalia Skrzypiec Marketing"
+supplier_website: "https://aromaposh.pl"
+supplier_email: "kontakt@aromaposh.pl"
+country_of_origin: France
+extraction_method: steam_distillation
+density_g_ml_20c: 0.88
+concentration_percent: 100
+product_url: "https://aromaposh.pl/olejek-eteryczny-lawendowy-100-naturalny-100ml,id26.html"
+specification_ref: null
+sds_url: "https://aromaposh.pl/img/products_files/aromaposh-karta-charakterystyki-olejek-lawenda.pdf"
+sds_date: "2026-06-16"
+hazard_statements: [H304, H315, H317, H319, H412]
+hazard_pictograms: [GHS07, GHS08]
+signal_word: "Niebezpieczeństwo"
+ifra_url: "https://aromaposh.pl/img/products_files/aromaposh-ifra-olejek-lawenda.pdf"
+ifra_document_date: "2026-09-24"
+ifra_amendment_documented: 50
+ifra_source_harvest_year: 2021
+ifra_category_9_percent_documented: 0.45
+ifra_soap_percent_exception_documented: 5
+documentation_status: PARTIALLY_DOCUMENTED
+data_source: supplier_product_page_and_documents
+notes: "Dokumenty SDS i IFRA odczytano 2026-12-06. Zapisano odnośniki do oryginałów; pobranie binarnych PDF do repozytorium niedostępne. Certyfikat IFRA oparty na starszej 50. poprawce, zbiorze 2021 i dokumencie surowca z 14.10.2022; wymaga aktualizacji i potwierdzenia dla posiadanej partii. Wartości IFRA są deklaracjami z dokumentu, nie zatwierdzonymi limitami produkcyjnymi. CoA i deklaracja alergenów niepozyskane. Nie utożsamiać z Lavandula angustifolia."
