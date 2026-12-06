@@ -1,0 +1,12 @@
+lot_id: RM-0029-LEGACY-001
+material_id: RM-0029
+supplier_lot: "07.09.2030"
+received_on: null
+expires_on: "2030-09-07"
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 20
+quantity_g: null
+quantity_accuracy: UNKNOWN
+notes: "Etykieta podaje wspólną wartość dla daty ważności i numeru partii: 07.09.2030. Pozostała ilość niepodana."
