@@ -1,0 +1,13 @@
+material_id: RM-0016
+name: "Jedwab hydrolizowany"
+inci: "Hydrolyzed Silk, Phenoxyethanol, Ethylhexylglycerin"
+category: hydrolyzed_protein
+grade: cosmetic
+supplier: "Esent.pl"
+supplier_role: distributor
+supplier_website: "https://esent.pl"
+cas: "96690-41-4"
+active_matter_percent: null
+specification_ref: null
+data_source: product_label
+notes: "Skład odczytany z dwóch zdjęć etykiety; Phenoxyethanol i Ethylhexylglycerin wymienione jako składniki. Stężenie hydrolizatu oraz konserwantów nieustalone."
