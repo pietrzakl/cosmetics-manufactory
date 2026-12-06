@@ -1,0 +1,11 @@
+lot_id: RM-0009-LEGACY-001
+material_id: RM-0009
+supplier_lot: "25-030257"
+received_on: null
+expires_on: "2028-06-08"
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 30
+quantity_ml: 12
+quantity_accuracy: ESTIMATED
+notes: "40% opakowania według użytkownika. Pojemność 30 ml potwierdzona na stronie dystrybutora po EAN 5902385903912. Nie przeliczano objętości na masę."
