@@ -1,0 +1,13 @@
+lot_id: RM-0022-LEGACY-001
+material_id: RM-0022
+supplier_lot: null
+received_on: null
+expires_on: "2027-10-31"
+expiry_precision: month
+expiry_type: best_before
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 1000
+quantity_ml: 800
+quantity_accuracy: ESTIMATED
+notes: "80% opakowania 1 l według użytkownika. Data na etykiecie 10/2027 odczytana z rozmytego zdjęcia; przyjęto koniec miesiąca. Numer partii nieustalony. Nie przeliczano objętości na masę."
