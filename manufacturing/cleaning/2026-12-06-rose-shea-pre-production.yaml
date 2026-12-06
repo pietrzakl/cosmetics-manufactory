@@ -25,10 +25,15 @@ personal_protective_equipment:
   respiratory_protection_class: null
   mask_suitability_for_sci_dust: NOT_CONFIRMED
   protective_eyewear_in_use: true
+  protective_eyewear_type: safety_glasses
+  protective_eyewear_markings: ["ANSI Z87.1", "EN 166 F"]
+  protective_eyewear_markings_source: user_report
+  protective_eyewear_dust_protection: NOT_CONFIRMED
+  protective_eyewear_chemical_splash_protection: NOT_CONFIRMED
 surface_cleaning:
   washing_confirmed: null
   disinfection_confirmed: null
   planned_disinfectant_ref: "manufacturing/cleaning/CLN-001.yaml"
   contact_time_confirmed: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych ze stanowiska, przygotowanie własnego sprzętu i składników, włączenie dobrego oświetlenia oraz stosowanie maseczki i okularów. Nie potwierdzono jeszcze mycia i dezynfekcji blatu, zakończenia kontroli przedprodukcyjnej. Powiązać z kartą partii po jej utworzeniu. Maseczkę zidentyfikowano na podstawie zdjęcia opakowania jako medyczną typu II, nie półmaskę FFP2. BFE nie potwierdza klasy ochrony przed pyłem SCI; zalecana odpowiednio dopasowana półmaska przeciwpyłowa zgodnie z SDS."
+notes: "Użytkownik potwierdził usunięcie żywności i innych przedmiotów kuchennych ze stanowiska, przygotowanie własnego sprzętu i składników, włączenie dobrego oświetlenia oraz stosowanie maseczki i okularów. Nie potwierdzono jeszcze mycia i dezynfekcji blatu, zakończenia kontroli przedprodukcyjnej. Powiązać z kartą partii po jej utworzeniu. Maseczkę zidentyfikowano na podstawie zdjęcia opakowania jako medyczną typu II, nie półmaskę FFP2. BFE nie potwierdza klasy ochrony przed pyłem SCI; zalecana odpowiednio dopasowana półmaska przeciwpyłowa zgodnie z SDS. Okulary BHP z oznaczeniami ANSI Z87.1 i EN 166 F według użytkownika. F oznacza odporność na uderzenia o niskiej energii, nie potwierdza ochrony przed drobnym pyłem ani rozpryskami chemicznymi. Dokumentacja zgodności niezweryfikowana."
