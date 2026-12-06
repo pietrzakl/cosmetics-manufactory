@@ -1,0 +1,13 @@
+material_id: RM-0011
+name: "Guma ksantanowa"
+inci: "Xanthan Gum"
+category: rheology_modifier
+grade: cosmetic
+cas: "11138-66-2"
+supplier: "Senzi Cosmetics"
+supplier_role: distributor
+supplier_address: "32-084 Mników 332"
+supplier_website: "https://www.senzi.pl"
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy surowca i numeru CAS."
