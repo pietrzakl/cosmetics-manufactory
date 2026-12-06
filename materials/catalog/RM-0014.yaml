@@ -1,0 +1,10 @@
+material_id: RM-0014
+name: "Mika czerwona"
+inci: null
+category: colorant
+color: red
+supplier: "Mydlane Rewolucje"
+supplier_website: "https://mydlanerewolucje.pl"
+specification_ref: null
+data_source: product_label
+notes: "Pełny skład INCI i numery CI niepodane na widocznej etykiecie. Nie zakładać, że produkt składa się wyłącznie z miki; potwierdzić skład w specyfikacji dostawcy."
