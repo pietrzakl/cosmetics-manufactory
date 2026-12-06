@@ -1,0 +1,17 @@
+material_id: RM-0020
+name: "Masło shea rafinowane"
+inci: "Butyrospermum Parkii (Shea) Butter"
+inci_label: "Butyrospermum parkii"
+category: butter
+grade: cosmetic
+processing: refined
+brand: "Chmara Blend"
+supplier: "Zarzeccy Drogerie Sp. z o.o."
+supplier_role: distributor
+supplier_website: "https://sklep.zrobswojkosmetyk.pl"
+cas: "194043-92-0"
+ec: "293-515-7"
+ean: "5902385900553"
+specification_ref: null
+data_source: product_label
+notes: "INCI uzupełnione do pełnej nazwy surowca na podstawie rodzaju produktu."
