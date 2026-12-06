@@ -1,0 +1,14 @@
+lot_id: RM-0024-LEGACY-001
+material_id: RM-0024
+supplier_lot: "69/55/76"
+received_on: null
+opened_on: null
+expires_on: null
+shelf_life_after_opening_months: 24
+country_of_origin_label: "Made in EU"
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 5000
+quantity_g: 10000
+quantity_accuracy: ESTIMATED
+notes: "Użytkownik podał 200% opakowania 5 kg, tj. łącznie około 10 kg. Liczba fizycznych opakowań i zgodność numerów partii niepotwierdzone; numer partii dotyczy sfotografowanego opakowania. Zapis zbiorczy do ewentualnego rozdzielenia. Okres trwałości 24 miesiące od otwarcia; data otwarcia nieustalona."
