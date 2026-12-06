@@ -1,0 +1,13 @@
+material_id: RM-0003
+name: "Olej kokosowy BIO, tłoczony na zimno"
+inci: "Cocos Nucifera Oil"
+category: oil
+grade: food
+brand: "Vita D'or"
+supplier: null
+retailer: Lidl
+organic_label: true
+processing: cold_pressed
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie rodzaju surowca, nie podane na etykiecie. Produkt spożywczy."
