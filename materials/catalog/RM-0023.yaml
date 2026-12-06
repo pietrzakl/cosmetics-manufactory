@@ -1,0 +1,13 @@
+material_id: RM-0023
+name: "Kwas cytrynowy"
+inci: "Citric Acid"
+category: ph_adjuster
+brand: "Pure Chemical — Chosa"
+supplier: "Chosa Sp. z o.o."
+supplier_role: distributor
+cas: "77-92-9"
+formula: "C6H8O7"
+grade: null
+specification_ref: null
+data_source: product_label
+notes: "INCI przypisane na podstawie nazwy i CAS. Stopień czystości i postać hydratacyjna do potwierdzenia w specyfikacji. Etykieta zawiera ostrzeżenia CLP."
