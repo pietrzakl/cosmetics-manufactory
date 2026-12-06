@@ -1,0 +1,51 @@
+name: Archive supplier documents
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'materials/catalog/**'
+      - 'scripts/archive_supplier_documents.py'
+      - '.github/workflows/archive-supplier-documents.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supplier-document-archive-main
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependency
+        run: python -m pip install PyYAML==6.0.2
+      - name: Download and verify supplier PDFs
+        id: download
+        continue-on-error: true
+        run: python scripts/archive_supplier_documents.py
+      - name: Commit archived originals and metadata
+        if: steps.download.outcome == 'success' || steps.download.outcome == 'failure'
+        run: |
+          if [ ! -d materials/documents ]; then exit 0; fi
+          git add -- materials/documents/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: archive supplier PDF originals"
+          git push origin HEAD:main
+      - name: Report failed downloads
+        if: always() && steps.download.outcome == 'failure'
+        run: |
+          echo "::error::At least one supplier document could not be archived. Successful downloads were retained if the commit succeeded."
+          exit 1
