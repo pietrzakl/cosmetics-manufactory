@@ -1,0 +1,31 @@
+name: "Rose & Shea Premium — kule kąpielowe"
+date: "2026-12-06"
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: base_formula
+base_total_g: 500
+ingredients:
+  - {material_id: RM-0024, name: "Soda oczyszczona", percent_of_base: 52, target_g: 260}
+  - {material_id: RM-0023, name: "Kwas cytrynowy", percent_of_base: 26, target_g: 130}
+  - {material_id: RM-0026, name: "Sól Epsom", percent_of_base: 12, target_g: 60}
+  - {material_id: RM-0004, name: "SCI", percent_of_base: 7, target_g: 35}
+  - {material_id: RM-0020, name: "Masło shea rafinowane", percent_of_base: 2, target_g: 10}
+  - {material_id: RM-0003, name: "Olej kokosowy", percent_of_base: 1, target_g: 5}
+additional_ingredients:
+  - {material_id: RM-0029, name: "Mika różana", target_range_g: [0.5, 1], notes: "Potwierdzić przydatność pigmentu do zastosowania kąpielowego."}
+  - {material_id: RM-0002, name: "Woda różana", initial_range_g: [1, 3], notes: "Dodawać stopniowo tylko w razie potrzeby, zapisać rzeczywistą ilość."}
+  - {material_id: null, name: "Aromat różany LEGACY", target_g: null, notes: "Sprawdzony w praktyce według użytkownika, lecz tożsamość i limit IFRA kat. 9 nieudokumentowane. Nie dodawać bez potwierdzenia przydatności i dozowania do produktów kąpielowych."}
+process:
+  - "W suchym naczyniu połączyć składniki proszkowe; ograniczyć pylenie SCI, stosować ochronę oczu i dróg oddechowych."
+  - "Stopić masło shea i olej kokosowy, ostudzić do płynnej konsystencji, wymieszać z proszkami."
+  - "Wodę różaną rozpylać minimalnymi porcjami, szybko mieszać, przerwać po uzyskaniu konsystencji wilgotnego piasku."
+  - "Uformować kule; suszyć 24–48 h w suchym miejscu, pakować dopiero po wysuszeniu."
+evaluation:
+  - "Masa i liczba kul, czas suszenia, pękanie i pęcznienie"
+  - "Musowanie, pienienie, osad pigmentu i film tłuszczowy"
+  - "Kontrola pH w zadanym rozcieńczeniu i warunkach testu"
+  - "Brak solubilizatora: ryzyko osadu i śliskiej wanny"
+pending:
+  - "Zweryfikować gatunek i przydatność surowców, w tym kwasu cytrynowego i sody oraz miki do kąpieli."
+  - "Zidentyfikować aromat i potwierdzić limit dozowania IFRA kat. 9."
+  - "Zapisać rzeczywiste ilości i partie surowców, przeliczyć pełną formułę procentową, nadać wersję po uzgodnieniu."
