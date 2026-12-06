@@ -1,0 +1,12 @@
+lot_id: RM-0005-LEGACY-001
+material_id: RM-0005
+supplier_lot: "216 10 25 1"
+received_on: null
+expires_on: "2027-09-30"
+expiry_precision: month
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 250
+quantity_g: 125
+quantity_accuracy: ESTIMATED
+notes: "50% opakowania 250 g według użytkownika. Najlepiej zużyć przed końcem 09.2027. Stężenie nieustalone."
