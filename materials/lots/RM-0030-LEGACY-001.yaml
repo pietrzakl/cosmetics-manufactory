@@ -8,6 +8,6 @@ expiry_type: expiry
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 5
-quantity_g: 2.5
+quantity_g: 1.6
 quantity_accuracy: ESTIMATED
-notes: "50% opakowania 5 g według użytkownika. Data ważności i numer partii odczytane jako 10/2027; dla daty przyjęto koniec miesiąca."
+notes: "50% opakowania 5 g według użytkownika. Data ważności i numer partii odczytane jako 10/2027; dla daty przyjęto koniec miesiąca. Rozchód 2026-12-06-001: 0.9 g; saldo przed 2.5, po 1.6 g (szacunkowe). Przypisanie robocze do chabra czerwonego."
