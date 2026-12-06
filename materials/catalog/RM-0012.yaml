@@ -1,0 +1,13 @@
+material_id: RM-0012
+name: "Alkohol cetearylowy"
+inci: "Cetearyl Alcohol"
+category: fatty_alcohol
+grade: cosmetic
+cas: ["67762-27-0", "8005-44-5"]
+cas_label: "67762-27-02/8005-44-5"
+ec: "267-008-6"
+supplier: Armadillo
+supplier_address: "ul. Kwiatowa 13, 32-040 Wrząsowice"
+specification_ref: null
+data_source: product_label
+notes: "Pierwszy numer CAS na etykiecie ma dodatkową cyfrę 2; znormalizowano do 67762-27-0, zachowując oryginalny zapis do weryfikacji ze specyfikacją. Proporcje alkoholu cetylowego i stearylowego nieustalone."
