@@ -1,0 +1,12 @@
+lot_id: RM-0010-LEGACY-001
+material_id: RM-0010
+supplier_lot: "259.11.25.1"
+received_on: null
+expires_on: "2027-10-31"
+expiry_precision: month
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 100
+quantity_g: 90
+quantity_accuracy: ESTIMATED
+notes: "90% opakowania 100 g według użytkownika. Najlepiej zużyć przed końcem 10.2027."
