@@ -7,6 +7,6 @@ expiry_precision: month
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 150
-quantity_g: 150
+quantity_g: 49.96
 quantity_accuracy: ESTIMATED
-notes: "100% opakowania według użytkownika. Termin na etykiecie: 08.2027; dzień niepodany, zapisano koniec miesiąca. Zawartość substancji aktywnej nieustalona."
+notes: "100% opakowania według użytkownika. Termin na etykiecie: 08.2027; dzień niepodany, zapisano koniec miesiąca. Zawartość substancji aktywnej nieustalona. Rozchód 2026-12-06-001: 100.04 g; saldo przed 150, po 49.96 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu."
