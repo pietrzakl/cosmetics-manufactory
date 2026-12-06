@@ -1,0 +1,11 @@
+lot_id: RM-0008-LEGACY-001
+material_id: RM-0008
+supplier_lot: "5725042401"
+received_on: null
+expires_on: "2027-04-24"
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 100
+quantity_ml: 90
+quantity_accuracy: ESTIMATED
+notes: "90% opakowania 100 ml według użytkownika. Nie przeliczano objętości na masę."
