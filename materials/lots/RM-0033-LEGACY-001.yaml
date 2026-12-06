@@ -1,0 +1,12 @@
+lot_id: RM-0033-LEGACY-001
+material_id: RM-0033
+supplier_lot: "L-501M16274C"
+received_on: null
+expires_on: "2028-03-31"
+expiry_type: best_before
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_ml: 1000
+quantity_ml: 1000
+quantity_accuracy: ESTIMATED
+notes: "100% opakowania 1 l według użytkownika. Data BB 31/03/2028; numer partii odczytany z nadruku. Nie przeliczano objętości na masę."
