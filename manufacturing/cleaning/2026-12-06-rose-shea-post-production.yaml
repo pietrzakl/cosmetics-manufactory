@@ -16,6 +16,7 @@ surface_cleaning:
 line_clearance:
   kitchen_returned_to_household_use: true
   equipment_and_surrounding_surfaces_dust_check: null
+  equipment_and_surrounding_surfaces_preventively_wiped: true
   product_removed_from_food_preparation_area: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził umycie i dezynfekcję stanowiska po produkcji oraz przekazanie kuchni do użytkowania domownikom. Nie potwierdzono osobno kontroli osiadłego pyłu SCI na sąsiednich urządzeniach, usunięcia produktu z obszaru przygotowywania żywności, zastosowanego środka i czasu kontaktu. Nie jest to niezależna weryfikacja bezpieczeństwa ani formalne zatwierdzenie GMP."
+notes: "Użytkownik potwierdził umycie i dezynfekcję stanowiska po produkcji oraz przekazanie kuchni do użytkowania domownikom. Użytkownik dodatkowo potwierdził prewencyjne przetarcie wszystkich okolicznych powierzchni i urządzeń. Nie udokumentowano osobno wyniku wizualnej kontroli pozostałości pyłu po przetarciu, usunięcia produktu z obszaru przygotowywania żywności, zastosowanego środka i czasu kontaktu. Nie jest to niezależna weryfikacja bezpieczeństwa ani formalne zatwierdzenie GMP."
