@@ -1,0 +1,12 @@
+lot_id: RM-0021-LEGACY-001
+material_id: RM-0021
+supplier_lot: null
+received_on: null
+expires_on: "2028-03-26"
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 500
+quantity_g: 150
+quantity_accuracy: ESTIMATED
+notes: "30% opakowania 500 g według użytkownika. Numer partii niewidoczny na zdjęciu."
