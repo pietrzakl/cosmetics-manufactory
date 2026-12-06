@@ -9,7 +9,7 @@ nominal_package_g: null
 nominal_package_ml: null
 quantity_g: null
 quantity_ml: null
-quantity_remaining_percent: null
-quantity_accuracy: UNKNOWN
+quantity_remaining_percent: 100
+quantity_accuracy: ESTIMATED
 package_count: 1
-notes: "Drugie opakowanie zgłoszone przez użytkownika. Przyjęto ten sam produkt RM-0003; stopień napełnienia, gramatura, numer partii i data trwałości drugiego opakowania niepotwierdzone."
+notes: "Drugie opakowanie zgłoszone przez użytkownika, napełnienie 100%. Przyjęto ten sam produkt RM-0003; gramatura, numer partii i data trwałości drugiego opakowania niepotwierdzone."
