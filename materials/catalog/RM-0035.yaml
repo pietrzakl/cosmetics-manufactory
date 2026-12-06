@@ -1,0 +1,12 @@
+material_id: RM-0035
+name: "Olej słonecznikowy wysokooleinowy (SOHO)"
+inci: "Helianthus Annuus (Sunflower) Seed Oil"
+category: oil
+variant: high_oleic
+identity_status: UNCONFIRMED
+supplier: null
+brand: null
+grade: null
+specification_ref: null
+data_source: user_report
+notes: "Użytkownik podał nazwę SOHO; zinterpretowano jako Sunflower Oil High Oleic w kontekście receptury mydła. Tożsamość i INCI do potwierdzenia, brak oryginalnej etykiety."
