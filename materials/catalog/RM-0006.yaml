@@ -1,0 +1,11 @@
+material_id: RM-0006
+name: "Glinka biała"
+inci: "Kaolin"
+inci_label: "Kaolin clay"
+category: mineral_clay
+grade: cosmetic
+cas: "1332-58-7"
+supplier: Armadillo
+supplier_address: "ul. Kwiatowa 13, 32-040 Wrząsowice"
+specification_ref: null
+data_source: product_label
