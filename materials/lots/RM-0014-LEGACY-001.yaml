@@ -1,0 +1,12 @@
+lot_id: RM-0014-LEGACY-001
+material_id: RM-0014
+supplier_lot: "23.06.03"
+received_on: null
+expires_on: "2028-06-03"
+expiry_type: expiry
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 20
+quantity_g: 18
+quantity_accuracy: ESTIMATED
+notes: "90% opakowania 20 g według użytkownika. Etykieta: data ważności 2028.06.03."
