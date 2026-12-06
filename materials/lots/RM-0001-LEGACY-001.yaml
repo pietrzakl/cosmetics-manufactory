@@ -1,0 +1,11 @@
+lot_id: RM-0001-LEGACY-001
+material_id: RM-0001
+supplier_lot: null
+received_on: null
+expires_on: null
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: 1000
+quantity_g: 750
+quantity_accuracy: ESTIMATED
+notes: "Pozostało około 3/4 opakowania 1 kg; szacunek użytkownika. Numer partii i termin ważności nieustalone."
