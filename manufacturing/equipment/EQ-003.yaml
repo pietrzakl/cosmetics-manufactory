@@ -1,0 +1,25 @@
+equipment_id: EQ-003
+name: "Mieszadło magnetyczne z grzaniem i regulacją temperatury"
+category: mixing_heating
+model: "85-2"
+manufacturer: null
+serial_number: null
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+purchase_date: null
+temperature_controller_model: "LKTC-B1-T"
+speed_control: manual_knob
+temperature_control: digital
+speed_range_rpm: null
+temperature_range_c: null
+temperature_accuracy_c: null
+heating_power_w: null
+maximum_working_volume_ml: null
+measurement_control:
+  procedure_ref: "quality/sop/SOP-007-calibration.md"
+  last_check_on: null
+  status: NOT_DOCUMENTED
+  acceptance_criteria: null
+regulatory_status: HOBBY_ONLY
+data_source: equipment_photo
+notes: "Model 85-2 i oznaczenie regulatora LKTC-B1-T odczytane z panelu. Widoczna płyta grzewcza, pokrętło regulacji obrotów i cyfrowy regulator temperatury. Parametry techniczne i numer seryjny niepotwierdzone. Przed udokumentowaną produkcją sprawdzić działanie mieszania oraz stabilność i odchylenie temperatury cieczy względem sprawdzonego termometru odniesienia."
