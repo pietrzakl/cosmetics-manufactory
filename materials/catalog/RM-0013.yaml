@@ -1,0 +1,14 @@
+material_id: RM-0013
+name: "Olej jojoba nierafinowany"
+inci: "Simmondsia Chinensis (Jojoba) Seed Oil"
+category: liquid_wax
+grade: cosmetic
+processing: unrefined
+brand: "Chmara Blend"
+supplier: "Zarzeccy Drogerie Sp. z o.o."
+supplier_role: distributor
+supplier_website: "https://sklep.zrobswojkosmetyk.pl"
+cas: "90045-98-0"
+ec: "289-964-3"
+specification_ref: null
+data_source: product_label
