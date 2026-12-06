@@ -1,0 +1,14 @@
+material_id: RM-0008
+name: "FEOG — konserwant"
+inci: "Phenoxyethanol (and) Ethylhexylglycerin"
+category: preservative_blend
+grade: cosmetic
+brand: "Chmara Blend"
+supplier: "Zarzeccy Drogerie Sp. z o.o."
+supplier_role: distributor
+cas: ["122-99-6", "70445-33-9"]
+ec: ["204-589-7", "408-080-2"]
+ean: "5902385908825"
+specification_ref: null
+data_source: product_label
+notes: "INCI wyprowadzone z nazw chemicznych i numerów CAS na etykiecie. Proporcje składników niepodane. Etykieta zawiera ostrzeżenia CLP; przed użyciem sprawdzić SDS i zalecenia dozowania dostawcy."
