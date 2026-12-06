@@ -1,0 +1,14 @@
+material_id: RM-0001
+name: "Gliceryna 99,5%"
+inci: Glycerin
+category: humectant
+grade: cosmetic
+purity_percent: 99.5
+cas: "56-81-5"
+ec: "200-289-5"
+brand: "Chmara Blend"
+supplier: "Zarzeccy Drogerie Sp. z o.o."
+supplier_role: distributor
+supplier_website: "https://sklep.zrobswojkosmetyk.pl"
+specification_ref: null
+data_source: product_label
