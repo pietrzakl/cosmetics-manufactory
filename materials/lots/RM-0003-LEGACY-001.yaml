@@ -1,0 +1,16 @@
+lot_id: RM-0003-LEGACY-001
+material_id: RM-0003
+supplier_lot: "L2902202803496"
+received_on: null
+expires_on: "2028-02-29"
+expiry_type: best_before
+country_of_origin: India
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+nominal_package_g: null
+nominal_package_ml: null
+quantity_g: null
+quantity_ml: null
+quantity_remaining_percent: 100
+quantity_accuracy: ESTIMATED
+notes: "Pełne opakowanie według użytkownika. Nominalna masa lub objętość nieczytelna na zdjęciach; nie oszacowano masy."
