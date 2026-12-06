@@ -1,0 +1,24 @@
+equipment_id: EQ-004
+name: "Homogenizator wysokoobrotowy"
+category: homogenization
+model: "FSH-2A"
+manufacturer: null
+serial_number: null
+record_origin: LEGACY
+inventory_date: "2026-12-06"
+purchase_date: null
+speed_control: manual_knob
+speed_display: digital
+speed_range_rpm: null
+motor_power_w: null
+maximum_working_volume_ml: null
+maximum_continuous_operation_min: null
+probe_dimensions_mm: null
+measurement_control:
+  procedure_ref: "quality/sop/SOP-007-calibration.md"
+  last_check_on: null
+  status: NOT_DOCUMENTED
+  acceptance_criteria: null
+regulatory_status: HOBBY_ONLY
+data_source: equipment_photo
+notes: "Model FSH-2A odczytany z panelu. Widoczne pokrętło regulacji obrotów i wyświetlacz, oznaczenie skali x10000. Nie potwierdzono parametrów technicznych konkretnego egzemplarza ani konfiguracji głowic. Do sprawdzenia: stan głowic, mocowanie, działanie regulacji obrotów i możliwość skutecznego czyszczenia elementów mających kontakt z produktem. Limity czasu pracy i objętości ustalić na podstawie instrukcji."
