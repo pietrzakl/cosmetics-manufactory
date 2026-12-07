@@ -1,0 +1,53 @@
+# Szkic rozwojowy, nie jest zatwierdzoną recepturą produkcyjną.
+# Po inwentaryzacji i przeliczeniu ługu należy przenieść do recipes/ zgodnie ze schematem total_formula.
+name: "Mydło premium CP — zwiększone pienienie"
+date: "2026-12-07"
+previous_draft_ref: "products/soaps/premium-cp/drafts/2026-12-06-high-lather.yaml"
+working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-07-001-working-log.md"
+plan_oils_confirmed_by_user: true
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: total_oils
+oils_total_g: 750
+reference: "Batch 14 — skład odniesienia niepotwierdzony"
+oils:
+  - {material_id: RM-0003, name: "Olej kokosowy", percent: 28, mass_g: 210}
+  - {material_id: RM-0033, name: "Oliwa z oliwek", percent: 24, mass_g: 180}
+  - {material_id: RM-0020, name: "Masło shea", percent: 15.4, mass_g: 115.5}
+  - {material_id: RM-0022, name: "Olej rycynowy", percent: 9, mass_g: 67.5}
+  - {material_id: RM-0021, name: "Masło kakaowe", percent: 7.6, mass_g: 57}
+  - {material_id: RM-0019, name: "Olej migdałowy", percent: 6, mass_g: 45}
+  - {material_id: RM-0035, name: "Olej słonecznikowy HO", percent: 5, mass_g: 37.5, identity_status: UNCONFIRMED}
+  - {material_id: RM-0013, name: "Jojoba", percent: 3, mass_g: 22.5}
+  - {material_id: RM-0017, name: "Lanolina", percent: 2, mass_g: 15}
+changes_percentage_points:
+  olive_oil: -6
+  coconut_oil: 4
+  castor_oil: 2
+lye:
+  superfat_percent: 5
+  water_to_naoh_mass_ratio: 2.3
+  naoh_g: null
+  water_g: null
+  calculation: "Przeliczyć w SoapCalc na podstawie właściwych typów tłuszczów i zweryfikować całkowitą ilość cieczy, w tym mleka."
+additives:
+  - {name: "Cukier", mass_g: null, target_range_g: [12, 15], notes: "Pierwsza próba: zachować dotychczasową dawkę, jeżeli zostanie potwierdzona; docelowo maksymalnie 15 g w tej iteracji."}
+  - {name: "Mleko kozie", mass_g: null}
+  - {name: "Jedwab", mass_g: null}
+  - {name: "Glinka", mass_g: null}
+  - {name: "Mleczan sodu", mass_g: null}
+  - {name: "Witamina E", mass_g: null, notes: "Potwierdzić, czy pozostaje w składzie premium."}
+  - {name: "Kompozycja zapachowa", mass_g: null, notes: "Opcjonalna; ustalić surowiec i limit IFRA dla mydła."}
+process:
+  cure_min_weeks: 6
+  notes: "Kontrolować temperaturę podczas żelowania ze względu na mleko i cukier."
+evaluation:
+  objective: "Większa obfitość i trwałość piany przy zachowaniu charakteru premium."
+  expected_tradeoffs: "Większa siła myjąca i potencjał wysuszający; ocenić również twardość i ewentualną kleistość."
+  compare_after_cure: ["obfitość piany", "stabilność piany", "kremowość", "twardość", "odczucie na skórze"]
+pending:
+  - "Potwierdzić poprzednią recepturę oraz dawki dodatków."
+  - "Potwierdzić tożsamość SOHO (RM-0035) i faktyczne partie materiałów; sprawdzić dostępną masę kokosu."
+  - "Przeliczyć NaOH i wodę oraz uzgodnić udział mleka."
+  - "Wyznaczyć wersję SemVer i zapisać pełną formułę total_formula."
+  - "Zweryfikować recepturę przed produkcją."

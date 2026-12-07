@@ -1,0 +1,44 @@
+record_id: "CL-2026-12-07-001"
+date: "2026-12-07"
+stage: pre_production
+regulatory_status: HOBBY_ONLY
+working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-07-001-working-log.md"
+recipe_ref: "products/soaps/premium-cp/drafts/2026-12-07-high-lather.yaml"
+procedure_refs:
+  - "quality/sop/SOP-001-hygiene.md"
+  - "quality/sop/SOP-002-cleaning.md"
+  - "quality/sop/SOP-004-naoh.md"
+  - "quality/sop/SOP-007-calibration.md"
+  - "manufacturing/facilities/kitchen-risk.md"
+line_clearance:
+  food_removed: null
+  unrelated_kitchen_items_removed: null
+  household_members_and_animals_excluded: null
+  dedicated_equipment_prepared: null
+  ventilation_confirmed: null
+  task_lighting_enabled: null
+surface_cleaning:
+  washing_confirmed: null
+  disinfection_confirmed: null
+  actual_disinfectant_ref: null
+  contact_time_confirmed: null
+  surfaces_dry_confirmed: null
+personal_protective_equipment:
+  hand_hygiene_confirmed: null
+  eye_protection_confirmed: null
+  chemical_resistant_gloves_confirmed: null
+  protective_clothing_confirmed: null
+  respiratory_protection_if_required_confirmed: null
+measurement_control:
+  scale_id: null
+  reference_mass_g: null
+  indicated_mass_g: null
+  acceptance_criterion: null
+  result: null
+lye_preparation:
+  compatible_vessel_and_secondary_containment: null
+  sds_reviewed: null
+  naoh_purity_confirmed: null
+  calculation_independently_verified: null
+status: PLANNED
+notes: "Kontrola otwarta na polecenie rozpoczęcia odmierzania. Brak deklaracji wykonania; wyniki z poprzedniego dnia nie zostały przeniesione."
