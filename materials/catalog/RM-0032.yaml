@@ -11,3 +11,11 @@ supplier: Armadillo
 specification_ref: null
 data_source: product_label
 notes: "Surowiec kosmetyczny według etykiety, gatunek czysty do analizy. Dokładna czystość procentowa niepodana. Oznakowanie GHS05 — substancja żrąca; przechowywać szczelnie, chronić przed wilgocią."
+
+purity_research:
+  checked_on: "2026-12-07"
+  status: UNCONFIRMED
+  candidate_product_url: "https://allegro.pl/produkt/wodorotlenek-sodu-armadillo-granulki-do-mydel-1-kg-dd874c0d-fd17-4ebf-a0c4-e8a2a1758ff3"
+  candidate_ean: "5904238133798"
+  purity_percent: null
+  notes: "Oferta Armadillo 1 kg potwierdza deklarowane zastosowanie do mydeł, nie podaje czystości procentowej. Zgodność EAN z posiadanym opakowaniem niepotwierdzona. Nie znaleziono SDS ani CoA przypisanego do tego produktu. Nie przenosić specyfikacji innych dostawców; uzyskać SDS i CoA dla partii 274.03.26.2P."
