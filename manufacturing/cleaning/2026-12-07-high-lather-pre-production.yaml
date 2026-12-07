@@ -11,15 +11,17 @@ procedure_refs:
   - "quality/sop/SOP-007-calibration.md"
   - "manufacturing/facilities/kitchen-risk.md"
 line_clearance:
-  food_removed: null
+  food_removed: true
   unrelated_kitchen_items_removed: null
   household_members_and_animals_excluded: null
+  household_members_excluded: true
+  animals_excluded: null
   dedicated_equipment_prepared: null
   ventilation_confirmed: null
   task_lighting_enabled: null
 surface_cleaning:
-  washing_confirmed: null
-  disinfection_confirmed: null
+  washing_confirmed: true
+  disinfection_confirmed: true
   actual_disinfectant_ref: null
   contact_time_confirmed: null
   surfaces_dry_confirmed: null
@@ -40,5 +42,5 @@ lye_preparation:
   sds_reviewed: null
   naoh_purity_confirmed: null
   calculation_independently_verified: null
-status: PLANNED
-notes: "Kontrola otwarta na polecenie rozpoczęcia odmierzania. Brak deklaracji wykonania; wyniki z poprzedniego dnia nie zostały przeniesione."
+status: PARTIALLY_DOCUMENTED
+notes: "Użytkownik potwierdził posprzątanie kuchni, usunięcie żywności, umycie i dezynfekcję blatów oraz wyproszenie domowników. Nie potwierdzono osobno zwierząt, pozostałych przedmiotów kuchennych, suchości, preparatu i czasu kontaktu ani wyposażenia ochronnego i kontroli wagi."
