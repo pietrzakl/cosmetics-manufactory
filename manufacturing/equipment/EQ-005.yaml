@@ -1,0 +1,38 @@
+equipment_id: EQ-005
+name: "Mieszadło mechaniczne nadstawne"
+category: overhead_mixing
+model: null
+front_panel_label: "Precision Booster Electric Mixer"
+rating_plate_label: "Electric Mixer"
+manufacturer: null
+serial_number: "260702010"
+manufacture_date: "2026-07"
+manufacture_date_precision: month
+country_marking: "Made in China"
+supply_voltage_v_label: 220
+supply_frequency_hz: 50
+motor_power_w: 200
+record_origin: LEGACY
+inventory_date: "2026-12-07"
+purchase_date: null
+speed_control: manual_knob
+speed_display: null
+speed_range_rpm: null
+timer_control: manual_knob
+timer_scale_visible_max: 120
+timer_unit: null
+impeller:
+  type: "Dwupłatowe mieszadło z zakrzywionymi łopatkami"
+  material: null
+  diameter_mm: null
+shaft_material: null
+maximum_working_volume_ml: null
+maximum_continuous_operation_min: null
+measurement_control:
+  procedure_ref: "quality/sop/SOP-007-calibration.md"
+  last_check_on: null
+  status: NOT_DOCUMENTED
+  acceptance_criteria: null
+regulatory_status: HOBBY_ONLY
+data_source: "equipment_photos, user_report"
+notes: "Parametry z tabliczki znamionowej i zdjęć. Brak jednoznacznego modelu, producenta, jednostki skali timera i zakresu obrotów. Wał i łopatki wyglądają na metalowe; gatunek materiału i odporność na masę alkaliczną niepotwierdzone. Użytkownik preferuje mieszadło względem blendera do mydła CP. Przed zastosowaniem sprawdzić mocowanie statywu, zabezpieczenie naczynia, zgodność z lokalnym zasilaniem, stan elektryczny, odporność materiałów kontaktowych i czyszczenie. Pracować na małych obrotach z zanurzonym wirnikiem, bez leja i rozprysków; wyłączać przed zmianą położenia. Nie zakładać, że mieszadło gwarantuje stabilną emulsję."
