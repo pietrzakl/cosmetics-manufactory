@@ -30,7 +30,10 @@ personal_protective_equipment:
   eye_protection_confirmed: null
   chemical_resistant_gloves_confirmed: null
   protective_clothing_confirmed: null
-  respiratory_protection_if_required_confirmed: null
+  respiratory_protection_if_required_confirmed: true
+  mask_use_confirmed_by_user: true
+  mask_model_today: null
+  gloves_use_confirmed_by_user: true
 measurement_control:
   scale_id: null
   reference_mass_g: null
@@ -43,4 +46,4 @@ lye_preparation:
   naoh_purity_confirmed: null
   calculation_independently_verified: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził posprzątanie kuchni, usunięcie żywności, umycie i dezynfekcję blatów oraz wyproszenie domowników. Nie potwierdzono osobno zwierząt, pozostałych przedmiotów kuchennych, suchości, preparatu i czasu kontaktu ani wyposażenia ochronnego i kontroli wagi."
+notes: "Użytkownik potwierdził posprzątanie kuchni, usunięcie żywności, umycie i dezynfekcję blatów oraz wyproszenie domowników. Nie potwierdzono osobno zwierząt, pozostałych przedmiotów kuchennych, suchości, preparatu i czasu kontaktu ani kontroli wagi. Użytkownik następnie potwierdził maskę i rękawiczki; nie potwierdził osobno modelu maski, ochrony oczu, odporności chemicznej rękawic ani odzieży ochronnej."

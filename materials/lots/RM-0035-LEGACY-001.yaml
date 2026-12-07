@@ -11,3 +11,7 @@ quantity_ml: 300
 quantity_accuracy: ESTIMATED
 packaging: repackaged
 notes: "Około 300 ml według użytkownika, przelane do generycznego opakowania. Oryginalna etykieta niedostępna. Tożsamość interpretowana ze skrótu SOHO; do potwierdzenia przed użyciem. Nie przeliczano objętości na masę."
+
+identity_confirmation_on: "2026-12-07"
+identity_confirmation_source: user_report
+identity_confirmation_note: "Olej słonecznikowy potwierdzony przez użytkownika; wariant wysokooleinowy niepotwierdzony wprost. LEGACY i saldo bez zmian."

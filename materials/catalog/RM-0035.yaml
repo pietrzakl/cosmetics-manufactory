@@ -3,10 +3,12 @@ name: "Olej słonecznikowy wysokooleinowy (SOHO)"
 inci: "Helianthus Annuus (Sunflower) Seed Oil"
 category: oil
 variant: high_oleic
-identity_status: UNCONFIRMED
+identity_status: PARTIALLY_CONFIRMED
+botanical_identity_status: USER_CONFIRMED
+variant_identity_status: UNCONFIRMED
 supplier: null
 brand: null
 grade: null
 specification_ref: null
 data_source: user_report
-notes: "Użytkownik podał nazwę SOHO; zinterpretowano jako Sunflower Oil High Oleic w kontekście receptury mydła. Tożsamość i INCI do potwierdzenia, brak oryginalnej etykiety."
+notes: "Użytkownik podał nazwę SOHO; zinterpretowano jako Sunflower Oil High Oleic w kontekście receptury mydła. 2026-12-07 użytkownik potwierdził olej słonecznikowy; wariant wysokooleinowy nie został potwierdzony wprost. Brak oryginalnej etykiety i niezależnego potwierdzenia specyfikacji."
