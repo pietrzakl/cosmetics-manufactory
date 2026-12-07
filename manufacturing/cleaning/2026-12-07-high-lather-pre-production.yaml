@@ -26,6 +26,7 @@ surface_cleaning:
   contact_time_confirmed: null
   surfaces_dry_confirmed: null
 personal_protective_equipment:
+  overall_ppe_confirmed_by_user: true
   hand_hygiene_confirmed: null
   eye_protection_confirmed: null
   chemical_resistant_gloves_confirmed: null
@@ -41,9 +42,10 @@ measurement_control:
   acceptance_criterion: null
   result: null
 lye_preparation:
+  actual_vessel_material: borosilicate_glass
   compatible_vessel_and_secondary_containment: null
   sds_reviewed: null
   naoh_purity_confirmed: null
   calculation_independently_verified: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził posprzątanie kuchni, usunięcie żywności, umycie i dezynfekcję blatów oraz wyproszenie domowników. Nie potwierdzono osobno zwierząt, pozostałych przedmiotów kuchennych, suchości, preparatu i czasu kontaktu ani kontroli wagi. Użytkownik następnie potwierdził maskę i rękawiczki; nie potwierdził osobno modelu maski, ochrony oczu, odporności chemicznej rękawic ani odzieży ochronnej."
+notes: "Użytkownik potwierdził posprzątanie kuchni, usunięcie żywności, umycie i dezynfekcję blatów oraz wyproszenie domowników. Nie potwierdzono osobno zwierząt, pozostałych przedmiotów kuchennych, suchości, preparatu i czasu kontaktu ani kontroli wagi. Użytkownik następnie potwierdził maskę i rękawiczki; nie potwierdził osobno modelu maski, ochrony oczu, odporności chemicznej rękawic ani odzieży ochronnej. Następnie użytkownik potwierdził ogólnie środki ochrony osobistej oraz użycie szkła borokrzemowego do ługu. Szczegóły PPE, zgodność naczynia z gorącym NaOH, stan szkła i kuweta niepotwierdzone odrębnie."
