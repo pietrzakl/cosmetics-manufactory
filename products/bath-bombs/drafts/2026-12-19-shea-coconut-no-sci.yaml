@@ -1,0 +1,43 @@
+name: "Shea & Coconut — kule kąpielowe bez SCI"
+date: "2026-12-19"
+product_id: BATH-001
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: base_formula
+base_total_g: 1490
+nominal_total_g: 1500
+nominal_fragrance_g: 10
+sources:
+  - "https://4szpaki.pl/blog/post/jak-zrobic-kule-do-kapieli-musujace-kule-diy"
+  - "manufacturing/batches/BATH-001/2026/2026-12-06-001-working-log.md"
+  - "Uzgodnienie z użytkownikiem 2026-12-19: 10% tłuszczów względem nominalnego wsadu 1500 g, bez SCI i miki."
+ingredients:
+  - {material_id: RM-0024, name: "Soda oczyszczona", percent_of_base: 52.349, target_g: 780}
+  - {material_id: RM-0023, name: "Kwas cytrynowy", percent_of_base: 26.174, target_g: 390}
+  - {material_id: RM-0026, name: "Sól Epsom", percent_of_base: 11.409, target_g: 170}
+  - {material_id: RM-0020, name: "Masło shea rafinowane", percent_of_base: 6.711, target_g: 100}
+  - {material_id: RM-0003, name: "Olej kokosowy", percent_of_base: 3.356, target_g: 50}
+additional_ingredients:
+  - material_id: null
+    name: "Kompozycja zapachowa — do wyboru"
+    target_g: 10
+    notes: "10 g jest wyłącznie warunkowym planem (0,667% przy nominalnych 1500 g). Nie dodawać przed identyfikacją i potwierdzeniem przydatności oraz limitu IFRA kat. 9 dla kul kąpielowych. Jeśli wybrany RM-0036, dokument w katalogu podaje 0,45% dla kat. 9 (wyjątek dla mydła nie dotyczy kul); aktualność i zastosowanie wymagają sprawdzenia. Przy bazie 1490 g 10 g przekracza ten limit; nie stosować tej dawki."
+  - {material_id: RM-0002, name: "Woda różana", target_range_g: [0, 10], notes: "Opcjonalnie, tylko według konsystencji; dozować minimalnymi porcjami. Zważyć atomizer przed i po. Dodatkowa masa poza 1500 g."}
+excluded:
+  - {material_id: RM-0004, name: SCI, target_g: 0}
+  - {material_id: RM-0029, name: "Mika różana", target_g: 0}
+process:
+  - "Sprawdzić stanowisko, surowce, sprzęt i ochronę według SOP-001, SOP-002, SOP-003, SOP-005 i SOP-007."
+  - "W suchym naczyniu połączyć sodę, kwas cytrynowy i Epsom; ograniczyć pylenie."
+  - "Stopić masło shea i olej kokosowy (orientacyjnie 40–45°C); ostudzić do około 35–38°C, zachowując płynną konsystencję. Dodać tylko zweryfikowany zapach w dopuszczalnej dawce."
+  - "Stopniowo dodać fazę tłuszczową do proszków i wymieszać, aż masa daje się formować po ściśnięciu w dłoni."
+  - "Jeśli się rozpada, rozpylać wodę różaną jedynie małymi porcjami ok. 1 g lub mniejszymi, mieszać i oceniać po każdej porcji. Nie dążyć do zużycia zakresu 0–10 g; zatrzymać dodawanie po uzyskaniu spoistości."
+  - "Uformować kule, oznaczyć partię, pozostawić w suchym, chłodnym miejscu 24–48 h; szczelnie pakować dopiero po wysuszeniu."
+evaluation:
+  - "Po wysuszeniu odnotować liczbę, masę, twardość, pęknięcia, pęcznienie i przywieranie."
+  - "Przed użyciem ocenić musowanie, film tłuszczowy, osad, łatwość zmywania, śliskość i brak trwałej piany; brak emulgatora może powodować osad oleju i śliską wannę."
+  - "Porównać pH w zadanym rozcieńczeniu i warunkach z kontrolą wody, udokumentować metodę i ograniczenia."
+pending:
+  - "Potwierdzić gatunek, etykiety, daty i opakowania faktycznie użytych surowców. RM-0023 jest planowanym kwasem; RM-0025 to inny wpis z szacowanym saldem 360 g, poniżej potrzebnych 390 g."
+  - "Wybrać i zweryfikować zapach przed dozowaniem; bez potwierdzenia nie dodawać. Pełna formuła i procenty do obliczenia dopiero po decyzji o zapachu i ilości wody."
+  - "Kontrola przedprodukcyjna, rzeczywiste ilości, loty, proces, rozliczenie i QC pozostają otwarte."
