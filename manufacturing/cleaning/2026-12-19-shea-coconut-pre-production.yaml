@@ -11,7 +11,9 @@ procedure_refs:
   - "quality/sop/SOP-003-materials.md"
   - "quality/sop/SOP-007-calibration.md"
   - "manufacturing/facilities/kitchen-risk.md"
-data_source: null
+data_source: user_report
+preparation_per_procedure_confirmed: true
+confirmation_timing: retrospective_during_production
 line_clearance:
   food_removed: null
   unrelated_kitchen_items_removed: null
@@ -28,6 +30,7 @@ surface_cleaning:
   dry_confirmed: null
   visual_check_confirmed: null
 personal_protective_equipment:
+  applied_confirmed_by_user: true
   mask_in_use: null
   protective_eyewear_in_use: null
   gloves_in_use: null
@@ -35,5 +38,5 @@ measurement_control:
   scale_check_confirmed: null
   thermometer_check_confirmed: null
 materials_check_confirmed: null
-status: PENDING
-notes: "Kontrola otwarta na potrzeby partii roboczej. Brak potwierdzeń faktycznego wykonania; nie przenosić automatycznie zapisów poprzedniej partii."
+status: PARTIALLY_DOCUMENTED
+notes: "2026-12-19: użytkownik retrospektywnie potwierdził, że przed produkcją przygotował stanowisko według procedury i zastosował środki BHP. Zapisano deklarację ogólną wykonania; wyniki poszczególnych kontroli, rzeczywiste środki ochrony, preparat dezynfekcyjny i czas kontaktu oraz kontrola przyrządów nie zostały osobno zadeklarowane. Nie przenoszono szczegółów z poprzedniej partii. Brak niezależnego zwolnienia stanowiska."
