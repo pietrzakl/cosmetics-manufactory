@@ -41,3 +41,9 @@ pending:
   - "Potwierdzić gatunek, etykiety, daty i opakowania faktycznie użytych surowców. RM-0023 jest planowanym kwasem; RM-0025 to inny wpis z szacowanym saldem 360 g, poniżej potrzebnych 390 g."
   - "Wybrać i zweryfikować zapach przed dozowaniem; bez potwierdzenia nie dodawać. Pełna formuła i procenty do obliczenia dopiero po decyzji o zapachu i ilości wody."
   - "Kontrola przedprodukcyjna, rzeczywiste ilości, loty, proces, rozliczenie i QC pozostają otwarte."
+lessons_learned:
+  - source: "manufacturing/batches/BATH-001/2026/2026-12-19-001-working-log.md"
+    date: "2026-12-19"
+    observation: "Po zastosowaniu rozpuszczonych tłuszczów kule były bardzo miękkie, trudno wychodziły z formy i szybko deformowały się na blasze do kształtu bułek (deklaracja użytkownika)."
+    hypothesis: "Płynna faza tłuszczowa i jej wysoki udział mogą sprzyjać utracie kształtu; wpływu temperatury i proporcji nie rozdzielono eksperymentalnie."
+    next_trial: "Zgodnie z decyzją użytkownika nie topić tłuszczów; użyć ich w stanie plastycznym, rozetrzeć z proszkami i mieszać dłużej bez podgrzewania. Kontrolować temperaturę masy, odnotować czas mieszania, spoistość, łatwość rozformowania i odkształcenie podczas stygnięcia. Porównać z bieżącą partią. Pierwotny plan procesu i gramatury pozostają niezmienione; metoda kolejnej próby niezwalidowana."

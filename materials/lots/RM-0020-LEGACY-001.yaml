@@ -8,6 +8,6 @@ expiry_type: expiry
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 1000
-quantity_g: 849
+quantity_g: 748
 quantity_accuracy: ESTIMATED
-notes: "90% opakowania 1 kg według użytkownika. Data ważności na etykiecie: 06.2028; zapisano koniec miesiąca. Rozchód 2026-12-06-001: 51 g; saldo przed 900, po 849 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu."
+notes: "90% opakowania 1 kg według użytkownika. Data ważności na etykiecie: 06.2028; zapisano koniec miesiąca. Rozchód 2026-12-06-001: 51 g; saldo przed 900, po 849 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu. Rozchód 2026-12-19-001: 101 g; saldo przed 849, po 748 g (szacunkowe). Źródło: naważka deklarowana przez użytkownika i zakończenie formowania. Przypisanie robocze do jedynego zinwentaryzowanego wpisu shea; użycie konkretnego opakowania niepotwierdzone osobno."

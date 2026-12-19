@@ -6,6 +6,6 @@ expires_on: null
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 5000
-quantity_g: 4320
+quantity_g: 4150
 quantity_accuracy: ESTIMATED
-notes: "90% opakowania 5 kg według użytkownika. Numer partii i data trwałości niewidoczne na zdjęciu. Rozchód 2026-12-06-001: 180 g; saldo przed 4500, po 4320 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu."
+notes: "90% opakowania 5 kg według użytkownika. Numer partii i data trwałości niewidoczne na zdjęciu. Rozchód 2026-12-06-001: 180 g; saldo przed 4500, po 4320 g (szacunkowe). Przypisanie do jedynego zinwentaryzowanego wpisu. Rozchód 2026-12-19-001: 170 g; saldo przed 4320, po 4150 g (szacunkowe). Źródło: naważka deklarowana przez użytkownika i zakończenie formowania. Przypisanie robocze do jedynego zinwentaryzowanego wpisu Epsom; numer partii producenta nieustalony."
