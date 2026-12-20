@@ -10,6 +10,6 @@ expiry_label_partial: "24.06.202?"
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_ml: 200
-quantity_ml: 80
-quantity_accuracy: ESTIMATED
-notes: "40% opakowania 200 ml według użytkownika. Naklejka wyblakła; numer partii niepotwierdzony. Według użytkownika rok ważności to 2028 lub 2029; przyjęto wcześniejszą datę 24.06.2028. Nie przeliczano objętości na masę."
+quantity_ml: null
+quantity_accuracy: UNKNOWN
+notes: "40% opakowania 200 ml według użytkownika. Naklejka wyblakła; numer partii niepotwierdzony. Według użytkownika rok ważności to 2028 lub 2029; przyjęto wcześniejszą datę 24.06.2028. Nie przeliczano objętości na masę. Poprzednie saldo ewidencyjne 80 ml (szacunkowe z 2026-12-06). Rozchód SOAP-001/2026-12-07-001: 22 g; rozchód SOAP-001/2026-12-20-001: 22 g. Obydwa zaksięgowane 2026-12-20, przypisanie robocze do jedynego zinwentaryzowanego wpisu. Salda przed rzeczywistym zużyciem i po nieustalone w porównywalnych jednostkach; nie przeliczano g na ml bez danych gęstości. "

@@ -7,6 +7,6 @@ country_of_origin: Spain
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_ml: 1000
-quantity_ml: 150
-quantity_accuracy: ESTIMATED
-notes: "15% opakowania 1 l według użytkownika. Data trwałości niewidoczna na zdjęciach. Nie przeliczano objętości na masę."
+quantity_ml: null
+quantity_accuracy: UNKNOWN
+notes: "15% opakowania 1 l według użytkownika. Data trwałości niewidoczna na zdjęciach. Nie przeliczano objętości na masę. Poprzednie saldo ewidencyjne 150 ml (szacunkowe z 2026-12-06). Rozchód SOAP-001/2026-12-07-001: 45 g; rozchód SOAP-001/2026-12-20-001: 45 g. Obydwa zaksięgowane 2026-12-20, przypisanie robocze do jedynego zinwentaryzowanego wpisu. Salda przed rzeczywistym zużyciem i po nieustalone w porównywalnych jednostkach; nie przeliczano g na ml bez danych gęstości. "

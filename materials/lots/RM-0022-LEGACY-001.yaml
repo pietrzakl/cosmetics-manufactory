@@ -8,6 +8,6 @@ expiry_type: best_before
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_ml: 1000
-quantity_ml: 800
-quantity_accuracy: ESTIMATED
-notes: "80% opakowania 1 l według użytkownika. Data na etykiecie 10/2027 odczytana z rozmytego zdjęcia; przyjęto koniec miesiąca. Numer partii nieustalony. Nie przeliczano objętości na masę."
+quantity_ml: null
+quantity_accuracy: UNKNOWN
+notes: "80% opakowania 1 l według użytkownika. Data na etykiecie 10/2027 odczytana z rozmytego zdjęcia; przyjęto koniec miesiąca. Numer partii nieustalony. Nie przeliczano objętości na masę. Poprzednie saldo ewidencyjne 800 ml (szacunkowe z 2026-12-06). Rozchód SOAP-001/2026-12-07-001: 67 g; rozchód SOAP-001/2026-12-20-001: 67 g. Obydwa zaksięgowane 2026-12-20, przypisanie robocze do jedynego zinwentaryzowanego wpisu. Salda przed rzeczywistym zużyciem i po nieustalone w porównywalnych jednostkach; nie przeliczano g na ml bez danych gęstości. "

@@ -7,6 +7,6 @@ expiry_precision: month
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 250
-quantity_g: 125
+quantity_g: 114
 quantity_accuracy: ESTIMATED
-notes: "50% opakowania 250 g według użytkownika. Najlepiej zużyć przed końcem 09.2027. Stężenie nieustalone."
+notes: "50% opakowania 250 g według użytkownika. Najlepiej zużyć przed końcem 09.2027. Stężenie nieustalone. Rozchód SOAP-001/2026-12-07-001: 5.5 g, zaksięgowany retrospektywnie 2026-12-20; poprzednie saldo ewidencyjne 125 g, po 119.5 g. Rozchód SOAP-001/2026-12-20-001: 5.5 g; saldo po 114 g. Przypisanie robocze do jedynego zinwentaryzowanego wpisu; rzeczywisty lot niepotwierdzony osobno."

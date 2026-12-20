@@ -11,6 +11,6 @@ nominal_package_g: null
 nominal_package_ml: null
 quantity_g: null
 quantity_ml: null
-quantity_remaining_percent: 100
-quantity_accuracy: ESTIMATED
-notes: "Pełne opakowanie według użytkownika. Nominalna masa lub objętość nieczytelna na zdjęciach; nie oszacowano masy."
+quantity_remaining_percent: null
+quantity_accuracy: UNKNOWN
+notes: "Pełne opakowanie według użytkownika. Nominalna masa lub objętość nieczytelna na zdjęciach; nie oszacowano masy. Historyczna deklaracja 100% z 2026-12-06. Aktualny poziom nieznany; zob. RM-0003-unallocated-consumption.md (wspólne nierozdzielone rozchody na poziomie surowca, nie przypisano żadnej ilości do tego opakowania)."

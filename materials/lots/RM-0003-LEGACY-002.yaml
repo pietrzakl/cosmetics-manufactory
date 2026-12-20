@@ -10,7 +10,7 @@ nominal_package_g: null
 nominal_package_ml: null
 quantity_g: null
 quantity_ml: null
-quantity_remaining_percent: 100
-quantity_accuracy: ESTIMATED
+quantity_remaining_percent: null
+quantity_accuracy: UNKNOWN
 package_count: 1
-notes: "Drugie pełne opakowanie RM-0003 (100%). Użytkownik potwierdził identyczny numer partii i datę trwałości jak pierwszego opakowania. Gramatura nadal nieustalona."
+notes: "Drugie pełne opakowanie RM-0003 (100%). Użytkownik potwierdził identyczny numer partii i datę trwałości jak pierwszego opakowania. Gramatura nadal nieustalona. Historyczna deklaracja 100% z 2026-12-06. Aktualny poziom nieznany; zob. RM-0003-unallocated-consumption.md (wspólne nierozdzielone rozchody na poziomie surowca, nie przypisano żadnej ilości do tego opakowania)."

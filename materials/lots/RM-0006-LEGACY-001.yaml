@@ -7,6 +7,8 @@ expiry_precision: month
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_g: 100
-quantity_g: 20
+quantity_g: 0
 quantity_accuracy: ESTIMATED
-notes: "20% opakowania 100 g według użytkownika. Najlepiej zużyć przed końcem 10.2027."
+notes: "20% opakowania 100 g według użytkownika. Najlepiej zużyć przed końcem 10.2027. Rozchód SOAP-001/2026-12-07-001: 8 g, zaksięgowany retrospektywnie 2026-12-20; poprzednie saldo ewidencyjne 20 g, po 12 g (historyczny szacunek, niespójny z późniejszym zerem). Rozchód SOAP-001/2026-12-20-001: 4.63 g; saldo po 0 g (wyczerpany, deklaracja). Przypisanie robocze do jedynego zinwentaryzowanego wpisu; rzeczywisty lot niepotwierdzony osobno. Użytkownik potwierdził wyczerpanie zapasu 2026-12-20. Dawny szacunek 20 g nie odpowiada faktycznym stanom; arytmetyczny szacunek po obu naważkach wynosiłby 7.37 g. Przyjęto 0 g według deklaracji, nie zapisano fikcyjnej dostawy ani dodatkowego rozchodu. Saldo po wcześniejszej partii nie jest wiarygodnym pomiarem."
+
+quantity_remaining_description: "Wyczerpane — deklaracja użytkownika 2026-12-20."

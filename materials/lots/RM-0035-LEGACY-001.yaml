@@ -7,10 +7,10 @@ opened_on: null
 record_origin: LEGACY
 inventory_date: "2026-12-06"
 nominal_package_ml: null
-quantity_ml: 300
-quantity_accuracy: ESTIMATED
+quantity_ml: null
+quantity_accuracy: UNKNOWN
 packaging: repackaged
-notes: "Około 300 ml według użytkownika, przelane do generycznego opakowania. Oryginalna etykieta niedostępna. Tożsamość interpretowana ze skrótu SOHO; do potwierdzenia przed użyciem. Nie przeliczano objętości na masę."
+notes: "Około 300 ml według użytkownika, przelane do generycznego opakowania. Oryginalna etykieta niedostępna. Tożsamość interpretowana ze skrótu SOHO; do potwierdzenia przed użyciem. Nie przeliczano objętości na masę. Poprzednie saldo ewidencyjne 300 ml (szacunkowe z 2026-12-06). Rozchód SOAP-001/2026-12-07-001: 39 g; rozchód SOAP-001/2026-12-20-001: 39 g. Obydwa zaksięgowane 2026-12-20, przypisanie robocze do jedynego zinwentaryzowanego wpisu. Salda przed rzeczywistym zużyciem i po nieustalone w porównywalnych jednostkach; nie przeliczano g na ml bez danych gęstości. Wariant wysokooleinowy nadal niepotwierdzony."
 
 identity_confirmation_on: "2026-12-07"
 identity_confirmation_source: user_report
