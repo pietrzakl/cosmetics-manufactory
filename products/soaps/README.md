@@ -1,3 +1,16 @@
 # Mydła CP i inne
 
-Brak zarejestrowanych danych. Uzupełniać wyłącznie na podstawie rzeczywistych zapisów.
+## Wykonane partie
+
+**[Spis partii mydeł z nazwami wariantów i dziennikami produkcji](../../manufacturing/batches/README.md#mydła-soap-001)**
+
+W dziennikach znajdują się rzeczywiste naważki, zapachy, przebieg produkcji, obserwacje i kontrole.
+
+## Receptury robocze — Premium CP
+
+- [High Lather — szkic z 2026-12-06](premium-cp/drafts/2026-12-06-high-lather.yaml).
+- [High Lather — szkic z 2026-12-07](premium-cp/drafts/2026-12-07-high-lather.yaml).
+
+Receptury są szkicami rozwojowymi; nie stanowią formalnego zatwierdzenia do produkcji komercyjnej.
+
+[Powrót do strony głównej](../../README.md)
