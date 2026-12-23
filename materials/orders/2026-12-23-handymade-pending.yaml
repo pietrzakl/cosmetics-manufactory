@@ -1,0 +1,11 @@
+retailer: "HandyMade"
+order_number: null
+ordered_on: null
+recorded_on: "2026-12-23"
+status: "AWAITING_DELIVERY"
+delivery: "GLS"
+subtotal_pln_gross: 196.93
+shipping_pln_gross: 31.99
+total_pln_gross: 228.92
+items: [{"name":"Sól z Morza Martwego","product_code":"SOL010_1","quantity":1000,"unit":"g","price_pln_gross":35.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Mirystynian izopropylu IPM 98%","product_code":"ALK005_500","quantity":500,"unit":"ml","price_pln_gross":33.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Pentylene Glycol ECO","product_code":"KON111_100","quantity":100,"unit":"ml","price_pln_gross":53.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Olej arganowy tłoczony na zimno, dezodoryzowany BIO","product_code":"OL006_100","quantity":100,"unit":"ml","price_pln_gross":44.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Olejek zapachowy Green Tea","product_code":"VO344_10","quantity":10,"unit":"ml","price_pln_gross":11.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Olejek zapachowy kruszony melon","product_code":"VO238_10","quantity":10,"unit":"ml","price_pln_gross":7.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"},{"name":"Olejek zapachowy miodowo słodkie mango","product_code":"VO279_10","quantity":10,"unit":"ml","price_pln_gross":7.99,"supplier_lot":null,"expires_on":null,"received_on":null,"material_id":null,"status":"AWAITING_DELIVERY"}]
+notes: "Źródło: zrzut podsumowania zamówienia użytkownika. Nie doliczać do ewidencji magazynowej; katalog i loty utworzyć po identyfikacji opakowań. Dokumentacja oczekiwana. Nazwy handlowe nie potwierdzają składu ani roli surowca."

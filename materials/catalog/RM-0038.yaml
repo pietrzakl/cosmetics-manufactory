@@ -1,0 +1,18 @@
+material_id: "RM-0038"
+name: "Witamina E — miks naturalnych tokoferoli ≥70%"
+inci: "Tocopherol, Helianthus Annuus Seed Oil"
+category: "antioxidant"
+grade: "cosmetic"
+supplier: "ESENT — STUDIO Ewa Talarczyk-Skowrońska"
+supplier_role: "distributor"
+supplier_website: "https://esent.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+ean: "5902574359018"
+active_matter_percent_min: 70
+cas: ["59-02-9","8001-21-6"]
+storage: "Szczelnie w chłodnym, wentylowanym miejscu; z dala od silnych kwasów, zasad i utleniaczy."
+notes: "Miks wolnych tokoferoli w oleju słonecznikowym; odrębny od RM-0009 (octan tokoferolu)."
+documentation_status: "PARTIALLY_DOCUMENTED"
+documents: {"coa":{"ref":"materials/documents/RM-0038/coa/047b049e778fb3c6caeebcd1d508fe8a9227821c5ce4df691ff9d11cd4671dc7.pdf","date":"2026-12-22","version":null,"source_url":null,"lot":"LOT0024991"},"sds":{"ref":"materials/documents/RM-0038/sds/26f95b63fe6cdc4b11181e51ffb6d5f8879132702c242ae0cd2922ce71412728.pdf","date":"2026-11","version":"2.0","source_url":null,"lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

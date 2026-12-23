@@ -1,0 +1,22 @@
+lot_id: "RM-0039-2026-12-23-001"
+material_id: "RM-0039"
+supplier_lot: "L0426"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2027-10-31"
+expiry_type: "best_before"
+expiry_precision: "month"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_g: 200
+purchased_quantity_g: 200
+quantity_g: 200
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 38.7
+documentation_status: "DOCUMENTS_PENDING"
+record_status: "RECEIVED_NOT_RELEASED"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Etykieta: najlepiej zużyć przed końcem 10.2027; dystrybutor ESENT, sprzedawca MR. Dokumentów brak."

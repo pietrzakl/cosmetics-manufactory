@@ -1,0 +1,24 @@
+lot_id: "RM-0038-2026-12-23-001"
+material_id: "RM-0038"
+supplier_lot: "LOT0024991"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-12-08"
+expiry_type: "best_before"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_ml: 30
+purchased_quantity_ml: 30
+quantity_ml: 30
+quantity_accuracy: "ESTIMATED"
+retailer: "ESENT"
+order_reference: "PARAGON-44807"
+purchase_price_pln_gross: 32.99
+manufactured_on: "2026-12-08"
+documentation_status: "PARTIALLY_DOCUMENTED"
+record_status: "RECEIVED_NOT_RELEASED"
+document_refs: {"coa":"materials/documents/RM-0038/coa/047b049e778fb3c6caeebcd1d508fe8a9227821c5ce4df691ff9d11cd4671dc7.pdf","sds":"materials/documents/RM-0038/sds/26f95b63fe6cdc4b11181e51ffb6d5f8879132702c242ae0cd2922ce71412728.pdf"}
+lot_specific_coa: "materials/documents/RM-0038/coa/047b049e778fb3c6caeebcd1d508fe8a9227821c5ce4df691ff9d11cd4671dc7.pdf"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "CoA zgodny z etykietą; tokoferole ogółem 70,98%. TDS nieprzekazana."

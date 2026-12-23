@@ -1,0 +1,20 @@
+material_id: "RM-0037"
+name: "Alkohol cetylowy — ESENT"
+inci: "Cetyl Alcohol"
+category: "fatty_alcohol"
+grade: "cosmetic"
+supplier: "ESENT — STUDIO Ewa Talarczyk-Skowrońska"
+supplier_role: "distributor"
+supplier_website: "https://esent.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+cas: "36653-82-4"
+ec: "253-149-0"
+ean: "5902574350855"
+purity_label: ">99%"
+specification_min_percent: 98
+storage: "Szczelnie, sucho, chłodno, zacienione, wentylowane; z dala od kwasów i utleniaczy."
+notes: "Różnica czystości etykiety i CoA do wyjaśnienia. Pochodzenie nieustalone."
+documentation_status: "DOCUMENT_DISCREPANCY"
+documents: {"coa":{"ref":"materials/documents/RM-0037/coa/2a3a3bce6dc57b72111fe7737dd648ed4301051da14eb99840ad6c9022358b59.pdf","date":"2026-12-22","version":null,"source_url":null,"lot":"AC20260318"},"sds":{"ref":"materials/documents/RM-0037/sds/c59e69582910e0bb58d7e7a347deac0c2c0f729d50c87c1ab4d666ea83f08e9e.pdf","date":"2026-08","version":"2.0","source_url":null,"lot":null},"tds":{"ref":"materials/documents/RM-0037/tds/4103b06c76faed36959dc700967e114e3bb7087be436a972ebf48e423917f254.pdf","date":"2026-08","version":"1.0","source_url":null,"lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

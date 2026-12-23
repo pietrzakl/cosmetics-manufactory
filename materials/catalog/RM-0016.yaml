@@ -10,4 +10,9 @@ cas: "96690-41-4"
 active_matter_percent: null
 specification_ref: null
 data_source: product_label
-notes: "Skład odczytany z dwóch zdjęć etykiety; Phenoxyethanol i Ethylhexylglycerin wymienione jako składniki. Stężenie hydrolizatu oraz konserwantów nieustalone."
+notes: "Historyczna partia LEGACY: stężenie hydrolizatu i konserwantów nieustalone. Dla nowej partii P/N-90/26 TDS/SDS v3.0: roztwór wodny 99,4%, łącznie 0,6% konserwantów; sucha masa min. 16%, rzeczywista 18% wg CoA. Nie przenosić wyniku na stare partie."
+
+storage: "10–20°C, szczelnie, sucho, bez światła; po otwarciu warunki chłodnicze i możliwie szybkie zużycie wg TDS"
+documentation_status: "PARTIALLY_DOCUMENTED"
+documents: {"coa":{"ref":"materials/documents/RM-0016/coa/ed1e093e1a266bd004271950418002fb2cb152f461340e77da789d1bc03cbdbb.pdf","date":"2026-09-15","version":null,"source_url":null,"lot":"P/N-90/26"},"sds":{"ref":"materials/documents/RM-0016/sds/615db7352dabf7916a8f02b0b3bd0e3bac35b007539ce11a714a53f3ac2d437e.pdf","date":"2026-10","version":"3.0","source_url":null,"lot":null},"tds":{"ref":"materials/documents/RM-0016/tds/46b6eed70540e39e2a71d7efab3fe4dae183c39a09026fade30841dcab70d090.pdf","date":"2026-10","version":"3.0","source_url":null,"lot":null}}
+document_archive_mode: "MANUAL — oryginały dostarczone przez użytkownika"

@@ -1,0 +1,23 @@
+lot_id: "RM-0043-2026-12-23-001"
+material_id: "RM-0043"
+supplier_lot: "20/04/26"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-04-20"
+expiry_type: "expiry"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_ml: 100
+purchased_quantity_ml: 100
+quantity_ml: 100
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 62.7
+documentation_status: "PARTIALLY_DOCUMENTED"
+record_status: "RECEIVED_NOT_RELEASED"
+document_refs: {"sds":"materials/documents/RM-0043/sds/f916d22adb2ad547f02748ebd1eee33b9dad15f15f827c827eb09efcc68e1b77.pdf","ifra":"materials/documents/RM-0043/ifra/cc8d3a2e18c2bc2732d6339a40f3707681f3e42b2455feef618d076a9eebccce.pdf","allergens":"materials/documents/RM-0043/allergens/966f8693cc42919b6a62aaebdb0264d15d481e811bd94861c64301840ea0d090.pdf"}
+lot_specific_coa: null
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "SDS, IFRA51 i alergeny ogólne, nie potwierdzono przypisania dokumentów do partii. Brak CoA."

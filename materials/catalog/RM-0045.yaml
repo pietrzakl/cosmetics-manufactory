@@ -1,0 +1,13 @@
+material_id: "RM-0045"
+name: "Glinka biała — Mydlane Rewolucje"
+inci: "Kaolin"
+category: "mineral_clay"
+grade: "cosmetic"
+supplier: "Mydlane Rewolucje"
+supplier_role: "distributor"
+supplier_website: "https://mydlanerewolucje.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+product_url: "https://mydlanerewolucje.pl/produkt/glinka-biala/"
+notes: "Odrębny od RM-0006 ze względu na dostawcę."
+documentation_status: "DOCUMENTS_PENDING"

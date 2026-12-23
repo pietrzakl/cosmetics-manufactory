@@ -1,0 +1,19 @@
+material_id: "RM-0043"
+name: "Kompozycja zapachowa — Róża"
+inci: null
+category: "fragrance"
+grade: null
+supplier: "Mydlane Rewolucje"
+supplier_role: "distributor"
+supplier_website: "https://mydlanerewolucje.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+variant: "Róża"
+product_url: "https://mydlanerewolucje.pl/produkt/kompozycja-zapachowa-roza/"
+ifra_amendment_documented: 51
+ifra_category_9_percent_documented: 19.767
+ifra_category_5A_percent_documented: 7.434
+notes: "Stężenia są deklaracjami ogólnego dokumentu IFRA, nie zaleceniami dawkowania ani potwierdzeniem bezpieczeństwa partii. INCI pełnej kompozycji niepotwierdzone."
+documentation_status: "PARTIALLY_DOCUMENTED"
+documents: {"sds":{"ref":"materials/documents/RM-0043/sds/f916d22adb2ad547f02748ebd1eee33b9dad15f15f827c827eb09efcc68e1b77.pdf","date":null,"version":null,"source_url":"https://drive.google.com/file/d/1_fwNiy0SlXQXeYHxoOxdqiTtntJW0med/view?usp=drivesdk","lot":null},"ifra":{"ref":"materials/documents/RM-0043/ifra/cc8d3a2e18c2bc2732d6339a40f3707681f3e42b2455feef618d076a9eebccce.pdf","date":"2024-02-06","version":"51","source_url":"https://drive.google.com/file/d/1DJXG3G8DZCeWw0e_7KcRSRVxq1xuSPGY/view?usp=drivesdk","lot":null},"allergens":{"ref":"materials/documents/RM-0043/allergens/966f8693cc42919b6a62aaebdb0264d15d481e811bd94861c64301840ea0d090.pdf","date":"2024-02-26","version":null,"source_url":"https://drive.google.com/file/d/1I5TN22yGeBb_NINXvMK_vqz5oGcHMgFD/view?usp=drivesdk","lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

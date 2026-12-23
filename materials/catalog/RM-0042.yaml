@@ -1,0 +1,19 @@
+material_id: "RM-0042"
+name: "Kompozycja zapachowa — Kawa"
+inci: null
+category: "fragrance"
+grade: null
+supplier: "Mydlane Rewolucje"
+supplier_role: "distributor"
+supplier_website: "https://mydlanerewolucje.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+variant: "Kawa"
+product_url: "https://mydlanerewolucje.pl/produkt/kompozycja-zapachowa-kawa/"
+ifra_amendment_documented: 51
+ifra_category_9_percent_documented: 100
+ifra_category_5A_percent_documented: 42
+notes: "Stężenia są deklaracjami ogólnego dokumentu IFRA, nie zaleceniami dawkowania ani potwierdzeniem bezpieczeństwa partii. INCI pełnej kompozycji niepotwierdzone."
+documentation_status: "PARTIALLY_DOCUMENTED"
+documents: {"sds":{"ref":"materials/documents/RM-0042/sds/20ddfc01b2e523a8d732c032d8548e07cbdcc9f2b3b8c68b6032d5ecb04864ef.pdf","date":null,"version":null,"source_url":"https://drive.google.com/file/d/1r1vB3s23pI7JIr6vBm6MNhKqtGr_TIWu/view?usp=drivesdk","lot":null},"ifra":{"ref":"materials/documents/RM-0042/ifra/7b925f37f3d556f42acf87515c5d2d54b3bb4d5d6dcfb4f0bd55439c50390529.pdf","date":"2024-08-26","version":"51","source_url":"https://drive.google.com/file/d/1S6KKQ4PfglrpDAAdP57VzJtOAE3a86uu/view?usp=drivesdk","lot":null},"allergens":{"ref":"materials/documents/RM-0042/allergens/d56f51588e2b4e4f04a8c97d53451f54af30680e73bbc6147b6b8027624c1421.pdf","date":"2024-08-26","version":null,"source_url":"https://drive.google.com/file/d/1zEsBHxz5A6PaF7RXPZwHv8EmXoFjga_t/view?usp=drivesdk","lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

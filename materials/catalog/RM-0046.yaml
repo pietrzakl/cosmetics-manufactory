@@ -1,0 +1,22 @@
+material_id: "RM-0046"
+name: "Wodorotlenek sodu — perełki STANLAB"
+inci: "Sodium Hydroxide"
+category: "saponification_agent"
+grade: "analytical"
+supplier: "STANLAB Sp. z o.o."
+supplier_role: "distributor"
+supplier_website: "https://www.stanlab.eu"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+grade_label: "czysty do analizy"
+cas: "1310-73-2"
+ec: "215-185-5"
+formula: "NaOH"
+purity_percent: null
+hazard_statements: ["H290","H314"]
+hazard_pictograms: ["GHS05"]
+product_url: "https://mydlanerewolucje.pl/produkt/wodorotlenek-sodu-do-mydel/"
+notes: "Odrębny od RM-0032, czystość partii do potwierdzenia CoA."
+documentation_status: "PARTIALLY_DOCUMENTED"
+documents: {"sds":{"ref":"materials/documents/RM-0046/sds/05e5e8533a9984c937d09b697330934f497412bb882ccde0f5eb227711bf098a.pdf","date":"2022-10-06","version":"7","source_url":"https://drive.google.com/file/d/1t_Mdvm4JXXCvmi0UT2lSw4SNbjuK55Dp/view?usp=drivesdk","lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

@@ -1,0 +1,17 @@
+{
+  "material_id": "RM-0046",
+  "document_type": "sds",
+  "source_url": "https://drive.google.com/file/d/1t_Mdvm4JXXCvmi0UT2lSw4SNbjuK55Dp/view?usp=drivesdk",
+  "resolved_url": "https://drive.google.com/file/d/1t_Mdvm4JXXCvmi0UT2lSw4SNbjuK55Dp/view?usp=drivesdk",
+  "catalog_declared_date_at_download": "2022-10-06",
+  "retrieved_at_utc": "2026-12-23T11:53:24.886Z",
+  "sha256": "05e5e8533a9984c937d09b697330934f497412bb882ccde0f5eb227711bf098a",
+  "bytes": 1390662,
+  "file": "05e5e8533a9984c937d09b697330934f497412bb882ccde0f5eb227711bf098a.pdf",
+  "supplier_lot": null,
+  "document_version": "7",
+  "original_filename": "Karta charakterystyki - Wodorotlenek sodu - Stanlab.pdf",
+  "source_type": "supplier_product_page_google_drive",
+  "archive_mode": "MANUAL",
+  "notes": "Oryginał dostawcy: przed nagłówkiem %PDF występuje krótki fragment HTML. Plik otwiera się w Poppler (12 stron), SHA-256 zgodny z plikiem z Google Drive; zachowano oryginał. Automatyczny archiwizator wymaga %PDF na początku; archiwizacja ręczna."
+}

@@ -1,0 +1,23 @@
+lot_id: "RM-0041-2026-12-23-001"
+material_id: "RM-0041"
+supplier_lot: "SW086260414"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-04-30"
+expiry_type: "best_before"
+expiry_precision: "month"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_g: 100
+purchased_quantity_g: 100
+quantity_g: 100
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 20.7
+packed_on: "2026-04-14"
+documentation_status: "DOCUMENTS_PENDING"
+record_status: "RECEIVED_NOT_RELEASED"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Pakowanie 14.04.2026, najlepiej zużyć przed końcem 04/28. SDS i CoA niepozyskane."

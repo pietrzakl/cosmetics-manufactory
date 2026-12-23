@@ -1,0 +1,19 @@
+material_id: "RM-0044"
+name: "Kompozycja zapachowa — Kokos"
+inci: null
+category: "fragrance"
+grade: null
+supplier: "Mydlane Rewolucje"
+supplier_role: "distributor"
+supplier_website: "https://mydlanerewolucje.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+variant: "Kokos"
+product_url: "https://mydlanerewolucje.pl/produkt/kompozycja-zapachowa-kokos/"
+ifra_amendment_documented: 51
+ifra_category_9_percent_documented: 10.4
+ifra_category_5A_percent_documented: 7.6
+notes: "SDS identyfikuje KOKOS 106972; pozostałość PIWONIA w niewidocznej warstwie tekstowej. Nie traktować deklarowanych stężeń IFRA jako zatwierdzonych limitów bez weryfikacji zastosowania i partii. INCI pełnej kompozycji niepotwierdzone."
+documentation_status: "DOCUMENT_DISCREPANCY"
+documents: {"sds":{"ref":"materials/documents/RM-0044/sds/592cd66cb59bade6e7d18bd81add03bbff203734764d523037c31773f5479b39.pdf","date":"2024-07-15","version":"2.0","source_url":"https://drive.google.com/file/d/1c5zuahjMUyQlAnWaGxO5qAB3B2Jqh8Gq/view?usp=drivesdk","lot":null},"ifra":{"ref":"materials/documents/RM-0044/ifra/de7a59c0441b8ec7de01081bbf1778205cff4c35334a639b204c8d5cecce19b7.pdf","date":"2023-08-14","version":"51","source_url":"https://drive.google.com/file/d/17jsbdvgo9l6HCesr5XsjV5xqCzvBFGjV/view?usp=drivesdk","lot":null},"allergens":{"ref":"materials/documents/RM-0044/allergens/397f01c474e7483190dfb07c52ab88ed96f4b303e6572b2b0c6a93c3249da17f.pdf","date":"2024-07-12","version":null,"source_url":"https://drive.google.com/file/d/1O0EiZLv-zPldsKmL8h6uW-vK1ZwWqwtN/view?usp=drivesdk","lot":null}}
+document_archive_mode: "MANUAL — oryginały w repo; linki Drive są stronami podglądu, nie zweryfikowanymi bezpośrednimi URL PDF."

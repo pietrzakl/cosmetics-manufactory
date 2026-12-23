@@ -1,0 +1,23 @@
+lot_id: "RM-0044-2026-12-23-001"
+material_id: "RM-0044"
+supplier_lot: "PK263186"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-04-15"
+expiry_type: "expiry"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_ml: 100
+purchased_quantity_ml: 100
+quantity_ml: 100
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 62.7
+documentation_status: "DOCUMENT_DISCREPANCY"
+record_status: "HOLD_PENDING_CLARIFICATION"
+document_refs: {"sds":"materials/documents/RM-0044/sds/592cd66cb59bade6e7d18bd81add03bbff203734764d523037c31773f5479b39.pdf","ifra":"materials/documents/RM-0044/ifra/de7a59c0441b8ec7de01081bbf1778205cff4c35334a639b204c8d5cecce19b7.pdf","allergens":"materials/documents/RM-0044/allergens/397f01c474e7483190dfb07c52ab88ed96f4b303e6572b2b0c6a93c3249da17f.pdf"}
+lot_specific_coa: null
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "SDS: widoczny nagłówek KOKOS i identyfikator 106972, warstwa tekstowa zawiera PIWONIA. Do wyjaśnienia z dostawcą; dokumenty ogólne, brak CoA i potwierdzenia partii."

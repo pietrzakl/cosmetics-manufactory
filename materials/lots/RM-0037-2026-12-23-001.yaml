@@ -1,0 +1,24 @@
+lot_id: "RM-0037-2026-12-23-001"
+material_id: "RM-0037"
+supplier_lot: "AC20260318"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-03-17"
+expiry_type: "best_before"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_g: 500
+purchased_quantity_g: 500
+quantity_g: 500
+quantity_accuracy: "ESTIMATED"
+retailer: "ESENT"
+order_reference: "PARAGON-44807"
+purchase_price_pln_gross: 38.99
+manufactured_on: "2026-03-18"
+documentation_status: "DOCUMENT_DISCREPANCY"
+record_status: "HOLD_PENDING_CLARIFICATION"
+document_refs: {"coa":"materials/documents/RM-0037/coa/2a3a3bce6dc57b72111fe7737dd648ed4301051da14eb99840ad6c9022358b59.pdf","sds":"materials/documents/RM-0037/sds/c59e69582910e0bb58d7e7a347deac0c2c0f729d50c87c1ab4d666ea83f08e9e.pdf","tds":"materials/documents/RM-0037/tds/4103b06c76faed36959dc700967e114e3bb7087be436a972ebf48e423917f254.pdf"}
+lot_specific_coa: "materials/documents/RM-0037/coa/2a3a3bce6dc57b72111fe7737dd648ed4301051da14eb99840ad6c9022358b59.pdf"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Niezgodność CoA: podaje 17.03.2026 (przed produkcją), etykieta 17.03.2028. C16 98,92% vs etykieta >99%; spec. min. 98%. Wstrzymane do wyjaśnienia."

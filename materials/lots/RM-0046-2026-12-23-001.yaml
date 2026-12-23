@@ -1,0 +1,27 @@
+lot_id: "RM-0046-2026-12-23-001"
+material_id: "RM-0046"
+supplier_lot: "18/09/26"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-09-30"
+expiry_type: "expiry"
+expiry_precision: "month"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_g: 1000
+purchased_quantity_g: 1000
+quantity_g: 1000
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 23.7
+manufactured_on: "2026-09"
+manufacture_date_precision: "month"
+supplier_delivery_number: "26-022011"
+documentation_status: "PARTIALLY_DOCUMENTED"
+record_status: "RECEIVED_NOT_RELEASED"
+document_refs: {"sds":"materials/documents/RM-0046/sds/05e5e8533a9984c937d09b697330934f497412bb882ccde0f5eb227711bf098a.pdf"}
+lot_specific_coa: null
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Numer dostawy STANLAB 26-022011; gatunek cz.d.a., dokładna czystość nieustalona. SDS ogólna wyd. 7, CoA partii niepozyskane."

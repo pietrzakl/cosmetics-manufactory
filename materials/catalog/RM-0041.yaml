@@ -1,0 +1,17 @@
+material_id: "RM-0041"
+name: "BTMS 25 — ZielonyKlub"
+inci: "Behentrimonium Methosulfate (and) Cetearyl Alcohol"
+category: "cationic_emulsifier"
+grade: "cosmetic"
+supplier: "ZielonyKlub"
+supplier_role: "distributor"
+supplier_website: "https://zielonyklub.pl"
+specification_ref: null
+data_source: "product_label_and_purchase_record"
+variant: "BTMS 25"
+ean: "5904151251036"
+active_matter_percent: null
+product_code: "SW086"
+product_url: "https://mydlanerewolucje.pl/produkt/btms/"
+notes: "Wariant 25 deklarowany na etykiecie ZielonyKlub; bez specyfikacji nie potwierdzono dokładnej zawartości aktywnej. Odrębny od RM-0007."
+documentation_status: "DOCUMENTS_PENDING"

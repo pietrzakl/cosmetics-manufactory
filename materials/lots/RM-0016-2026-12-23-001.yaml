@@ -1,0 +1,24 @@
+lot_id: "RM-0016-2026-12-23-001"
+material_id: "RM-0016"
+supplier_lot: "P/N-90/26"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-07-12"
+expiry_type: "best_before"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_ml: 20
+purchased_quantity_ml: 20
+quantity_ml: 20
+quantity_accuracy: "ESTIMATED"
+retailer: "ESENT"
+order_reference: "PARAGON-44807"
+purchase_price_pln_gross: 17.99
+manufactured_on: "2026-07-13"
+documentation_status: "PARTIALLY_DOCUMENTED"
+record_status: "RECEIVED_NOT_RELEASED"
+document_refs: {"coa":"materials/documents/RM-0016/coa/ed1e093e1a266bd004271950418002fb2cb152f461340e77da789d1bc03cbdbb.pdf","sds":"materials/documents/RM-0016/sds/615db7352dabf7916a8f02b0b3bd0e3bac35b007539ce11a714a53f3ac2d437e.pdf","tds":"materials/documents/RM-0016/tds/46b6eed70540e39e2a71d7efab3fe4dae183c39a09026fade30841dcab70d090.pdf"}
+lot_specific_coa: "materials/documents/RM-0016/coa/ed1e093e1a266bd004271950418002fb2cb152f461340e77da789d1bc03cbdbb.pdf"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "CoA zgodny z etykietą, sucha masa 18%, pH 6,5; łączny konserwant 0,6% wg SDS/TDS. Nie mylić z lotem LEGACY."

@@ -1,0 +1,23 @@
+lot_id: "RM-0047-2026-12-23-001"
+material_id: "RM-0047"
+supplier_lot: null
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2028-03-15"
+expiry_type: "expiry"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_ml: 1000
+purchased_quantity_ml: 1000
+quantity_ml: 1000
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 41.7
+supplier_lot_status: "MISSING_ON_PACKAGE"
+traceability_status: "UNCONFIRMED"
+documentation_status: "TRACEABILITY_PENDING"
+record_status: "HOLD_PENDING_CLARIFICATION"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Użytkownik potwierdził brak oznaczenia numeru partii na opakowaniu i rok ważności 2028. Identyfikowalność partii niepotwierdzona; nie stosować do czasu wyjaśnienia. INCI z opisu produktu."

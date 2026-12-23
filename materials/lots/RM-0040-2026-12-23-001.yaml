@@ -1,0 +1,22 @@
+lot_id: "RM-0040-2026-12-23-001"
+material_id: "RM-0040"
+supplier_lot: "NDR052025"
+purchased_on: "2026-12-22"
+received_on: "2026-12-23"
+opened_on: null
+expires_on: "2027-05"
+expiry_type: "best_before"
+expiry_precision: "month"
+record_origin: "PURCHASE"
+inventory_date: "2026-12-23"
+nominal_package_g: 100
+purchased_quantity_g: 100
+quantity_g: 100
+quantity_accuracy: "ESTIMATED"
+retailer: "Mydlane Rewolucje"
+order_reference: "94286"
+purchase_price_pln_gross: 7.7
+documentation_status: "DOCUMENTS_PENDING"
+record_status: "RECEIVED_NOT_RELEASED"
+data_source: "zdjęcia etykiet i dowód zakupu; stan równy nominalnemu, szacunek bez ważenia i bez dereferencji poprzednich partii"
+notes: "Etykieta: najlepiej zużyć przed 05.2027 (nie podano dnia); pochodzenie Polska. Dokumentów brak."
