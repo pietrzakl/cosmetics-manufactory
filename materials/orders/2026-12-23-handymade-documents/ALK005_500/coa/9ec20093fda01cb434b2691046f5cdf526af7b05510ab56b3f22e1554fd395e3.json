@@ -1,0 +1,19 @@
+{
+  "product_code": "ALK005_500",
+  "material_id": null,
+  "document_type": "coa",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M1Y3F9H7P62BH77TW96S2TBZ",
+  "product_url": "https://www.handymade.pl/mirystynian-izopropylu-ipm-98-500-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3",
+  "bytes": 461496,
+  "pages": 2,
+  "file": "9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.pdf",
+  "supplier_lot": "M250551N",
+  "document_date": "2026-12-19",
+  "document_expiry": "2027-05-31",
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": true
+}

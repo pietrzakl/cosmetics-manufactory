@@ -1,0 +1,410 @@
+{
+  "retailer": "HandyMade",
+  "order_record": "materials/orders/2026-12-23-handymade-pending.yaml",
+  "prepared_on": "2026-12-23",
+  "status": "AWAITING_DELIVERY",
+  "scope": "Publiczne dokumenty dostawcy; kandydaci do przypisania po porównaniu z etykietą. Nie potwierdzają przyjęcia, faktycznej partii ani dopuszczenia do użycia.",
+  "items": [
+    {
+      "product_code": "OL006_100",
+      "product_url": "https://www.handymade.pl/olej-arganowy-tloczony-na-zimno-bio-dezodoryzowany-100-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "BB20261101",
+      "offer_expiry": "2028-03",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "BB20261101",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-03-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M7R6BW4GGAY1H9GSBBQJPGSF"
+        },
+        {
+          "type": "coa",
+          "supplier_lot": "BB202512001",
+          "issued_on": "2026-10-19",
+          "document_expiry": "2027-03-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/0ef3f660880faf34cab5a9d71fad6392cc6326a6e4ea72096bc5660559e50e5a.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/0ef3f660880faf34cab5a9d71fad6392cc6326a6e4ea72096bc5660559e50e5a.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M59YP2K4ZD78KQXP5EJH6CR1"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-13",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/OL006_100/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M54M3EBPK7HDRG3WMZJW3Z4N"
+        }
+      ]
+    },
+    {
+      "product_code": "ALK005_500",
+      "product_url": "https://www.handymade.pl/mirystynian-izopropylu-ipm-98-500-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "M250551N",
+      "offer_expiry": "2027-05",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "M250551N",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2027-05-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/ALK005_500/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/ALK005_500/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y3F9H7P62BH77TW96S2TBZ"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-13",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/ALK005_500/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/ALK005_500/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y5WTRWE6PQNTMM045ZJZYV"
+        }
+      ]
+    },
+    {
+      "product_code": "VO238_10",
+      "product_url": "https://www.handymade.pl/olejek-zapachowy-kruszony-melon-10-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "20260115SF",
+      "offer_expiry": "2028-01",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "20260707SF",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-07-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/453cfae22c715a2e4ef4eada69089cd385d072b5ef0af85448ebd80f5a80beac.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/453cfae22c715a2e4ef4eada69089cd385d072b5ef0af85448ebd80f5a80beac.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y5GDTPTWE684J2AA3JM8DM"
+        },
+        {
+          "type": "coa",
+          "supplier_lot": "20260115SF",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-01-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6VWE866Z9WV4V3YXYB0D6CD"
+        },
+        {
+          "type": "coa",
+          "supplier_lot": "20250321",
+          "issued_on": "2026-11-22",
+          "document_expiry": "2027-01-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/39ee6cd6afb0f2a19cbb132783c26d95a5470846c53b336d479a30f1f8a5471d.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/39ee6cd6afb0f2a19cbb132783c26d95a5470846c53b336d479a30f1f8a5471d.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6VWEZQ80AC2RQ61CPCBH7YV"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-12-21",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y7SH97VG5G9NBMAXD7C8H0"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "20260707SF",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2028-07-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/033f0ccfa7e72a965457df3744626f06847ca6eed33ce93f7b269a426a1f9e84.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/033f0ccfa7e72a965457df3744626f06847ca6eed33ce93f7b269a426a1f9e84.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y8DCM8EJF1C91KEEQ2BWRP"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "20260115SF",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2028-01-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M59SRCPY87SXJRCFKZE6ZH1K"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "20250321",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2027-01-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/8627950255ecbebb6c9f34b1a347d9b299d511ec5b2e513677ac1488b20fa442.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/8627950255ecbebb6c9f34b1a347d9b299d511ec5b2e513677ac1488b20fa442.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6PBFYCAHE607T1EMJAZKDHM"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "20260707SF",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-07-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/356b837b402da85495e94014487449a4e10b7a7033062f87d53461145e68727a.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/356b837b402da85495e94014487449a4e10b7a7033062f87d53461145e68727a.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y8WJH4WJ7CRTEZ5WZMTQR7"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "20260115SF",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-01-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M59STHNP5W1QMFM6PDYTX7K1"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "20250321",
+          "issued_on": "2026-11-19",
+          "document_expiry": "2027-01-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/d00c70ab8bfec8ef895e0a45a93c679deae42a262600f1e96baf7a70615762be.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/d00c70ab8bfec8ef895e0a45a93c679deae42a262600f1e96baf7a70615762be.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6PBH5VZMFDTC66CQXYYVY97"
+        }
+      ]
+    },
+    {
+      "product_code": "SOL010_1",
+      "product_url": "https://www.handymade.pl/sol-z-morza-martwego-1-kg/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "12032026SZMM",
+      "offer_expiry": "2031-12",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "12032026SZMM",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2031-12-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/SOL010_1/coa/838fa5d7a7e16e6aa71a3bf5650b09b5447d8c57c2374ac46c361db23fbef318.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/SOL010_1/coa/838fa5d7a7e16e6aa71a3bf5650b09b5447d8c57c2374ac46c361db23fbef318.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M20AJBANQ28A4B8GF8MGPSAP"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-30",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/SOL010_1/tds/a78d5d9c32b750d420d276936fc876bad34286c1a5c3d3688ac3b91d591d41bd.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/SOL010_1/tds/a78d5d9c32b750d420d276936fc876bad34286c1a5c3d3688ac3b91d591d41bd.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M20AGY7FCZHVRG0MX6KAAYRY"
+        }
+      ]
+    },
+    {
+      "product_code": "VO279_10",
+      "product_url": "https://www.handymade.pl/olejek-zapachowy-miodowo-slodkie-mango-10-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "260511MSM",
+      "offer_expiry": "2028-10",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "260511MSM",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-10-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6RHPPGPR0R50T4JBEP2R2VD"
+        },
+        {
+          "type": "coa",
+          "supplier_lot": "20260115SF",
+          "issued_on": "2026-10-28",
+          "document_expiry": "2028-01-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/c3ce22b64d3245691f9d0d9acba2cc4fd315b88d771730f175d9d7e00e772de1.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/c3ce22b64d3245691f9d0d9acba2cc4fd315b88d771730f175d9d7e00e772de1.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M58JHAT5B0Z279C6VVE8FXBD"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-30",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M4TGXVYDCDAME590EFVEXC4C"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "260511MSM",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2028-10-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6NT4GFE1BW1QGCZ94XVP8XH"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "260511MSM",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-10-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M6NT3GSNTK3CRT41BBE08BM1"
+        }
+      ]
+    },
+    {
+      "product_code": "KON111_100",
+      "product_url": "https://www.handymade.pl/pentylene-glycol-eco-naturalny-konserwant-100-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "EVI0002840",
+      "offer_expiry": "2029-01",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "EVI0002840",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2029-01-31",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y4QS9T85CTGWRZ7E3W9SAD"
+        },
+        {
+          "type": "coa",
+          "supplier_lot": "EVI0002860",
+          "issued_on": "2026-11-23",
+          "document_expiry": "2028-10-31",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/0fa370399717ac32e60bdac8fd86b7e6dd088f98f0e70ee15358026d5f398887.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/0fa370399717ac32e60bdac8fd86b7e6dd088f98f0e70ee15358026d5f398887.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y24EW2G56AZ3S1Y2JCGSBZ"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-23",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/KON111_100/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M1Y24WSH1ZTY2E67XKTNE6F1"
+        }
+      ]
+    },
+    {
+      "product_code": "VO344_10",
+      "product_url": "https://www.handymade.pl/olejek-zapachowy-green-tea-10-ml/",
+      "offer_observed_on": "2026-12-23",
+      "offer_supplier_lot": "2047408195",
+      "offer_expiry": "2028-06",
+      "offer_expiry_precision": "MONTH",
+      "received_supplier_lot": null,
+      "sds_status": "ACCOUNT_LOGIN_REQUIRED",
+      "documents": [
+        {
+          "type": "coa",
+          "supplier_lot": "2047408195",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-06-30",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M77WRVZ7CRQF470ZPDAGPV5M"
+        },
+        {
+          "type": "tds",
+          "supplier_lot": null,
+          "issued_on": "2026-11-30",
+          "document_expiry": null,
+          "offer_lot_match": null,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M2T126B59WGHFPBNTTSX1KPP"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "2047408195",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2028-06-30",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M77XCFMC0781ZJR2K7PX09Y5"
+        },
+        {
+          "type": "ifra",
+          "supplier_lot": "204307-8187459GT",
+          "issued_on": "2026-12-20",
+          "document_expiry": "2027-06-30",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/0ade94c947061d957ed0f4d93a2f9fae32dc969196c8c0389f6fae67b7a5040d.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/0ade94c947061d957ed0f4d93a2f9fae32dc969196c8c0389f6fae67b7a5040d.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M2T15R55H1G5RCW5Y5VNMXPE"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "2047408195",
+          "issued_on": "2026-12-19",
+          "document_expiry": "2028-06-30",
+          "offer_lot_match": true,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M77XBM0A7A19JW22PRDBTCWP"
+        },
+        {
+          "type": "allergens",
+          "supplier_lot": "204307-8187459GT",
+          "issued_on": "2026-09-18",
+          "document_expiry": "2027-06-30",
+          "offer_lot_match": false,
+          "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/d99a75eee58f2745d4d9c0f6922ececf9621f710703cf05d340393b0379ae43f.pdf",
+          "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/d99a75eee58f2745d4d9c0f6922ececf9621f710703cf05d340393b0379ae43f.json",
+          "source_url": "https://www.handymade.pl/api/product-doc/01M2T150HFPY5ZSRJFWEQ30VWN"
+        }
+      ]
+    }
+  ],
+  "document_count": 31,
+  "counts_by_type": {
+    "coa": 12,
+    "tds": 7,
+    "ifra": 6,
+    "allergens": 6
+  }
+}

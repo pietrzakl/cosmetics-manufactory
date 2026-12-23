@@ -1,0 +1,19 @@
+{
+  "product_code": "SOL010_1",
+  "material_id": null,
+  "document_type": "coa",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M20AJBANQ28A4B8GF8MGPSAP",
+  "product_url": "https://www.handymade.pl/sol-z-morza-martwego-1-kg/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "838fa5d7a7e16e6aa71a3bf5650b09b5447d8c57c2374ac46c361db23fbef318",
+  "bytes": 462029,
+  "pages": 2,
+  "file": "838fa5d7a7e16e6aa71a3bf5650b09b5447d8c57c2374ac46c361db23fbef318.pdf",
+  "supplier_lot": "12032026SZMM",
+  "document_date": "2026-12-19",
+  "document_expiry": "2031-12-31",
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": true
+}

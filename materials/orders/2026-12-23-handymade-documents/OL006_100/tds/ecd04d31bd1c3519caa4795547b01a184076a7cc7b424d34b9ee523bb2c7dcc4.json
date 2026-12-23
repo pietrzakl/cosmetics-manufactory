@@ -1,0 +1,19 @@
+{
+  "product_code": "OL006_100",
+  "material_id": null,
+  "document_type": "tds",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M54M3EBPK7HDRG3WMZJW3Z4N",
+  "product_url": "https://www.handymade.pl/olej-arganowy-tloczony-na-zimno-bio-dezodoryzowany-100-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4",
+  "bytes": 471890,
+  "pages": 4,
+  "file": "ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.pdf",
+  "supplier_lot": null,
+  "document_date": "2026-11-13",
+  "document_expiry": null,
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": null
+}

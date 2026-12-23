@@ -1,0 +1,19 @@
+{
+  "product_code": "VO279_10",
+  "material_id": null,
+  "document_type": "allergens",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M6NT3GSNTK3CRT41BBE08BM1",
+  "product_url": "https://www.handymade.pl/olejek-zapachowy-miodowo-slodkie-mango-10-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f",
+  "bytes": 471332,
+  "pages": 4,
+  "file": "cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
+  "supplier_lot": "260511MSM",
+  "document_date": "2026-12-19",
+  "document_expiry": "2028-10-31",
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": true
+}

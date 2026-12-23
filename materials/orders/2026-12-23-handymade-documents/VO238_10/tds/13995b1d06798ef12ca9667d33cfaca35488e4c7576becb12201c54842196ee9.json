@@ -1,0 +1,19 @@
+{
+  "product_code": "VO238_10",
+  "material_id": null,
+  "document_type": "tds",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M1Y7SH97VG5G9NBMAXD7C8H0",
+  "product_url": "https://www.handymade.pl/olejek-zapachowy-kruszony-melon-10-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9",
+  "bytes": 469149,
+  "pages": 3,
+  "file": "13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.pdf",
+  "supplier_lot": null,
+  "document_date": "2026-12-21",
+  "document_expiry": null,
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": null
+}

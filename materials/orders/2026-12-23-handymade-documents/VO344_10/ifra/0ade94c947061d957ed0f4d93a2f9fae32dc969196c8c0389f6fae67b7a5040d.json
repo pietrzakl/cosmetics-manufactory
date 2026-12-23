@@ -1,0 +1,19 @@
+{
+  "product_code": "VO344_10",
+  "material_id": null,
+  "document_type": "ifra",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M2T15R55H1G5RCW5Y5VNMXPE",
+  "product_url": "https://www.handymade.pl/olejek-zapachowy-green-tea-10-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "0ade94c947061d957ed0f4d93a2f9fae32dc969196c8c0389f6fae67b7a5040d",
+  "bytes": 473077,
+  "pages": 4,
+  "file": "0ade94c947061d957ed0f4d93a2f9fae32dc969196c8c0389f6fae67b7a5040d.pdf",
+  "supplier_lot": "204307-8187459GT",
+  "document_date": "2026-12-20",
+  "document_expiry": "2027-06-30",
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": false
+}

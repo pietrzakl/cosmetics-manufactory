@@ -1,0 +1,19 @@
+{
+  "product_code": "KON111_100",
+  "material_id": null,
+  "document_type": "coa",
+  "source_url": "https://www.handymade.pl/api/product-doc/01M1Y24EW2G56AZ3S1Y2JCGSBZ",
+  "product_url": "https://www.handymade.pl/pentylene-glycol-eco-naturalny-konserwant-100-ml/",
+  "retrieved_at_utc": "2026-12-23T12:11:56.269475+00:00",
+  "sha256": "0fa370399717ac32e60bdac8fd86b7e6dd088f98f0e70ee15358026d5f398887",
+  "bytes": 458393,
+  "pages": 2,
+  "file": "0fa370399717ac32e60bdac8fd86b7e6dd088f98f0e70ee15358026d5f398887.pdf",
+  "supplier_lot": "EVI0002860",
+  "document_date": "2026-11-23",
+  "document_expiry": "2028-10-31",
+  "source_type": "supplier_product_page",
+  "archive_mode": "MANUAL_PENDING_ORDER",
+  "received_lot_match": "NOT_VERIFIED",
+  "offer_lot_match": false
+}
