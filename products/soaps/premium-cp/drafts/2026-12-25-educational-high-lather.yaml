@@ -5,23 +5,23 @@ previous_draft_ref: "products/soaps/premium-cp/drafts/2026-12-07-high-lather.yam
 status: DRAFT
 regulatory_status: HOBBY_ONLY
 basis: total_oils
-oils_total_g: 500
+oils_total_g: 750
 oils:
-  - {material_id: RM-0033, name: "Oliwa z oliwek", percent: 35, mass_g: 175}
-  - {material_id: RM-0003, name: "Olej kokosowy", percent: 30, mass_g: 150}
-  - {material_id: RM-0020, name: "Masło shea", percent: 22, mass_g: 110}
-  - {material_id: RM-0022, name: "Olej rycynowy", percent: 8, mass_g: 40}
-  - {material_id: RM-0021, name: "Masło kakaowe", percent: 5, mass_g: 25}
+  - {material_id: RM-0033, name: "Oliwa z oliwek", percent: 32, mass_g: 240}
+  - {material_id: RM-0003, name: "Olej kokosowy", percent: 30, mass_g: 225}
+  - {material_id: RM-0020, name: "Masło shea", percent: 22, mass_g: 165}
+  - {material_id: RM-0022, name: "Olej rycynowy", percent: 8, mass_g: 60}
+  - {material_id: RM-0021, name: "Masło kakaowe", percent: 8, mass_g: 60}
 lye:
   superfat_percent: 7
   water_to_naoh_mass_ratio: 2.3
   naoh_g: null
   water_g: null
-  estimated_naoh_g: 68.56
-  estimated_water_g: 157.70
-  calculation: "Orientacyjne wyliczenie na podstawie zaokrąglonych SAP NaOH SoapCalc (https://soapcalc.net/oil-list): oliwa 0,135; kokos 76° 0,183; shea 0,128; rycynowy 0,128; kakao 0,138 g/g. Suma stechiometryczna 73,725 g, redukcja 7% = 68,56425 g, woda 157,697775 g. Przed produkcją niezależnie przeliczyć w SoapCalc i zweryfikować tożsamość olejów oraz czystość NaOH. Wartości orientacyjne nie są zatwierdzonymi naważkami."
+  estimated_naoh_g: 102.91
+  estimated_water_g: 236.69
+  calculation: "Orientacyjne wyliczenie na podstawie zaokrąglonych SAP NaOH SoapCalc (https://soapcalc.net/oil-list): oliwa 0,135; kokos 76° 0,183; shea 0,128; rycynowy 0,128; kakao 0,138 g/g. Suma stechiometryczna 110,655 g, redukcja 7% = 102,90915 g, woda 236,691045 g. Przed produkcją niezależnie przeliczyć w SoapCalc i zweryfikować tożsamość olejów oraz czystość NaOH. Wartości orientacyjne nie są zatwierdzonymi naważkami."
 additives:
-  - {name: "Cukier", mass_g: 8, notes: "1,6% masy tłuszczów; rozpuścić w części całkowitej odważonej wody przed połączeniem faz; kontrolować temperaturę."}
+  - {name: "Cukier", mass_g: 12, notes: "1,6% masy tłuszczów; rozpuścić w części całkowitej odważonej wody przed połączeniem faz; kontrolować temperaturę."}
 process:
   cure_min_weeks: 8
   notes: "CP, bez mleka, aromatu, barwnika, jedwabiu, glinki, lanoliny, mleczanu sodu i dodatkowych substancji aktywnych. Nie wymuszać żelowania. Przygotowanie i obsługa ługu wyłącznie przez osobę kompetentną z właściwym PPE i oceną ryzyka; w szkole pod nadzorem nauczyciela. Dojrzewanie według SOP-006, kontrola według SOP-008; nie zwalniać na podstawie czasu lub pH."
@@ -29,7 +29,7 @@ evaluation:
   objective: "Próbka demonstracyjna dla liceum, intensywna piana, kremowość i twardość w ok. 8 tygodni; porównanie właściwości soli różnych kwasów tłuszczowych."
   compare_after_cure: ["masa kostki", "twardość", "obfitość i trwałość piany", "piana w wodzie miękkiej i twardej", "pH przy stałym stężeniu roztworu"]
   expected_tradeoffs: "30% kokosu może zwiększać odtłuszczanie; 7% nominalnej redukcji ługu. Brak danych z wykonanej próby."
-inventory_notes: "Stan zapisów 2026-12-25: shea RM-0020-LEGACY-001 518 g, kakao RM-0021-LEGACY-001 36 g, NaOH RM-0032-LEGACY-001 96,89 g oraz STANLAB RM-0046-2026-12-23-001 1000 g — szacunki, łącznie NaOH 1096,89 g. Nowy NaOH przyjęty 2026-12-23, status RECEIVED_NOT_RELEASED, SDS dostępna, CoA i dokładna czystość nieustalone. Dokładne salda oliwy, rycynowego i kokosu nieustalone. Wielkość 500 g pozostaje propozycją m.in. ze względu na stan kakao, nie na brak NaOH. Potwierdzić dostępność i przydatność konkretnej partii przed ważeniem."
+inventory_notes: "Stan zapisów 2026-12-25: shea RM-0020-LEGACY-001 518 g, kakao RM-0021-LEGACY-001 140 g (pomiar zadeklarowany przez użytkownika, korekta wcześniejszego szacunku 36 g), NaOH RM-0032-LEGACY-001 96,89 g oraz STANLAB RM-0046-2026-12-23-001 1000 g — pozostałe wskazane ilości szacunkowe, łącznie NaOH 1096,89 g. Nowy NaOH przyjęty 2026-12-23, status RECEIVED_NOT_RELEASED, SDS dostępna, CoA i dokładna czystość nieustalone. Dokładne salda oliwy, rycynowego i kokosu nieustalone. Po korekcie inwentaryzacyjnej zaproponowano 750 g tłuszczów zamiast 500 g; zwiększono kakao z 5% do 8% kosztem oliwy (35% → 32%). Planowane zużycie kakao 60 g, prognozowana pozostałość 80 g; nie jest to rozchód. Potwierdzić dostępność i przydatność konkretnej partii przed ważeniem."
 pending:
   - "Uzgodnić skład i wielkość partii; potwierdzić rzeczywiste ilości oraz loty materiałów."
   - "Zweryfikować SAP, czystość NaOH, kalkulator, stanowisko i PPE."
