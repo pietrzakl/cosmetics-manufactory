@@ -29,7 +29,7 @@ evaluation:
   objective: "Próbka demonstracyjna dla liceum, intensywna piana, kremowość i twardość w ok. 8 tygodni; porównanie właściwości soli różnych kwasów tłuszczowych."
   compare_after_cure: ["masa kostki", "twardość", "obfitość i trwałość piany", "piana w wodzie miękkiej i twardej", "pH przy stałym stężeniu roztworu"]
   expected_tradeoffs: "30% kokosu może zwiększać odtłuszczanie; 7% nominalnej redukcji ługu. Brak danych z wykonanej próby."
-inventory_notes: "Stan zapisów 2026-12-25: shea RM-0020-LEGACY-001 518 g, kakao RM-0021-LEGACY-001 36 g, NaOH RM-0032-LEGACY-001 96,89 g — szacunki; dokładne salda oliwy, rycynowego i kokosu nieustalone. Partia 500 g ogranicza zapotrzebowanie na kakao i NaOH. Potwierdzić dostępność przed ważeniem."
+inventory_notes: "Stan zapisów 2026-12-25: shea RM-0020-LEGACY-001 518 g, kakao RM-0021-LEGACY-001 36 g, NaOH RM-0032-LEGACY-001 96,89 g oraz STANLAB RM-0046-2026-12-23-001 1000 g — szacunki, łącznie NaOH 1096,89 g. Nowy NaOH przyjęty 2026-12-23, status RECEIVED_NOT_RELEASED, SDS dostępna, CoA i dokładna czystość nieustalone. Dokładne salda oliwy, rycynowego i kokosu nieustalone. Wielkość 500 g pozostaje propozycją m.in. ze względu na stan kakao, nie na brak NaOH. Potwierdzić dostępność i przydatność konkretnej partii przed ważeniem."
 pending:
   - "Uzgodnić skład i wielkość partii; potwierdzić rzeczywiste ilości oraz loty materiałów."
   - "Zweryfikować SAP, czystość NaOH, kalkulator, stanowisko i PPE."
