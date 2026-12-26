@@ -1,5 +1,11 @@
 # RM-0003 — nierozdzielony rozchód oleju kokosowego
 
+## Stan bieżący — 2026-12-26
+
+**319 g łącznie dla RM-0003** — deklaracja użytkownika z 2026-12-26 (metoda ustalenia ilości niepodana). Salda poszczególnych opakowań pozostają nieustalone; nie rozdzielano 319 g na loty RM-0003-LEGACY-001 i -002. Jest to nowy stan odniesienia, nie dodatkowy rozchód; nie odliczać od niego ponownie naważek z poniższego historycznego zestawienia.
+
+## Historyczne rozchody
+
 Aktualizacja: 2026-12-20. Oba zinwentaryzowane opakowania RM-0003-LEGACY-001 i -002 noszą ten sam numer dostawcy L2902202803496, ale ich masy nominalne i konkretne opakowania użyte w produkcji nie są ustalone. Rejestr grupuje **znane rzeczywiste naważki na poziomie surowca**; nie rozdziela ich na poszczególne opakowania i nie pozwala obliczyć salda. Użytkownik potwierdził stosowanie FIFO 2026-12-20. Rozchody zestawiono chronologicznie; kolejność robocza RM-0003-LEGACY-001 → -002 zgodnie z kolejnością ewidencji, przy braku dat dostawy. Nie wiadomo, po której naważce wyczerpano pierwsze opakowanie, ponieważ jego rzeczywista masa początkowa nieznana. Potwierdzić ją przed rozdzieleniem 489 g. Nie odliczać ponownie przy późniejszym przypisaniu; przenosić zapis z tego rejestru do lotu z uzgodnieniem.
 
 | Partia | Naważka [g] | Status |
