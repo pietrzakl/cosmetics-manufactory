@@ -54,7 +54,7 @@ Otrzymujemy glicerol i stearynian sodu. W rzeczywistej mieszaninie powstaje wiel
 | Wodorotlenek sodu (NaOH) | 103,05 g | Reagent konieczny do hydrolizy zasadowej estrów |
 | Woda destylowana | 237 g | Rozpuszczalnik NaOH i środowisko reakcji |
 | Cukier (sacharoza) | 12 g | Dodatek wspomagający tworzenie piany; jego rzeczywisty wpływ można zbadać po dojrzewaniu |
-| Mika różowa | 3 g | Barwienie masy; nie jest reagentem zmydlania |
+| Mika różana | 3 g | Barwienie masy; nie jest reagentem zmydlania |
 | Różana kompozycja zapachowa | 15 g | Nadaje zapach; nie odpowiada za powstawanie mydła |
 | **Suma wszystkich naważek** | **1120,05 g** | Masa początkowych składników, a nie zmierzona masa bloku |
 
@@ -145,7 +145,7 @@ Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Ni
 
 | Etap | Co rzeczywiście wykonano? | Znaczenie chemiczne / technologiczne |
 |---|---|---|
-| **1. Przygotowanie stanowiska** | Oczyszczono, umyto i zdezynfekowano stanowisko, zabezpieczono dostęp, przygotowano wentylację, odzież ochronną, rękawice i ochronę oczu/twarzy; sprawdzono wskazania wagi odważnikiem. | NaOH i świeża masa są żrące. Dokładność ważenia wpływa na stechiometrię reakcji. |
+| **1. Przygotowanie stanowiska** | Posprzątano i zdezynfekowano stanowisko, zabezpieczono dostęp, przygotowano wentylację, odzież ochronną, rękawice i ochronę oczu/twarzy; sprawdzono wskazania wagi odważnikiem. | NaOH i świeża masa są żrące. Dokładność ważenia wpływa na stechiometrię reakcji. |
 | **2. Naważenie fazy tłuszczowej** | Odważono pięć tłuszczów: 240, 225, 165, 60 i 60 g. Łącznie 750 g. Masa pustego naczynia do kontroli wynosiła 447 g; oczekiwana masa brutto z tłuszczami wynosiła 1197 g. | Każdy tłuszcz wnosi odmienny profil kwasów tłuszczowych; proporcje mają wpływ na wymagane zapotrzebowanie na NaOH. |
 | **3. Przygotowanie pozostałych naważek** | Odważono 103,05 g NaOH, 237 g wody, 12 g cukru, 3 g miki i 15 g kompozycji zapachowej. Odłożono 20 ml wody z całej naważki i rozpuszczono w niej cukier. | Rozpuszczenie cukru ma ułatwić jego równomierne rozprowadzenie w masie. |
 | **4. Stopienie i ujednolicenie tłuszczów** | Użyto mieszadła magnetycznego z podgrzewaczem. Nastawa wynosiła 39°C; chwilowy odczyt 42,3°C, a przed łączeniem faz rzeczywista temperatura tłuszczów wynosiła 39,5°C. Wszystkie tłuszcze całkowicie się stopiły. | Stopienie składników stałych pozwala ujednolicić fazę tłuszczową i odróżnić gęstnienie związane z emulsją od gęstnienia wskutek krzepnięcia tłuszczów. |
@@ -271,6 +271,6 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 7. DWK Life Sciences, [Glass Types & Properties](https://www.dwk.com/na/technical/glass-types-properties) — ograniczenia odporności szkła borokrzemowego 3.3 wobec silnie zasadowych roztworów.
 8. Global Handwashing Partnership, [Soap Making Fact Sheet](https://globalhandwashing.org/wp-content/uploads/2020/04/Soap-Making_Fact-Sheet_2014-08-22_en.pdf) — pojęcie trace; nie traktować tamtejszego czasu rozformowania jako dowodu bezpieczeństwa naszej partii.
 9. Chemistry LibreTexts, [Soaps and Detergents — Laboratory Experiment](https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/General_Chemistry_Labs_II/12.1%3A_Soaps_and_Detergents) — właściwości mydła i reakcje z jonami twardości wody.
-10. Kevin Dunn / Lovin Soap Studio, [Basic Soapmaking](https://www.lovinsoap.com/wp-content/uploads/2020/09/BasicSoapmakingeBook.pdf) — praktyczne znaczenie utraty wody i dojrzewania; czas nie jest samodzielną podstawą dopuszczenia produktu.
+10. Lovin Soap Studio, [Basic Soapmaking](https://lovinsoap.com/wp-content/uploads/2020/09/BasicSoapmakingeBook.pdf#page=23) — praktyczne znaczenie utraty wody i dojrzewania; czas nie jest samodzielną podstawą dopuszczenia produktu.
 
 Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
