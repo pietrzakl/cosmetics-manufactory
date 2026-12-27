@@ -1,6 +1,6 @@
 # Od tłuszczu do mydła — zmydlanie metodą cold process
 
-**Raport z doświadczenia chemicznego** · 27 grudnia 2026 r. · poziom liceum, chemia rozszerzona
+**Raport z doświadczenia chemicznego** · 27 grudnia 2026 r.
 
 ## 1. Cel doświadczenia
 
