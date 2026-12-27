@@ -47,6 +47,10 @@ measurement_control:
 lye_preparation:
   vessel_and_secondary_containment_prepared_confirmed_by_user: true
   actual_vessel_material: "Szkło borokrzemowe 3.3 (deklaracja użytkownika)"
+  planned_lye_vessel_graduation_ml: 400
+  planned_lye_vessel_total_capacity_ml_approx: 500
+  dry_naoh_weighing_vessel_graduation_ml: 250
+  naoh_to_water_rule_confirmed_by_user: true
   compatible_vessel_and_secondary_containment: false
   sds_reviewed: null
   naoh_purity_confirmed: false
