@@ -149,7 +149,7 @@ Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Ni
 | **2. Naważenie fazy tłuszczowej** | Odważono pięć tłuszczów: 240, 225, 165, 60 i 60 g. Łącznie 750 g. Masa pustego naczynia do kontroli wynosiła 447 g; oczekiwana masa brutto z tłuszczami wynosiła 1197 g. | Każdy tłuszcz wnosi odmienny profil kwasów tłuszczowych; proporcje mają wpływ na wymagane zapotrzebowanie na NaOH. |
 | **3. Przygotowanie pozostałych naważek** | Odważono 103,05 g NaOH, 237 g wody, 12 g cukru, 3 g miki i 15 g kompozycji zapachowej. Odłożono 20 ml wody z całej naważki i rozpuszczono w niej cukier. | Rozpuszczenie cukru ma ułatwić jego równomierne rozprowadzenie w masie. |
 | **4. Stopienie i ujednolicenie tłuszczów** | Użyto mieszadła magnetycznego z podgrzewaczem. Nastawa wynosiła 39°C; chwilowy odczyt 42,3°C, a przed łączeniem faz rzeczywista temperatura tłuszczów wynosiła 39,5°C. Wszystkie tłuszcze całkowicie się stopiły. | Stopienie składników stałych pozwala ujednolicić fazę tłuszczową i odróżnić gęstnienie związane z emulsją od gęstnienia wskutek krzepnięcia tłuszczów. |
-| **5. Przygotowanie roztworu NaOH i chłodzenie** | W wydzielonej fazie wodnej przygotowano roztwór NaOH; odczekano do schłodzenia. Przed łączeniem potwierdzono brak widocznego osadu i temperaturę 39,0°C. | Rozpuszczanie NaOH jest egzotermiczne — samo w sobie powoduje wydzielanie ciepła. Brak widocznych granulek nie dowodzi czystości roztworu. |
+| **5. Przygotowanie roztworu NaOH i chłodzenie** | NaOH powoli wsypywano do wydzielonej wody, nigdy odwrotnie. Mimo powolnego dozowania odnotowano temperaturę bliską 92°C. Po schłodzeniu, przed łączeniem faz, odnotowano 39,0°C i potwierdzono brak widocznego osadu. | Rozpuszczanie NaOH jest silnie egzotermiczne. Zaobserwowane samonagrzewanie pokazuje znaczenie powolnego dozowania, odprowadzania ciepła i odpowiedniego naczynia. Brak widocznych granulek nie dowodzi czystości roztworu. |
 | **6. Kontrola przed połączeniem** | Temperatura ługu 39,0°C, tłuszczów 39,5°C; różnica 0,5°C. Potwierdzono jednorodność i całkowite stopienie tłuszczów oraz gotowość formy. | Zbliżone temperatury zmniejszają ryzyko nieoczekiwanych zmian konsystencji. Konkretne wartości były wyborem dla tej receptury, nie uniwersalną regułą. |
 | **7. Połączenie faz i dodatki** | Delikatnie połączono ług z tłuszczami, następnie dodano roztwór cukru i mikę. Aromat dodano na końcu kolejności dozowania. | Na początkowym etapie mieszamy dwie niemieszające się dobrze fazy; równocześnie postępuje reakcja zmydlania. |
 | **8. Mieszanie** | Mieszano mechanicznie około 5 minut, następnie wykonano kilka krótkich impulsów blendera. Po dodaniu aromatu nie zaobserwowano przyspieszonego gęstnienia. Dokładna łączna długość impulsów nie była mierzona. | Rozdrobnienie faz zwiększa powierzchnię ich kontaktu i ułatwia powstawanie emulsji. Zachowanie aromatu jest obserwacją dotyczącą tej partii. |
@@ -158,6 +158,32 @@ Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Ni
 | **11. Sprzątanie** | Usunięto formę ze stanowiska, przeznaczono sprzęt do mycia, umyto i zdezynfekowano blat oraz sprawdzono powierzchnie wokół stanowiska. | Świeża masa może zawierać wolny NaOH, dlatego ważne jest ograniczenie kontaktu i zanieczyszczenia otoczenia. |
 
 **Wniosek BHP:** w doświadczeniu wykorzystano szkło borokrzemowe 3.3, ale odporność konkretnego naczynia na gorący, stężony roztwór NaOH nie była potwierdzona. Nie jest to zalecany wzorzec wyposażenia szkolnego. Do przyszłego przygotowania ługu należy dobrać naczynie z materiału o udokumentowanej odporności chemicznej i cieplnej. W prezentacji nie należy odtwarzać pracy ze stężonym ługiem na żywo; można pokazać fotografie sporządzania roztworu, wykres temperatury i schemat reakcji. [6, 7]
+
+### Bezpieczeństwo przy sporządzaniu ługu — najważniejsza zasada
+
+**Zawsze powoli wsypujemy NaOH do zimnej wody, nigdy nie wlewamy wody do stałego NaOH ani do stężonego ługu.** Nie jest to kwestia wygody, lecz bezpieczeństwa chemicznego i termicznego. [6, 11, 12]
+
+**Dlaczego roztwór tak silnie się nagrzewa?** Podczas rozpuszczania wodorotlenku sodu jego sieć krystaliczna rozpada się, a jony sodowe i wodorotlenkowe są hydratowane przez cząsteczki wody:
+
+```text
+NaOH(s) → Na⁺(aq) + OH⁻(aq)     ΔH_rozp. < 0
+```
+
+Hydratacja jonów uwalnia więcej energii, niż potrzeba na rozdzielenie jonów w sieci krystalicznej. Bilans energetyczny jest więc egzotermiczny. Nie jest to jeszcze reakcja zmydlania — obserwujemy ciepło rozpuszczania zasady.
+
+**Co grozi przy odwróceniu kolejności?** Gdy niewielka ilość wody zetknie się z dużą ilością stałego NaOH, ciepło wydziela się w małej objętości cieczy. Powstają miejscowo bardzo stężony, silnie rozgrzany roztwór i obszary o wysokiej temperaturze. Lokalna temperatura może przekroczyć 100°C, a gwałtowne wrzenie lub tworzenie pęcherzy pary może wyrzucić z naczynia krople gorącej, żrącej zasady. Temperatura wrzenia stężonego ługu jest wyższa niż czystej wody; 100°C nie jest ostrą granicą bezpieczeństwa, a rozpryski mogą wystąpić również wcześniej. Grozi to głębokimi oparzeniami chemicznymi i termicznymi skóry, ciężkimi uszkodzeniami oczu oraz narażeniem dróg oddechowych na żrącą mgłę. Nie potrzeba reakcji wytwarzającej gaz: zagrożeniem jest m.in. para wodna unosząca krople roztworu. [6, 11, 12]
+
+Nie sprawdzaliśmy tego wariantu doświadczalnie i nie wolno go demonstrować w klasie.
+
+**Nasza obserwacja: prawie 92°C mimo powolnego wsypywania NaOH.** Jest to zgłoszony odczyt z doświadczenia, a nie wynik wyznaczenia dokładnego maksimum. Pokazuje, jak duża ilość ciepła może się wydzielić nawet przy prawidłowej kolejności. Powolne dozowanie ogranicza chwilową moc wydzielania ciepła, a mieszanie ogranicza miejscowe przegrzanie. Zewnętrzna kąpiel wodna lub wodno-lodowa umożliwia dodatkowe odprowadzanie ciepła do otoczenia — lód pochłania energię podczas topnienia. Chłodzenie nie usuwa żrących właściwości ługu i nie zastępuje prawidłowej kolejności dozowania. Naczynie musi być stabilne, odpowiednio pojemne oraz mieć udokumentowaną odporność na stężony NaOH, temperaturę i warunki chłodzenia; woda z kąpieli nie może dostać się do ługu. Nie należy narażać niezweryfikowanego naczynia na gwałtowny szok termiczny. [7, 12]
+
+### Pozostałe podstawowe zasady BHP
+
+- **Ochrona osobista:** okulary chroniące przed rozpryskami i odpowiednia ochrona twarzy, rękawice odporne chemicznie na NaOH, fartuch ochronny, zakryte ręce, nogi i obuwie. Ochrona dróg oddechowych dobrana do oceny ryzyka nie zastępuje sprawnej wentylacji.
+- **Organizacja stanowiska:** dobra wentylacja, brak żywności i osób postronnych, stabilne stanowisko, oznakowane naczynia i dostępna woda do awaryjnego płukania. Unika się pyłu, mgły i pochylania nad roztworem.
+- **Odpowiednie wyposażenie:** naczynie i narzędzia dobiera się według zgodności z NaOH oraz temperaturą; nie stosuje się aluminium. Nie zamyka się szczelnie gorącego roztworu.
+- **Postępowanie awaryjne:** w razie kontaktu ługu ze skórą lub oczami natychmiast rozpocząć obfite płukanie bieżącą wodą, zdjąć skażoną odzież, jeśli można to zrobić bez dalszego narażenia, i pilnie uzyskać pomoc medyczną. Nie neutralizować ługu na ciele kwasem (np. octem). W razie rozlania odsunąć osoby postronne, powiadomić nauczyciela lub osobę odpowiedzialną i postępować zgodnie z procedurą awaryjną i kartą charakterystyki. [6, 11]
+- **W warunkach szkolnych:** przygotowanie stężonego ługu i obsługę świeżej masy pozostawia się kompetentnej osobie dorosłej w odpowiednio wyposażonej pracowni. W prezentacji uczniowskiej wystarczą zdjęcia, schemat i dane z pomiarów; nie odtwarza się celowo niebezpiecznego wariantu.
 
 ## 6. Co zaobserwowaliśmy i jak to wyjaśnić?
 
@@ -174,6 +200,7 @@ W miarę postępu reakcji i tworzenia struktury masy wzrasta lepkość. Zaobserw
 | Nastawa podgrzewania tłuszczów | 39,0°C | Ustawienie urządzenia, a nie niezależny pomiar produktu |
 | Chwilowy odczyt tłuszczów | 42,3°C | Przejściowy odczyt, nie udokumentowane maksimum całej produkcji |
 | Tłuszcze przed łączeniem | 39,5°C | Odczyt fazy tłuszczowej |
+| Ług podczas rozpuszczania NaOH | Prawie 92°C | Zgłoszona obserwacja mimo powolnego wsypywania; silna egzotermiczność rozpuszczania |
 | Ług przed łączeniem | 39,0°C | Odczyt fazy wodnej po schłodzeniu |
 | Masa w formie po formowaniu | 37,9°C | Pierwszy zapis z monitorowania bloku |
 | Otoczenie po formowaniu | 21,7°C | Temperatura odniesienia do oceny oddawania ciepła |
@@ -229,7 +256,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | 2. Budowa tłuszczów | Schemat glicerolu z trzema resztami kwasów tłuszczowych. | „Tłuszcze to estry. W reakcji z zasadą rozrywamy wiązania estrowe i uzyskujemy sole kwasów tłuszczowych.” |
 | 3. Wybór pięciu tłuszczów | Tabela z udziałami w procentach; zdjęcia surowców. | „Zmieniamy proporcje tłuszczów, ponieważ chcemy połączyć twardość kostki z obfitą i trwałą pianą.” |
 | 4. Stechiometria i SoapCalc | Fragment wydruku 750 g, 7%, 103,05 g NaOH i stosunek 2,3:1. | „Każdy tłuszcz ma własną liczbę zmydlania, dlatego nie stosujemy jednej dawki NaOH dla wszystkich olejów.” |
-| 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska i sprzętu, bez przygotowywania ługu na żywo. | „Najważniejsze jest kontrolowanie masy, temperatury i kontaktu ze żrącym wodorotlenkiem sodu.” |
+| 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska, schemat prawidłowej kolejności NaOH → woda i przekreślonej kolejności woda → NaOH; odczyty prawie 92°C oraz 39°C po schłodzeniu. Bez przygotowywania ługu na żywo. | „Nawet przy powolnym wsypywaniu zasady do wody uzyskaliśmy prawie 92°C. Odwrócenie kolejności grozi miejscowym przegrzaniem, gwałtownym wrzeniem i rozpryskiem gorącego, stężonego ługu. Dlatego kontrolujemy tempo i odprowadzamy ciepło.” |
 | 6. Łączenie faz i trace | Fotografie lub nagranie mieszania i lekkiego trace. | „Rozdrobnienie faz zwiększa powierzchnię kontaktu, a powstające mydło wspomaga emulgowanie. Trace pokazuje zmianę lepkości, nie zakończenie reakcji.” |
 | 7. Formowanie i temperatura | Zdjęcie formy z sondą, tabela lub później wykres temperatur z monitoringu. | „Reakcja trwa również po przelaniu do formy. Mierzymy temperaturę, ale sam jej wzrost nie dowodzi pełnego przereagowania.” |
 | 8. Jak działa i dojrzewa mydło? | Schemat cząsteczki i miceli, porównanie piany w wodach, późniejsze wyniki doświadczalne. | „Mydło łączy świat wody i tłuszczów. Dopiero pomiary gotowej kostki pozwalają ocenić, czy nasze przewidywania się potwierdziły.” |
@@ -256,6 +283,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 
 - Recepturę obliczono na podstawie składu pięciu tłuszczów, stosując nominalną redukcję ługu o 7%.
 - Udało się otrzymać lekkie trace oraz przelać masę do formy; nie zaobserwowano przyspieszonego gęstnienia po zastosowaniu aromatu różanego.
+- Podczas powolnego rozpuszczania NaOH temperatura roztworu osiągnęła prawie 92°C. To uzasadnia kontrolowane dozowanie i chłodzenie oraz bezwzględny zakaz odwracania kolejności dodawania zasady i wody.
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
 - Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
 - Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
@@ -272,5 +300,8 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 8. Global Handwashing Partnership, [Soap Making Fact Sheet](https://globalhandwashing.org/wp-content/uploads/2020/04/Soap-Making_Fact-Sheet_2014-08-22_en.pdf) — pojęcie trace; nie traktować tamtejszego czasu rozformowania jako dowodu bezpieczeństwa naszej partii.
 9. Chemistry LibreTexts, [Soaps and Detergents — Laboratory Experiment](https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/General_Chemistry_Labs_II/12.1%3A_Soaps_and_Detergents) — właściwości mydła i reakcje z jonami twardości wody.
 10. Lovin Soap Studio, [Basic Soapmaking](https://lovinsoap.com/wp-content/uploads/2020/09/BasicSoapmakingeBook.pdf#page=23) — praktyczne znaczenie utraty wody i dojrzewania; czas nie jest samodzielną podstawą dopuszczenia produktu.
+
+11. ILO/WHO, [International Chemical Safety Card 0360 — Sodium Hydroxide](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=360&p_lang=e&p_version=1) — kolejność dodawania NaOH do wody, zagrożenia i pierwsza pomoc.
+12. Hong Kong Labour Department, [Chemicals in Use, „Dissolving caustic soda”](https://www.labour.gov.hk/text_alternative/pdf/eng/Chemicals.pdf#page=15) — miejscowe przegrzanie, rozpryski, powolne dozowanie i zewnętrzne chłodzenie zimną wodą lub lodem.
 
 Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
