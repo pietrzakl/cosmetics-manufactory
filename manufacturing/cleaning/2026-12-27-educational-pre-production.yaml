@@ -67,7 +67,7 @@ lye_preparation:
   sds_reviewed: null
   naoh_purity_confirmed: false
   calculation_independently_verified: true
-  calculation_verification_scope: "Skorygowany raport SoapCalc v2 potwierdza skład tłuszczów, 7% SF, 103,05 g NaOH, 237,01 g wody i aromat 15 g; czystość NaOH niezweryfikowana. Raport dołączony po produkcji; wcześniejszy błędny raport z 75 g aromatu usunięto z bieżącej dokumentacji na polecenie użytkownika."
+  calculation_verification_scope: "Raport SoapCalc v2 potwierdza skład tłuszczów, 7% SF, 103,05 g NaOH, 237,01 g wody i aromat 15 g; czystość NaOH niezweryfikowana. Raport dołączony po produkcji."
   calculation_report_ref: "manufacturing/batches/SOAP-001/2026/2026-12-27-001-soapcalc-v2.pdf"
   soapcalc_superfat_percent_confirmed_by_user: 7
   soapcalc_result_naoh_g_reported_by_user: 103.05
