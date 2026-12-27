@@ -8,6 +8,7 @@ Indeks zapisów roboczych według rodzaju produktu, daty i wariantu. W dziennika
 |---|---|---|
 | 2026-12-07 / 2026-12-07-001 | Mydło premium CP High Lather — lawendowe (lawandyna Grosso) | [Dziennik partii](SOAP-001/2026/2026-12-07-001-working-log.md) |
 | 2026-12-20 / 2026-12-20-001 | Mydło premium CP High Lather — inny zapach LEGACY | [Dziennik partii](SOAP-001/2026/2026-12-20-001-working-log.md) |
+| 2026-12-27 / 2026-12-27-001 | Mydło szkolne — High Lather, plan różany | [Dziennik partii](SOAP-001/2026/2026-12-27-001-working-log.md) |
 
 [Wszystkie zapisy mydeł](SOAP-001/) · [Receptury mydeł](../../products/soaps/README.md)
 
