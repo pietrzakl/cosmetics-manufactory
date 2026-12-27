@@ -1,0 +1,276 @@
+# Od tłuszczu do mydła — zmydlanie metodą cold process
+
+**Raport z doświadczenia chemicznego** · 27 grudnia 2026 r. · poziom liceum, chemia rozszerzona
+
+## 1. Cel doświadczenia
+
+Celem było pokazanie, że mydło nie powstaje jedynie z połączenia kilku składników, lecz w wyniku reakcji chemicznej — zasadowej hydrolizy tłuszczów (zmydlania). Przygotowano jedną partię mydła sodowego z pięciu tłuszczów roślinnych, obserwowano zmianę konsystencji, rejestrowano temperaturę i zaplanowano dojrzewanie produktu oraz późniejsze porównanie jego właściwości.
+
+**Pytanie badawcze:** jak dobór tłuszczów, ilość wodorotlenku sodu, temperatura i mieszanie wpływają na przebieg zmydlania i oczekiwane właściwości mydła?
+
+**Hipoteza:** połączenie tłuszczów bogatych w różne kwasy tłuszczowe pozwoli otrzymać mydło, które po dojrzewaniu powinno być odpowiednio twarde, dobrze się pienić i łatwo spłukiwać. Hipotezę należy sprawdzić doświadczalnie.
+
+W chwili opracowania raportu zakończono formowanie, ale dojrzewanie i badania gotowych kostek jeszcze trwają lub są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
+
+## 2. Co to jest mydło i jak powstaje?
+
+Tłuszcze i oleje roślinne zawierają przede wszystkim triacyloglicerole (triglicerydy), czyli estry glicerolu i trzech kwasów tłuszczowych. Każda cząsteczka ma trzy wiązania estrowe. Łańcuchy kwasów tłuszczowych mogą mieć różne długości, a w części z nich występują wiązania podwójne.
+
+W reakcji z wodorotlenkiem sodu (NaOH) wiązania estrowe ulegają zasadowej hydrolizie. Produktami reakcji są glicerol oraz sole sodowe kwasów tłuszczowych, czyli mydła. W typowej metodzie cold process glicerol pozostaje w masie produktów.
+
+**Schemat ogólny dla jednego triacyloglicerolu:**
+
+```text
+triacyloglicerol + 3 NaOH → glicerol + 3 sole sodowe kwasów tłuszczowych
+```
+
+Przykład z cząsteczką o trzech resztach kwasu stearynowego (tristearynian glicerolu):
+
+```text
+C57H110O6 + 3 NaOH → C3H8O3 + 3 C18H35NaO2
+```
+
+Otrzymujemy glicerol i stearynian sodu. W rzeczywistej mieszaninie powstaje wiele różnych soli, ponieważ żaden z użytych olejów nie jest czystym pojedynczym triacyloglicerolem.
+
+**Dlaczego cold process (CP)?** Tłuszcze ogrzewamy tylko w celu ich stopienia i uzyskania płynnej, jednorodnej fazy. Nie gotujemy następnie masy przez cały czas zmydlania, jak w metodzie hot process. Reakcja postępuje również po przelaniu do formy. Nazwa „proces na zimno” nie oznacza, że w trakcie przygotowania nie wydziela się ciepło. [1]
+
+## 3. Receptura rzeczywiście wykonanej partii
+
+### Faza tłuszczowa — 750 g
+
+| Tłuszcz | Udział masowy w tłuszczach | Masa |
+|---|---:|---:|
+| Oliwa z oliwek | 32% | 240 g |
+| Olej kokosowy (typ 76°F w SoapCalc) | 30% | 225 g |
+| Masło shea | 22% | 165 g |
+| Masło kakaowe | 8% | 60 g |
+| Olej rycynowy | 8% | 60 g |
+| **Razem** | **100%** | **750 g** |
+
+### Pozostałe składniki
+
+| Składnik | Rzeczywista naważka | Rola w doświadczeniu |
+|---|---:|---|
+| Wodorotlenek sodu (NaOH) | 103,05 g | Reagent konieczny do hydrolizy zasadowej estrów |
+| Woda destylowana | 237 g | Rozpuszczalnik NaOH i środowisko reakcji |
+| Cukier (sacharoza) | 12 g | Dodatek wspomagający tworzenie piany; jego rzeczywisty wpływ można zbadać po dojrzewaniu |
+| Mika różowa | 3 g | Barwienie masy; nie jest reagentem zmydlania |
+| Różana kompozycja zapachowa | 15 g | Nadaje zapach; nie odpowiada za powstawanie mydła |
+| **Suma wszystkich naważek** | **1120,05 g** | Masa początkowych składników, a nie zmierzona masa bloku |
+
+Z całkowitej naważki wody wydzielono 20 ml do rozpuszczenia cukru. Nie była to dodatkowa woda. Ilość cukru stanowiła 1,6%, aromatu 2%, a miki 0,4% masy tłuszczów.
+
+### Dlaczego właśnie te pięć tłuszczów?
+
+Każdy tłuszcz jest mieszaniną triacylogliceroli zawierających inne proporcje kwasów tłuszczowych. Po zmydleniu przekłada się to na odmienne właściwości fizyczne i powierzchniowo czynne otrzymanej mieszaniny soli. Charakterystyka poniżej opisuje typowe profile surowców, nie laboratoryjny pomiar składu konkretnych próbek. [2, 3]
+
+| Tłuszcz | Typowe charakterystyczne kwasy tłuszczowe | Dlaczego został użyty? | Co by się stało przy zbyt dużym udziale? |
+|---|---|---|---|
+| **Oliwa z oliwek** | Głównie oleinowy (C18:1), także palmitynowy (C16:0) i linolowy (C18:2). | Podstawa receptury, sprzyja łagodniejszemu odczuciu i ogranicza nadmierną zdolność odtłuszczania. | Mydło może dłużej twardnieć, mieć mniej obfitą, bardziej śliską pianę. |
+| **Olej kokosowy** | Dużo laurynowego (C12:0) i mirystynowego (C14:0), także inne kwasy nasycone. | Zwiększa twardość i zdolność tworzenia obfitej, dużopęcherzykowej piany; sprzyja rozpuszczaniu części soli w wodzie. | Większa zdolność odtłuszczania może dawać uczucie przesuszenia. |
+| **Masło shea** | Dużo stearynowego (C18:0) oraz oleinowego (C18:1). | Łączy udział kwasów budujących strukturę kostki z udziałem oleinowego, sprzyja bardziej kremowej pianie. | Bardzo duży udział może ograniczać obfitą pianę i zmieniać konsystencję masy. |
+| **Masło kakaowe** | Stearynowy (C18:0), palmitynowy (C16:0), oleinowy (C18:1). | Wspiera twardość, zwartość i gęstszą pianę. | Kostka może być zbyt krucha lub szybko gęstnieć podczas wytwarzania. |
+| **Olej rycynowy** | Przeważa rycynolowy (C18:1 z dodatkową grupą –OH). | Sole kwasu rycynolowego wspomagają tworzenie i trwałość piany; ma sens jako niewielka część mieszaniny. | Przy nadmiernym udziale mydło może stać się miękkie lub lepkie. |
+
+**Co znaczy zapis C18:1?** Oznacza 18 atomów węgla w kwasie tłuszczowym i jedno wiązanie podwójne w łańcuchu. Kwasy nasycone nie mają wiązań podwójnych C=C. Wiązania podwójne w konfiguracji cis zmieniają kształt łańcucha, utrudniając regularne upakowanie cząsteczek. Dlatego w temperaturze pokojowej część składników była płynnymi olejami, a część stałymi lub półstałymi masłami. Temperatura topnienia zależy też od długości łańcucha, składu triacylogliceroli i struktury krystalicznej.
+
+## 4. Dlaczego użyliśmy kalkulatora SoapCalc?
+
+Nie można stosować stałej proporcji NaOH do każdego oleju. Różne tłuszcze mają różną średnią masę molową składników i różną liczbę moli wiązań estrowych w jednym gramie. Do obliczenia ilości zasady potrzebujemy **liczby zmydlania (SAP)**.
+
+W chemii analitycznej liczba zmydlania jest zwykle wyrażana w mg KOH potrzebnych do zobojętnienia wolnych kwasów i zmydlenia estrów w 1 g badanego tłuszczu. [4] Jeżeli dana jest liczba SAP wyrażona w mg KOH/g, możemy obliczyć równoważną ilość NaOH, stosując masy molowe:
+
+- M(NaOH) ≈ 40,00 g/mol,
+- M(KOH) ≈ 56,11 g/mol.
+
+```text
+SAP_NaOH [g NaOH/g tłuszczu] = (SAP_KOH [mg KOH/g] / 1000) × 40,00/56,11
+```
+
+Następnie dla mieszaniny sumujemy zapotrzebowanie na zasadę ze wszystkich tłuszczów:
+
+```text
+m_NaOH,teor. = suma(masa_i × SAP_NaOH,i)
+```
+
+SoapCalc wykonuje to obliczenie automatycznie, wykorzystując tablicowe wartości SAP dla wybranych typów tłuszczów. Pomaga też przewidywać profil kwasów tłuszczowych oraz orientacyjne właściwości przyszłej kostki. [2, 3, 5]
+
+### Wynik obliczeń dla naszej receptury
+
+Wprowadzone do kalkulatora dane:
+
+| Parametr | Wartość |
+|---|---:|
+| Rodzaj ługu | NaOH |
+| Masa tłuszczów | 750 g |
+| Nominalne przetłuszczenie / redukcja ługu (superfat) | 7% |
+| Stosunek masy wody do masy NaOH | 2,3 : 1 |
+| **NaOH — obliczenie SoapCalc** | **103,05 g** |
+| Woda — obliczenie SoapCalc | 237,01 g |
+| Nominalne stężenie ługu względem całej wody | 30,303% |
+| Fragrance Weight | 15 g |
+
+[Oryginalny wydruk kalkulatora dla tej receptury (PDF)](2026-12-27-001-soapcalc-v2.pdf)
+
+**Co oznacza 7% superfat?**
+
+W użytym kalkulatorze zastosowano nominalną, siedmioprocentową redukcję teoretycznej dawki zasady. Oznacza to, że użyliśmy 93% obliczonego zapotrzebowania na NaOH:
+
+```text
+Dawka teoretyczna ≈ 103,05 g / 0,93 ≈ 110,81 g NaOH
+Dawka po redukcji o 7% ≈ 110,81 g × 0,93 = 103,05 g
+```
+
+Celem jest pozostawienie części niezmydlonego tłuszczu i ograniczenie ryzyka nadmiaru wolnej zasady. Nie oznacza to jednak, że dokładnie 7% masy gotowego mydła stanowi wolny tłuszcz ani że można wybrać tym ustawieniem, które tłuszcze pozostaną niezmydlone. Profil i SAP naturalnych tłuszczów różnią się między próbkami; czystość NaOH w doświadczeniu nie została laboratoryjnie oznaczona. Sama kalkulacja nie zastępuje badań produktu.
+
+**Rozróżnienie stężeń w tej partii:** kalkulator liczy nominalnie około 30,3% NaOH względem całkowitej wody. Ponieważ 20 ml wody odłożono do cukru, w początkowym roztworze ługu było szacunkowo 217 g wody. Teoretyczne stężenie tej fazy wynosiło więc około 32,2% masowych, przy założeniu czystego NaOH i gęstości wody bliskiej 1 g/ml. Po dodaniu roztworu cukru całkowita ilość wody nadal wynosiła 237 g.
+
+### Jakich właściwości spodziewamy się według SoapCalc?
+
+| Parametr modelowy | Wynik | Orientacyjny przedział wg SoapCalc | Co oznacza? |
+|---|---:|---:|---|
+| Hardness | 44 | 29–54 | Potencjał tworzenia twardej kostki |
+| Cleansing | 20 | 12–22 | Skłonność do odtłuszczania |
+| Conditioning | 52 | 44–69 | Wskaźnik związany z profilem kwasów tłuszczowych i odczuciem podczas mycia |
+| Bubbly | 27 | 14–46 | Potencjał obfitej piany o większych pęcherzykach |
+| Creamy | 31 | 16–48 | Potencjał gęstej, kremowej piany |
+| Iodine | 53 | 41–70 | Wskaźnik powiązany ze stopniem nienasycenia tłuszczów |
+| INS | 157 | 136–165 | Orientacyjny syntetyczny wskaźnik oparty na SAP i liczbie jodowej |
+
+Model prognozuje stosunek kwasów nasyconych do nienasyconych 46:54. Wyniki leżą w orientacyjnych przedziałach kalkulatora. To wspiera hipotezę o zrównoważonej recepturze, ale **nie jest pomiarem twardości, ilości piany, jakości ani bezpieczeństwa mydła**. Wartości SoapCalc są przydatne do porównywania projektów receptur, nie do formalnego zatwierdzania wyrobów. [2, 3, 5]
+
+## 5. Rzeczywisty przebieg doświadczenia — krok po kroku
+
+Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Nie jest samodzielną instrukcją sporządzania stężonego ługu przez uczniów. W szkolnym pokazie należy wykorzystać dokumentację przebiegu, gotowe bezpieczne materiały demonstracyjne i zatwierdzone przez nauczyciela doświadczenia. Czynności z NaOH, gorącym ługiem i świeżą masą wymagają oceny ryzyka, odpowiednio przystosowanej pracowni, kompatybilnego sprzętu i obsługi przez kompetentną osobę dorosłą. [6]
+
+| Etap | Co rzeczywiście wykonano? | Znaczenie chemiczne / technologiczne |
+|---|---|---|
+| **1. Przygotowanie stanowiska** | Oczyszczono, umyto i zdezynfekowano stanowisko, zabezpieczono dostęp, przygotowano wentylację, odzież ochronną, rękawice i ochronę oczu/twarzy; sprawdzono wskazania wagi odważnikiem. | NaOH i świeża masa są żrące. Dokładność ważenia wpływa na stechiometrię reakcji. |
+| **2. Naważenie fazy tłuszczowej** | Odważono pięć tłuszczów: 240, 225, 165, 60 i 60 g. Łącznie 750 g. Masa pustego naczynia do kontroli wynosiła 447 g; oczekiwana masa brutto z tłuszczami wynosiła 1197 g. | Każdy tłuszcz wnosi odmienny profil kwasów tłuszczowych; proporcje mają wpływ na wymagane zapotrzebowanie na NaOH. |
+| **3. Przygotowanie pozostałych naważek** | Odważono 103,05 g NaOH, 237 g wody, 12 g cukru, 3 g miki i 15 g kompozycji zapachowej. Odłożono 20 ml wody z całej naważki i rozpuszczono w niej cukier. | Rozpuszczenie cukru ma ułatwić jego równomierne rozprowadzenie w masie. |
+| **4. Stopienie i ujednolicenie tłuszczów** | Użyto mieszadła magnetycznego z podgrzewaczem. Nastawa wynosiła 39°C; chwilowy odczyt 42,3°C, a przed łączeniem faz rzeczywista temperatura tłuszczów wynosiła 39,5°C. Wszystkie tłuszcze całkowicie się stopiły. | Stopienie składników stałych pozwala ujednolicić fazę tłuszczową i odróżnić gęstnienie związane z emulsją od gęstnienia wskutek krzepnięcia tłuszczów. |
+| **5. Przygotowanie roztworu NaOH i chłodzenie** | W wydzielonej fazie wodnej przygotowano roztwór NaOH; odczekano do schłodzenia. Przed łączeniem potwierdzono brak widocznego osadu i temperaturę 39,0°C. | Rozpuszczanie NaOH jest egzotermiczne — samo w sobie powoduje wydzielanie ciepła. Brak widocznych granulek nie dowodzi czystości roztworu. |
+| **6. Kontrola przed połączeniem** | Temperatura ługu 39,0°C, tłuszczów 39,5°C; różnica 0,5°C. Potwierdzono jednorodność i całkowite stopienie tłuszczów oraz gotowość formy. | Zbliżone temperatury zmniejszają ryzyko nieoczekiwanych zmian konsystencji. Konkretne wartości były wyborem dla tej receptury, nie uniwersalną regułą. |
+| **7. Połączenie faz i dodatki** | Delikatnie połączono ług z tłuszczami, następnie dodano roztwór cukru i mikę. Aromat dodano na końcu kolejności dozowania. | Na początkowym etapie mieszamy dwie niemieszające się dobrze fazy; równocześnie postępuje reakcja zmydlania. |
+| **8. Mieszanie** | Mieszano mechanicznie około 5 minut, następnie wykonano kilka krótkich impulsów blendera. Po dodaniu aromatu nie zaobserwowano przyspieszonego gęstnienia. Dokładna łączna długość impulsów nie była mierzona. | Rozdrobnienie faz zwiększa powierzchnię ich kontaktu i ułatwia powstawanie emulsji. Zachowanie aromatu jest obserwacją dotyczącą tej partii. |
+| **9. Obserwacja lekkiego trace** | Przelano masę do formy przy lekkim trace. Przeprowadzono dodatkowe mieszanie ręczne w ramach demonstracji zjawiska. | Trace jest widocznym śladem na powierzchni gęstniejącej masy, który powoli zanika. Nie stanowi ilościowego pomiaru stopnia zmydlenia. |
+| **10. Formowanie i monitoring temperatury** | Umieszczono sondę w przybliżeniu na środku bloku, zakończono formowanie, oznakowano formę i wyniesiono ją do miejsca monitorowania. Pierwsze zapisane odczyty: 37,9°C w masie i 21,7°C w otoczeniu. | Zmiana temperatury może wskazywać na wydzielanie ciepła podczas reakcji oraz na wymianę ciepła z otoczeniem. Pełny przebieg temperatury wymaga dalszych pomiarów. |
+| **11. Sprzątanie** | Usunięto formę ze stanowiska, przeznaczono sprzęt do mycia, umyto i zdezynfekowano blat oraz sprawdzono powierzchnie wokół stanowiska. | Świeża masa może zawierać wolny NaOH, dlatego ważne jest ograniczenie kontaktu i zanieczyszczenia otoczenia. |
+
+**Wniosek BHP:** w doświadczeniu wykorzystano szkło borokrzemowe 3.3, ale odporność konkretnego naczynia na gorący, stężony roztwór NaOH nie była potwierdzona. Nie jest to zalecany wzorzec wyposażenia szkolnego. Do przyszłego przygotowania ługu należy dobrać naczynie z materiału o udokumentowanej odporności chemicznej i cieplnej. W prezentacji nie należy odtwarzać pracy ze stężonym ługiem na żywo; można pokazać fotografie sporządzania roztworu, wykres temperatury i schemat reakcji. [6, 7]
+
+## 6. Co zaobserwowaliśmy i jak to wyjaśnić?
+
+### Emulgowanie i trace
+
+Olej jest niepolarny, a woda polarna. Bez mieszania fazy mają tendencję do rozdzielania się. Mieszanie rozdrabnia jedną z faz na krople i zwiększa powierzchnię kontaktu. Początkowo w świeżej mieszaninie zaczynają również pojawiać się produkty zmydlania, które są powierzchniowo czynne, więc pomagają stabilizować emulsję.
+
+W miarę postępu reakcji i tworzenia struktury masy wzrasta lepkość. Zaobserwowany lekki trace pozwolił uchwycić moment, w którym masa była już gęstniejąca, ale nadal płynna i łatwa do przelania. Po wymieszaniu mechanicznie demonstracja ręczna pozwoliła zobaczyć ślad pozostawiany na powierzchni przez spływającą masę. Sam trace nie dowodzi pełnego przereagowania NaOH. [8]
+
+### Energia i temperatura reakcji
+
+| Moment | Temperatura | Interpretacja |
+|---|---:|---|
+| Nastawa podgrzewania tłuszczów | 39,0°C | Ustawienie urządzenia, a nie niezależny pomiar produktu |
+| Chwilowy odczyt tłuszczów | 42,3°C | Przejściowy odczyt, nie udokumentowane maksimum całej produkcji |
+| Tłuszcze przed łączeniem | 39,5°C | Odczyt fazy tłuszczowej |
+| Ług przed łączeniem | 39,0°C | Odczyt fazy wodnej po schłodzeniu |
+| Masa w formie po formowaniu | 37,9°C | Pierwszy zapis z monitorowania bloku |
+| Otoczenie po formowaniu | 21,7°C | Temperatura odniesienia do oceny oddawania ciepła |
+
+NaOH wydziela ciepło podczas rozpuszczania, a zmydlanie również może powodować samonagrzewanie masy. Początkowe różnice temperatur nie pozwalają obliczyć ciepła reakcji; należałoby znać przebieg w czasie, masę, pojemność cieplną i straty ciepła.
+
+W cieplejszej części bloku może pojawić się tzw. faza żelowa — zmiana stanu fizycznego i wyglądu masy. Często jest ona widoczna jako ciemniejszy lub bardziej przejrzysty obszar. W tym doświadczeniu nie zakładamy, że żelowanie nastąpiło: dopiero oględziny lub inne odpowiednie obserwacje mogą to potwierdzić. Nie wymuszamy dodatkowego samonagrzewania. Dodatek cukru jest jednym z powodów, dla których obserwujemy temperaturę.
+
+### Dlaczego mydło usuwa tłusty brud?
+
+Cząsteczki soli sodowych kwasów tłuszczowych są amfifilowe: mają niepolarny ogon węglowodorowy i hydrofilową, ujemnie naładowaną grupę karboksylanową.
+
+```text
+R–COO⁻ Na⁺
+↑   ↑
+ogon  hydrofilowa głowa
+```
+
+Ogon wykazuje powinowactwo do tłuszczów, a głowa do wody. W odpowiednich warunkach stężenia i temperatury cząsteczki tworzą m.in. micele (agregaty surfaktantów). Ułatwiają rozpraszanie i usuwanie tłuszczu podczas płukania. Piana jest zjawiskiem związanym ze stabilizacją granicy gaz–ciecz; jej objętość nie jest prostym miernikiem skuteczności mycia.
+
+Twarda woda zawiera m.in. jony wapnia i magnezu. Mogą tworzyć z anionami mydła trudno rozpuszczalne sole, przez co część mydła jest zużywana na powstawanie osadu:
+
+```text
+2 R–COO⁻ + Ca²⁺ → (R–COO)2Ca↓
+```
+
+To wyjaśnia, dlaczego w twardej wodzie mydło może tworzyć mniej piany i pozostawiać osad. [1, 9]
+
+## 7. Dojrzewanie i dalszy plan badawczy
+
+Po przelaniu do formy świeża masa nie jest gotowym wyrobem do użycia. Zmydlanie może dalej postępować, a podczas dojrzewania odparowuje część wody i rozwija się struktura fizyczna kostki. [10]
+
+Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli najwcześniej do 21 lutego 2027 r. Planowany czas nie stanowi potwierdzenia bezpieczeństwa.
+
+### Co warto zbadać po rozformowaniu i dojrzewaniu?
+
+| Badanie | Co mierzyć? | Czego się spodziewamy / co można ocenić? |
+|---|---|---|
+| Temperatura w formie | Wartości i godziny pomiaru, temperatura otoczenia | Czy wystąpiło samonagrzewanie, maksimum temperatury i kiedy nastąpiło chłodzenie? |
+| Masa | Masa bloku lub kolejnych kostek w tych samych warunkach, powtarzana w czasie | Spadek masy może wynikać m.in. z odparowania wody. Straty przy formowaniu i krojeniu trzeba rozdzielić od dojrzewania. |
+| Twardość | Porównanie kostek w ustalony, powtarzalny sposób | Czy kostki robią się twardsze wraz z upływem czasu? |
+| Pienienie | Wysokość i trwałość piany przy jednakowej masie mydła, ilości wody i sposobie mieszania | Czy przewidywania kalkulatora mają odzwierciedlenie w obserwacjach i jak wpływa na to twardość wody? |
+| pH | Pomiar zdefiniowanego wodnego roztworu, przy ustalonym stężeniu i temperaturze | Porównanie warunków na kolejnych etapach. Mydła sodowe mają zwykle odczyn zasadowy. |
+| Wolne alkalia | Oznaczenie właściwą metodą laboratoryjną, pod opieką nauczyciela lub w odpowiednim laboratorium | Rozstrzyga osobną kwestię pozostałości wolnej zasady; samo pH, wygląd i czas dojrzewania nie dowodzą jej braku. |
+
+**Nie wykonano jeszcze tych badań, nie ma więc danych wynikowych.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
+
+## 8. Propozycja prezentacji w liceum (materiał do slajdów i pokazu)
+
+| Slajd / temat | Co pokazać? | Najważniejsza myśl do powiedzenia |
+|---|---|---|
+| 1. Od tłuszczu do mydła | Zdjęcie tłuszczów, gotowej formy lub później dojrzałego bloku. | „Celem było nie tylko zrobienie kostki, ale obserwacja zmiany substratów w produkty reakcji chemicznej.” |
+| 2. Budowa tłuszczów | Schemat glicerolu z trzema resztami kwasów tłuszczowych. | „Tłuszcze to estry. W reakcji z zasadą rozrywamy wiązania estrowe i uzyskujemy sole kwasów tłuszczowych.” |
+| 3. Wybór pięciu tłuszczów | Tabela z udziałami w procentach; zdjęcia surowców. | „Zmieniamy proporcje tłuszczów, ponieważ chcemy połączyć twardość kostki z obfitą i trwałą pianą.” |
+| 4. Stechiometria i SoapCalc | Fragment wydruku 750 g, 7%, 103,05 g NaOH i stosunek 2,3:1. | „Każdy tłuszcz ma własną liczbę zmydlania, dlatego nie stosujemy jednej dawki NaOH dla wszystkich olejów.” |
+| 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska i sprzętu, bez przygotowywania ługu na żywo. | „Najważniejsze jest kontrolowanie masy, temperatury i kontaktu ze żrącym wodorotlenkiem sodu.” |
+| 6. Łączenie faz i trace | Fotografie lub nagranie mieszania i lekkiego trace. | „Rozdrobnienie faz zwiększa powierzchnię kontaktu, a powstające mydło wspomaga emulgowanie. Trace pokazuje zmianę lepkości, nie zakończenie reakcji.” |
+| 7. Formowanie i temperatura | Zdjęcie formy z sondą, tabela lub później wykres temperatur z monitoringu. | „Reakcja trwa również po przelaniu do formy. Mierzymy temperaturę, ale sam jej wzrost nie dowodzi pełnego przereagowania.” |
+| 8. Jak działa i dojrzewa mydło? | Schemat cząsteczki i miceli, porównanie piany w wodach, późniejsze wyniki doświadczalne. | „Mydło łączy świat wody i tłuszczów. Dopiero pomiary gotowej kostki pozwalają ocenić, czy nasze przewidywania się potwierdziły.” |
+
+### Bezpieczny pokaz uzupełniający — polarna i niepolarna faza
+
+Można pokazać, że olej i woda w naczyniu się rozdzielają, a po zastosowaniu niewielkiej ilości **gotowego, dopuszczonego do użytku mydła** i wymieszaniu powstaje bardziej trwałe rozproszenie. Dla uczniów warto przygotować dwa identyczne przezroczyste naczynia i porównać zmiany wyglądu po takim samym czasie. Nie stosować do tego stężonego NaOH ani niezweryfikowanej świeżej masy.
+
+### Bezpieczny pokaz uzupełniający — wpływ twardości wody
+
+Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej większej twardości. W obu przypadkach zachować taką samą ilość mydła, objętość wody, temperaturę i liczbę wstrząśnięć; porównać wysokość piany i obecność osadu po takim samym czasie. Zapisać obserwacje, zamiast zakładać wynik. Przed przeprowadzeniem pokazu nauczyciel powinien zatwierdzić używane produkty i warunki.
+
+### Pytania do klasy
+
+1. Dlaczego tę samą masę NaOH nie można zastosować do 750 g każdego dowolnego oleju?
+2. Gdzie w równaniu reakcji pojawia się glicerol?
+3. Czym różni się tłuszcz nasycony od nienasyconego i jak może to wpływać na mydło?
+4. Dlaczego dodanie wody do stałej zasady jest niebezpieczne? Co wiemy o cieple rozpuszczania?
+5. Dlaczego lekki trace nie oznacza końca reakcji?
+6. Co zobaczymy w doświadczeniu z twardą wodą i jakie jony za to odpowiadają?
+7. Dlaczego prawidłowe pH i upływ 8 tygodni nie wystarczą jako jedyne dowody bezpieczeństwa?
+
+## 9. Wnioski na obecnym etapie
+
+- Recepturę obliczono na podstawie składu pięciu tłuszczów, stosując nominalną redukcję ługu o 7%.
+- Udało się otrzymać lekkie trace oraz przelać masę do formy; nie zaobserwowano przyspieszonego gęstnienia po zastosowaniu aromatu różanego.
+- Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
+- Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
+- Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
+
+## 10. Źródła i materiały pomocnicze
+
+1. Chemistry LibreTexts, [Saponification of Fats and Oils; Soaps and Detergents](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Map%3A_Organic_Chemistry_%28Wade%29_Complete_and_Semesters_I_and_II/Map%3A_Organic_Chemistry_%28Wade%29/26%3A_Lipids/26.03%3A_Saponification_of_Fats_and_Oils_Soaps_and_Detergents) — zmydlanie i chemia mydeł.
+2. SoapCalc, [Soap Making Oil Chart](https://soapcalc.net/oil-list) — wartości SAP, kwasy tłuszczowe i rola olejów.
+3. SoapCalc, [Soap Qualities Chart](https://soapcalc.net/soapqualities) — orientacyjna interpretacja właściwości modelowych.
+4. FAO/WHO JECFA, [Combined Compendium of Food Additive Specifications — Saponification Value](https://www.fao.org/4/a0691e/A0691E07.htm) — chemiczna definicja liczby zmydlania.
+5. SoapCalc, [How to Use SoapCalc](https://soapcalc.net/helptext) oraz [wydruk obliczeń tej partii](2026-12-27-001-soapcalc-v2.pdf).
+6. Canadian Centre for Occupational Health and Safety, [Sodium Hydroxide](https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/sodium_hydroxide.html) — zagrożenia i ochrona przy pracy z NaOH.
+7. DWK Life Sciences, [Glass Types & Properties](https://www.dwk.com/na/technical/glass-types-properties) — ograniczenia odporności szkła borokrzemowego 3.3 wobec silnie zasadowych roztworów.
+8. Global Handwashing Partnership, [Soap Making Fact Sheet](https://globalhandwashing.org/wp-content/uploads/2020/04/Soap-Making_Fact-Sheet_2014-08-22_en.pdf) — pojęcie trace; nie traktować tamtejszego czasu rozformowania jako dowodu bezpieczeństwa naszej partii.
+9. Chemistry LibreTexts, [Soaps and Detergents — Laboratory Experiment](https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/General_Chemistry_Labs_II/12.1%3A_Soaps_and_Detergents) — właściwości mydła i reakcje z jonami twardości wody.
+10. Kevin Dunn / Lovin Soap Studio, [Basic Soapmaking](https://www.lovinsoap.com/wp-content/uploads/2020/09/BasicSoapmakingeBook.pdf) — praktyczne znaczenie utraty wody i dojrzewania; czas nie jest samodzielną podstawą dopuszczenia produktu.
+
+Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
