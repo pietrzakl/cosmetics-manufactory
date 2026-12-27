@@ -37,6 +37,18 @@ personal_protective_equipment:
   mask_use_confirmed_by_user: true
   mask_model_today: null
   gloves_use_confirmed_by_user: true
+supervised_learner_ppe:
+  long_sleeves_confirmed: true
+  apron_confirmed: true
+  full_face_respirator_confirmed: true
+  respirator_brand_reported: "3M"
+  respirator_model: null
+  filter_class_reported: "A2B2E2K2HgP3R"
+  gloves_model_reported: "Solvex 37-675"
+  gloves_use_confirmed: true
+  user_seal_check_confirmed: null
+  supervision_confirmed: true
+  photo_observation_recorded: true
 measurement_control:
   scale_check_confirmed_by_user: true
   scale_id: null
