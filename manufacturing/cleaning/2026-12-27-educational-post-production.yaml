@@ -18,6 +18,7 @@ surface_cleaning:
 line_clearance:
   kitchen_returned_to_household_use: null
   equipment_and_surrounding_surfaces_dust_check: null
+  surrounding_surfaces_checked_confirmed_by_user: true
   equipment_and_surrounding_surfaces_preventively_wiped: null
   product_removed_from_food_preparation_area: true
 equipment_cleaning:
@@ -25,4 +26,4 @@ equipment_cleaning:
   washing_completed_confirmed: null
   dry_and_visually_clean_confirmed: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził posprzątanie kuchni, umycie i dezynfekcję blatu, wstawienie sprzętu do mycia oraz wyniesienie formy z obszaru przygotowywania żywności i monitoring. Zakończenie mycia sprzętu, środek dezynfekcyjny i czas kontaktu, suszenie, kontrola wizualna, okolice stanowiska i przywrócenie kuchni domownikom niepotwierdzone."
+notes: "Użytkownik potwierdził posprzątanie kuchni, umycie i dezynfekcję blatu, wstawienie sprzętu do mycia, wyniesienie formy z obszaru przygotowywania żywności, monitoring, sprawdzenie powierzchni i oznakowanie partii. Nie podano wyniku kontroli powierzchni, zakończenia mycia i suszenia sprzętu, środka i czasu kontaktu dezynfekcji ani przywrócenia kuchni domownikom."
