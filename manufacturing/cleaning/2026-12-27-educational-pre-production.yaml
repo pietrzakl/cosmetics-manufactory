@@ -46,11 +46,12 @@ measurement_control:
   result: "Prawidłowa wg deklaracji użytkownika; wartości liczbowe niezgłoszone"
 lye_preparation:
   vessel_and_secondary_containment_prepared_confirmed_by_user: true
-  actual_vessel_material: null
-  compatible_vessel_and_secondary_containment: null
+  actual_vessel_material: "Szkło borokrzemowe 3.3 (deklaracja użytkownika)"
+  compatible_vessel_and_secondary_containment: false
   sds_reviewed: null
   naoh_purity_confirmed: false
   calculation_independently_verified: null
+  soapcalc_superfat_percent_confirmed_by_user: 7
   soapcalc_result_naoh_g_reported_by_user: 103.05
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził poprzednią checklistę, a następnie prawidłowy wynik kontroli wagi oraz brak oznaczenia czystości NaOH. Wynik SoapCalc 103,05 g zgłoszony; ustawienia kalkulatora, deklarowana specyfikacja i lot NaOH, materiał naczynia, odczyt odważnika, czas kontaktu IPA, rodzaj rękawic i model maski nieustalone."
+notes: "Użytkownik potwierdził checklistę i prawidłowy wynik kontroli wagi oraz brak oznaczenia czystości NaOH. Wynik SoapCalc 103,05 g i SF 7% potwierdzone. Planowany NaOH LEGACY Armadillo, ilość dostępna i numer lotu do potwierdzenia. Naczynia borokrzemowe 3.3; brak alternatywy zgłoszony. Brak potwierdzenia kompatybilności w warunkach gorącego stężonego ługu; zalecane wstrzymanie jego przygotowania do zapewnienia odpowiedniego naczynia. Pozostałe szczegóły kontroli nieustalone."
