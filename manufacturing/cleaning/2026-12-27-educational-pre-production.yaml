@@ -43,13 +43,14 @@ measurement_control:
   reference_mass_g: null
   indicated_mass_g: null
   acceptance_criterion: null
-  result: null
+  result: "Prawidłowa wg deklaracji użytkownika; wartości liczbowe niezgłoszone"
 lye_preparation:
   vessel_and_secondary_containment_prepared_confirmed_by_user: true
   actual_vessel_material: null
   compatible_vessel_and_secondary_containment: null
   sds_reviewed: null
-  naoh_purity_confirmed: null
+  naoh_purity_confirmed: false
   calculation_independently_verified: null
+  soapcalc_result_naoh_g_reported_by_user: 103.05
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził posprzątanie i czystość, wykluczenie domowników, zastosowanie BHP, a następnie wszystkie punkty checklisty: usunięcie żywności, wykluczenie zwierząt, wentylację, dezynfekcję IPA i suchość, użycie okularów, maski, rękawic i odzieży ochronnej, kontrolę wagi odważnikiem oraz przygotowanie naczynia do ługu i kuwety. Odczyt wagi, czas kontaktu IPA, rodzaj rękawic, model maski, kompatybilność naczynia i weryfikacja obliczeń oraz czystości NaOH pozostają nieustalone."
+notes: "Użytkownik potwierdził poprzednią checklistę, a następnie prawidłowy wynik kontroli wagi oraz brak oznaczenia czystości NaOH. Wynik SoapCalc 103,05 g zgłoszony; ustawienia kalkulatora, deklarowana specyfikacja i lot NaOH, materiał naczynia, odczyt odważnika, czas kontaktu IPA, rodzaj rękawic i model maski nieustalone."
