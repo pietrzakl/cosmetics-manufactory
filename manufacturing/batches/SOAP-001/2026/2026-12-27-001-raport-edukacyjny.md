@@ -177,6 +177,19 @@ Nie sprawdzaliśmy tego wariantu doświadczalnie i nie wolno go demonstrować w 
 
 **Nasza obserwacja: prawie 92°C mimo powolnego wsypywania NaOH.** Jest to zgłoszony odczyt z doświadczenia, a nie wynik wyznaczenia dokładnego maksimum. Pokazuje, jak duża ilość ciepła może się wydzielić nawet przy prawidłowej kolejności. Powolne dozowanie ogranicza chwilową moc wydzielania ciepła, a mieszanie ogranicza miejscowe przegrzanie. Zewnętrzna kąpiel wodna lub wodno-lodowa umożliwia dodatkowe odprowadzanie ciepła do otoczenia — lód pochłania energię podczas topnienia. Chłodzenie nie usuwa żrących właściwości ługu i nie zastępuje prawidłowej kolejności dozowania. Naczynie musi być stabilne, odpowiednio pojemne oraz mieć udokumentowaną odporność na stężony NaOH, temperaturę i warunki chłodzenia; woda z kąpieli nie może dostać się do ługu. Nie należy narażać niezweryfikowanego naczynia na gwałtowny szok termiczny. [7, 12]
 
+### Środki ochrony indywidualnej rzeczywiście zastosowane podczas doświadczenia
+
+Uczeń uczestniczący w doświadczeniu pod ścisłym nadzorem osoby dorosłej miał na sobie następujące wyposażenie (potwierdzone opisem i fotografią stanowiska):
+
+| Środek ochronny | Funkcja i charakterystyka |
+|---|---|
+| **Maska pełnotwarzowa 3M** | Osłania oczy, twarz i drogi oddechowe. Przezroczysty wizjer ogranicza bezpośredni kontakt twarzy z rozpryskami, a dwa wymienne filtropochłaniacze oczyszczają wdychane powietrze. Dokładnego modelu maski nie potwierdzono. |
+| **Filtropochłaniacze A2B2E2K2HgP3 R** | Łączą ochronę przed określonymi gazami i parami z filtracją cząstek i aerozoli: A2 — pary organiczne o temperaturze wrzenia powyżej 65°C; B2 — wybrane gazy i pary nieorganiczne; E2 — gazy kwaśne; K2 — amoniak i wybrane pochodne; Hg — pary rtęci; P3 — wysoka klasa filtracji cząstek, w tym mgły; R — możliwość ponownego użycia części przeciwcząstkowej zgodnie z instrukcją producenta. Liczba 2 oznacza klasę pojemności pochłaniacza. [13] |
+| **Rękawice Ansell AlphaTec Solvex 37-675** | Rękawice chemoodporne z nitrylu, długość 330 mm, grubość dłoni 0,38 mm, z wydłużonym mankietem. Spełniają EN ISO 374-1, typ A (JKLOPT). Litera K oznacza badanie odporności na przenikanie 40-procentowego roztworu NaOH. [14, 15] |
+| **Odzież z długimi rękawami i fartuch** | Dodatkowe osłony skóry i odzieży przed przypadkowym kontaktem z rozpryskami; nie potwierdzono klasy odporności chemicznej fartucha. |
+
+W tym doświadczeniu szczególnie istotny jest element **P3**, ponieważ NaOH podczas sporządzania ługu stwarza zagrożenie w postaci pyłu i żrącej mgły, a nie par samego wodorotlenku sodu. Filtropochłaniacze nie zastępują odpowiedniej wentylacji. Ochrona zależy m.in. od dopasowania i szczelności maski oraz stanu filtrów. Odporność chemiczna rękawic potwierdzona w warunkach badania normowego nie oznacza nieograniczonej ochrony przed gorącym ługiem ani izolacji termicznej. Zastosowanie wyposażenia nie jest równoznaczne z potwierdzeniem bezpieczeństwa całego stanowiska lub zgodą na samodzielną pracę uczniów ze stężonym ługiem.
+
 ### Pozostałe podstawowe zasady BHP
 
 - **Ochrona osobista:** okulary chroniące przed rozpryskami i odpowiednia ochrona twarzy, rękawice odporne chemicznie na NaOH, fartuch ochronny, zakryte ręce, nogi i obuwie. Ochrona dróg oddechowych dobrana do oceny ryzyka nie zastępuje sprawnej wentylacji.
@@ -256,7 +269,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | 2. Budowa tłuszczów | Schemat glicerolu z trzema resztami kwasów tłuszczowych. | „Tłuszcze to estry. W reakcji z zasadą rozrywamy wiązania estrowe i uzyskujemy sole kwasów tłuszczowych.” |
 | 3. Wybór pięciu tłuszczów | Tabela z udziałami w procentach; zdjęcia surowców. | „Zmieniamy proporcje tłuszczów, ponieważ chcemy połączyć twardość kostki z obfitą i trwałą pianą.” |
 | 4. Stechiometria i SoapCalc | Fragment wydruku 750 g, 7%, 103,05 g NaOH i stosunek 2,3:1. | „Każdy tłuszcz ma własną liczbę zmydlania, dlatego nie stosujemy jednej dawki NaOH dla wszystkich olejów.” |
-| 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska, schemat prawidłowej kolejności NaOH → woda i przekreślonej kolejności woda → NaOH; odczyty prawie 92°C oraz 39°C po schłodzeniu. Bez przygotowywania ługu na żywo. | „Nawet przy powolnym wsypywaniu zasady do wody uzyskaliśmy prawie 92°C. Odwrócenie kolejności grozi miejscowym przegrzaniem, gwałtownym wrzeniem i rozpryskiem gorącego, stężonego ługu. Dlatego kontrolujemy tempo i odprowadzamy ciepło.” |
+| 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska i zastosowanych środków ochronnych (maska pełnotwarzowa 3M, filtry A2B2E2K2HgP3 R, rękawice nitrylowe Solvex), schemat prawidłowej kolejności NaOH → woda i przekreślonej kolejności woda → NaOH; odczyty prawie 92°C oraz 39°C po schłodzeniu. Bez przygotowywania ługu na żywo. | „Nawet przy powolnym wsypywaniu zasady do wody uzyskaliśmy prawie 92°C. Odwrócenie kolejności grozi miejscowym przegrzaniem, gwałtownym wrzeniem i rozpryskiem gorącego, stężonego ługu. Dlatego kontrolujemy tempo i odprowadzamy ciepło.” |
 | 6. Łączenie faz i trace | Fotografie lub nagranie mieszania i lekkiego trace. | „Rozdrobnienie faz zwiększa powierzchnię kontaktu, a powstające mydło wspomaga emulgowanie. Trace pokazuje zmianę lepkości, nie zakończenie reakcji.” |
 | 7. Formowanie i temperatura | Zdjęcie formy z sondą, tabela lub później wykres temperatur z monitoringu. | „Reakcja trwa również po przelaniu do formy. Mierzymy temperaturę, ale sam jej wzrost nie dowodzi pełnego przereagowania.” |
 | 8. Jak działa i dojrzewa mydło? | Schemat cząsteczki i miceli, porównanie piany w wodach, późniejsze wyniki doświadczalne. | „Mydło łączy świat wody i tłuszczów. Dopiero pomiary gotowej kostki pozwalają ocenić, czy nasze przewidywania się potwierdziły.” |
@@ -303,5 +316,9 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 
 11. ILO/WHO, [International Chemical Safety Card 0360 — Sodium Hydroxide](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=360&p_lang=e&p_version=1) — kolejność dodawania NaOH do wody, zagrożenia i pierwsza pomoc.
 12. Hong Kong Labour Department, [Chemicals in Use, „Dissolving caustic soda”](https://www.labour.gov.hk/text_alternative/pdf/eng/Chemicals.pdf#page=15) — miejscowe przegrzanie, rozpryski, powolne dozowanie i zewnętrzne chłodzenie zimną wodą lub lodem.
+
+13. 3M Polska, [Filtropochłaniacz 6099 — klasa A2B2E2K2HgP3](https://www.3mpolska.pl/3M/pl_PL/p/dc/v000268942/) oraz [przewodnik po elementach oczyszczających](https://multimedia.3m.com/mws/media/2084212O/3m-psd-rr-white-paper-pl.pdf) — interpretacja zadeklarowanego oznaczenia, nie potwierdzenie konkretnego numeru modelu użytego filtra.
+14. Ansell, [AlphaTec Solvex 37-675](https://www.ansell.com/pl/pl/products/alphatec-37-675) — materiał, wymiary, klasyfikacja chemoodporności.
+15. Ansell, [EN ISO 374:2016 — Glove Markings](https://www.ansell.com/-/media/projects/ansell/website/pdf/resource-center/en-resource-center/en-iso-374-markings-pdf-guide.ashx?hash=93BF73778D7D1ECACD417A7622AF7379&rev=0613768bd844409e8c583043f04b4a40&sc_lang=en) — znaczenie kodów substancji, w tym K.
 
 Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
