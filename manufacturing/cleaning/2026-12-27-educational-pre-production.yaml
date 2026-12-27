@@ -11,43 +11,45 @@ procedure_refs:
   - "quality/sop/SOP-007-calibration.md"
   - "manufacturing/facilities/kitchen-risk.md"
 line_clearance:
-  food_removed: null
+  food_removed: true
   unrelated_kitchen_items_removed: null
-  household_members_and_animals_excluded: null
+  household_members_and_animals_excluded: true
   household_members_excluded: true
-  animals_excluded: null
+  animals_excluded: true
   dedicated_equipment_prepared: null
-  ventilation_confirmed: null
+  ventilation_confirmed: true
   task_lighting_enabled: null
   workstation_marked_confirmed_by_user: null
 surface_cleaning:
   overall_cleanup_confirmed_by_user: true
   washing_confirmed: null
-  disinfection_confirmed: null
-  actual_disinfectant_ref: null
+  disinfection_confirmed: true
+  actual_disinfectant_ref: "IPA (deklaracja użytkownika; stężenie i identyfikator preparatu niepotwierdzone)"
   contact_time_confirmed: null
-  surfaces_dry_confirmed: null
+  surfaces_dry_confirmed: true
 personal_protective_equipment:
   overall_ppe_confirmed_by_user: true
   hand_hygiene_confirmed: null
-  eye_protection_confirmed: null
+  eye_protection_confirmed: true
   chemical_resistant_gloves_confirmed: null
-  protective_clothing_confirmed: null
+  protective_clothing_confirmed: true
   respiratory_protection_if_required_confirmed: null
-  mask_use_confirmed_by_user: null
+  mask_use_confirmed_by_user: true
   mask_model_today: null
-  gloves_use_confirmed_by_user: null
+  gloves_use_confirmed_by_user: true
 measurement_control:
+  scale_check_confirmed_by_user: true
   scale_id: null
   reference_mass_g: null
   indicated_mass_g: null
   acceptance_criterion: null
   result: null
 lye_preparation:
+  vessel_and_secondary_containment_prepared_confirmed_by_user: true
   actual_vessel_material: null
   compatible_vessel_and_secondary_containment: null
   sds_reviewed: null
   naoh_purity_confirmed: null
   calculation_independently_verified: null
 status: PARTIALLY_DOCUMENTED
-notes: "Użytkownik potwierdził posprzątanie i czystość stanowiska, wyproszenie domowników oraz ogólne zastosowanie BHP. Szczegółowe czynności i środki ochrony niepotwierdzone osobno; bez przenoszenia danych z poprzednich partii."
+notes: "Użytkownik potwierdził posprzątanie i czystość, wykluczenie domowników, zastosowanie BHP, a następnie wszystkie punkty checklisty: usunięcie żywności, wykluczenie zwierząt, wentylację, dezynfekcję IPA i suchość, użycie okularów, maski, rękawic i odzieży ochronnej, kontrolę wagi odważnikiem oraz przygotowanie naczynia do ługu i kuwety. Odczyt wagi, czas kontaktu IPA, rodzaj rękawic, model maski, kompatybilność naczynia i weryfikacja obliczeń oraz czystości NaOH pozostają nieustalone."
