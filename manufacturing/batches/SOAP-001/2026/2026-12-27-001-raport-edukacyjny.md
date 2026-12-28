@@ -27,8 +27,8 @@ Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze o
 | **27.12 — dodawanie cukru, miki i aromatu oraz mieszanie do trace** | **F + C** | Rozprowadzenie dodatków oraz dalsze emulgowanie są głównie fizyczne; zmydlanie równolegle postępuje. Powstające mydło stabilizuje rozproszenie faz; zmienia się lepkość i struktura mieszaniny. Nie badano osobnych reakcji dodatków. | Lekki trace po mieszaniu; brak obserwowanej akceleracji po dodaniu aromatu. |
 | **0 h — forma i początkowe stygnięcie** | **F + C** | Masa przyjmuje kształt formy i oddaje ciepło. Reakcja może postępować mimo spadku temperatury, jeśli straty przewyższają wydzielanie ciepła. | Pierwsze zapisane temperatury 37,9°C (masa) i 21,7°C (otoczenie). Po 8 h 45 min masa miała ok. 26,1°C. |
 | **11 h 45 min – 14 h — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
-| **Od ok. 14 h — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał dotychczas maksimum 29,6°C po ok. 18 h 15–30 min (obserwacja wstępna; monitoring trwa). |
-| **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po 20 h 25 min średnio 28,1°C w masie i 21,9°C w otoczeniu. Monitoring trwa. |
+| **Od ok. 14 h — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał wtórne maksimum 29,6°C po ok. 18 h 10–30 min, czyli wzrost o 4,5°C względem plateau. |
+| **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po 20 h 25 min średnio 28,1°C w masie i 21,9°C w otoczeniu. Po ok. 28,5 h od formowania kontrola bieżąca wykazała 22,7°C w masie i 22,6°C w lokalnym otoczeniu — praktyczne wyrównanie temperatur. |
 | **Ok. 3 doby — planowane rozformowanie i krojenie (30.12)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
 | **Od rozformowania do co najmniej 8 tygodni od formowania (21.02.2027) — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
 | **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
@@ -297,16 +297,31 @@ Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu 
 | 14 h 45 min | 25,5°C | 21,7°C | 3,8°C |
 | 15 h 45 min | 26,9°C | 21,7°C | 5,2°C |
 | 16 h 35 min | 28,5°C | 21,6°C | 6,9°C |
+| 18 h 15 min | 29,6°C | 21,8°C | 7,8°C |
+| 20 h 25 min | 28,1°C | 21,9°C | 6,2°C |
+| 24 h | 24,7°C | 22,0°C | 2,7°C |
+| 28 h 25 min | 22,7°C | 22,0°C | 0,7°C |
+
+Odrębne odczyty bieżące podczas końcowej kontroli, wykonanej po ostatnim rozpoczętym pięciominutowym przedziale pomiarowym: **22,7°C w masie i 22,6°C w lokalnym otoczeniu (różnica 0,1°C)**. Są to wartości bieżące, a nie średnie przedziałowe. Temperatury praktycznie się wyrównały.
 
 \* Początkowy wzrost odczytu temperatury otoczenia z 21,7°C do 22,4°C mógł częściowo wynikać z ciepła oddawanego przez formę: czujnik znajdował się blisko niej i mógł rejestrować lokalnie ogrzane powietrze lub odbierać ciepło na drodze promieniowania. Nie oznacza to automatycznie wzrostu temperatury całego pomieszczenia. Nie wykonano pomiaru porównawczego w większej odległości od formy; nie rozstrzygamy przyczyny wzrostu i nie korygujemy odczytów. Wartości ΔT odnoszą się do zmierzonej temperatury lokalnego otoczenia, nie do niezależnego pomiaru temperatury całego pomieszczenia.
 
-**Trzy etapy bilansu cieplnego:**
+### Wykres pełnego obserwowanego przebiegu
+
+![Przebieg temperatury masy i lokalnego otoczenia oraz ich różnica](2026-12-27-001-temperatura-wykres.svg)
+
+Wykres przedstawia 342 wspólne pięciominutowe przedziały pomiarowe od czasu 0 h do 28 h 25 min włącznie. Grube linie są wygładzone przez centrowaną średnią ruchomą z pięciu przedziałów (25 min; na krańcach krótsze dostępne okno). Cienkie linie pokazują oryginalne średnie przedziałowe; różnica na dolnym panelu jest obliczona z obu czujników. Wartości ekstremalne i czasy w tekście pochodzą z pomiarów niewygładzonych — wygładzanie jest wyłącznie zabiegiem ułatwiającym odczyt wykresu. Nie przedstawia się go jako dodatkowego pomiaru ani nie dopasowuje teoretycznej krzywej reakcji.
+
+[Dane źródłowe (CSV)](2026-12-27-001-temperatura-pomiary.csv). Plik zawiera również początkowe przedziały przed przyjętym czasem 0 h (w tym okres, w którym sonda przechodziła do masy); nie uwzględniono ich na wykresie.
+
+**Cztery etapy bilansu cieplnego:**
 
 1. **Stygnięcie:** po formowaniu temperatura stopniowo spadała. Sam spadek temperatury nie wyklucza reakcji egzotermicznej: masa może tracić do otoczenia więcej ciepła, niż w danej chwili wytwarza. Samo spowolnienie stygnięcia jest jedynie przesłanką, ponieważ przy malejącej różnicy temperatur straty ciepła naturalnie maleją.
 2. **Plateau:** od 11 h 45 min do ok. 14 h od formowania zarejestrowano stałe 25,1°C przy otoczeniu 21,7°C. To ponad dwie godziny bez widocznego stygnięcia. Wynik jest zgodny z w przybliżeniu zrównoważonym bilansem ciepła w miejscu pomiaru, ale nie rozstrzyga samodzielnie jego przyczyn.
-3. **Ponowne samonagrzewanie:** od przedziału 14 h – 14 h 5 min temperatura zaczęła rosnąć, osiągając średnio 28,5°C w przedziale 16 h 35–40 min (maks. 28,6°C). W tym czasie otoczenie lekko się ochłodziło, a różnica temperatur wzrosła z 3,4 do 6,9°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
+3. **Ponowne samonagrzewanie:** od przedziału 14 h – 14 h 5 min temperatura zaczęła rosnąć, osiągając wtórne maksimum 29,6°C w przedziałach od ok. 18 h 10 min do 18 h 30 min. Wzrost względem plateau wyniósł 4,5°C. Temperatura lokalnego otoczenia pozostawała w pobliżu 21,6–21,8°C, a różnica temperatur wzrosła z 3,4 do około 7,8°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
+4. **Ponowne chłodzenie i wyrównanie temperatur:** po wtórnym maksimum masa przez kolejne około 10 godzin stopniowo stygnęła. Pod koniec obserwowanego przebiegu bieżące odczyty masy i otoczenia różniły się o 0,1°C. Świadczy to o praktycznym wyrównaniu temperatur w miejscach pomiaru, nie o chemicznie potwierdzonym zakończeniu zmydlania. W ostatnim przedziale temperatura otoczenia wzrosła, co również przyczyniło się do zmniejszenia różnicy. Nie rozstrzygnięto przyczyny tego wzrostu.
 
-W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Nie wyznaczono jeszcze maksimum wtórnego samonagrzewania; monitoring trwa.
+W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Wtórne maksimum zarejestrowano po ok. 18 h 20 min; rejestrację opisaną w tym raporcie doprowadzono do praktycznego wyrównania temperatur.
 
 ### Dlaczego masa może zacząć się samoczynnie ogrzewać dopiero po kilku godzinach?
 
@@ -387,7 +402,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | pH | Pomiar zdefiniowanego wodnego roztworu, przy ustalonym stężeniu i temperaturze | Porównanie warunków na kolejnych etapach. Mydła sodowe mają zwykle odczyn zasadowy. |
 | Wolne alkalia | Oznaczenie właściwą metodą laboratoryjną, pod opieką nauczyciela lub w odpowiednim laboratorium | Rozstrzyga osobną kwestię pozostałości wolnej zasady; samo pH, wygląd i czas dojrzewania nie dowodzą jej braku. |
 
-**Monitoring temperatury trwa i dostarczył już wyników opisanych w sekcji 6. Pozostałe badania nie zostały jeszcze wykonane.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
+**Monitoring przebiegu cieplnego do praktycznego wyrównania temperatur dostarczył wyników opisanych w sekcji 6. Pozostałe badania nie zostały jeszcze wykonane.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
 
 ## 8. Propozycja prezentacji w liceum (materiał do slajdów i pokazu)
 
@@ -428,7 +443,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Udało się otrzymać lekkie trace oraz przelać masę do formy; nie zaobserwowano przyspieszonego gęstnienia po zastosowaniu aromatu różanego.
 - Podczas powolnego rozpuszczania NaOH temperatura roztworu osiągnęła prawie 92°C. To uzasadnia kontrolowane dozowanie i chłodzenie oraz bezwzględny zakaz odwracania kolejności dodawania zasady i wody.
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
-- Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, a następnie wzrost do 28,5°C przy otoczeniu 21,6°C (po ok. 16 h 35 min od formowania). Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu.
+- Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, wtórne maksimum 29,6°C (wzrost o 4,5°C po ok. 18 h 20 min od formowania) oraz ponowne chłodzenie do praktycznego wyrównania temperatur (bieżące odczyty 22,7°C w masie i 22,6°C w otoczeniu po ok. 28,5 h). Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu; nie określa stopnia przereagowania.
 - Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
 - Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
 
