@@ -14,7 +14,7 @@ W chwili opracowania raportu zakończono formowanie, ale dojrzewanie i badania g
 
 ### Kalendarzyk całego doświadczenia — od surowców do dojrzałej kostki
 
-Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze obserwacje i plan dalszego doświadczenia. Wyróżniamy **F — przemianę fizyczną** (zmiana stanu, postaci, rozproszenia lub struktury bez powstania nowej substancji) oraz **C — przemianę chemiczną** (powstają substancje o innym składzie lub budowie chemicznej); **F + C** oznacza, że oba rodzaje przemian zachodzą równolegle. Pomiar, ważenie i obliczenia nie są same w sobie przemianami materiału. [20]
+Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze obserwacje i plan dalszego doświadczenia. **Czas 0 h** oznacza umownie początek monitoringu po umieszczeniu masy w formie (pierwszy zapis z temperaturą 37,9°C). Dokładnej chwili przelania nie zarejestrowano, dlatego wszystkie czasy względem formowania są przybliżone. Wyróżniamy **F — przemianę fizyczną** (zmiana stanu, postaci, rozproszenia lub struktury bez powstania nowej substancji) oraz **C — przemianę chemiczną** (powstają substancje o innym składzie lub budowie chemicznej); **F + C** oznacza, że oba rodzaje przemian zachodzą równolegle. Pomiar, ważenie i obliczenia nie są same w sobie przemianami materiału. [20]
 
 | Kiedy / etap | Natura procesu | Co dzieje się z materią? | Co widzimy lub mierzymy? |
 |---|---|---|---|
@@ -25,12 +25,12 @@ Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze o
 | **27.12 — chłodzenie ługu** | **F** — wymiana ciepła | Energia cieplna jest oddawana do otoczenia; zasadniczy skład roztworu nie zmienia się wskutek samego chłodzenia. | 39,0°C przed łączeniem z tłuszczami. |
 | **27.12 — połączenie faz** | **F + C** — emulgowanie i początek zmydlania | Mieszanie rozprasza niemieszające się dobrze fazy i ułatwia ich kontakt. Jony OH⁻ reagują z wiązaniami estrowymi tłuszczów; zaczynają powstawać sole kwasów tłuszczowych i glicerol. | Początkowa emulsja, kolejne dodatki. |
 | **27.12 — dodawanie cukru, miki i aromatu oraz mieszanie do trace** | **F + C** | Rozprowadzenie dodatków oraz dalsze emulgowanie są głównie fizyczne; zmydlanie równolegle postępuje. Powstające mydło stabilizuje rozproszenie faz; zmienia się lepkość i struktura mieszaniny. Nie badano osobnych reakcji dodatków. | Lekki trace po mieszaniu; brak obserwowanej akceleracji po dodaniu aromatu. |
-| **27.12, ok. 15:15 — forma i początkowe stygnięcie** | **F + C** | Masa przyjmuje kształt formy i oddaje ciepło. Reakcja może postępować mimo spadku temperatury, jeśli straty przewyższają wydzielanie ciepła. | Pierwsze zapisane temperatury 37,9°C (masa) i 21,7°C (otoczenie). O 00:00 masa miała ok. 26,1°C. |
-| **28.12, 03:00–05:15 — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
-| **28.12, od ok. 05:15 — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał dotychczas maksimum 29,6°C około 09:30–09:45 (obserwacja wstępna; monitoring trwa). |
-| **28.12, po wtórnym maksimum — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | O 11:40 średnio 28,1°C w masie i 21,9°C w otoczeniu. Monitoring trwa. |
-| **30.12 — planowane rozformowanie i krojenie (ok. 3 doby)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
-| **Od rozformowania do co najmniej 21.02.2027 — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
+| **0 h — forma i początkowe stygnięcie** | **F + C** | Masa przyjmuje kształt formy i oddaje ciepło. Reakcja może postępować mimo spadku temperatury, jeśli straty przewyższają wydzielanie ciepła. | Pierwsze zapisane temperatury 37,9°C (masa) i 21,7°C (otoczenie). Po 8 h 45 min masa miała ok. 26,1°C. |
+| **11 h 45 min – 14 h — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
+| **Od ok. 14 h — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał dotychczas maksimum 29,6°C po ok. 18 h 15–30 min (obserwacja wstępna; monitoring trwa). |
+| **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po 20 h 25 min średnio 28,1°C w masie i 21,9°C w otoczeniu. Monitoring trwa. |
+| **Ok. 3 doby — planowane rozformowanie i krojenie (30.12)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
+| **Od rozformowania do co najmniej 8 tygodni od formowania (21.02.2027) — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
 | **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
 
 **Ważne rozróżnienie:** rozpuszczanie stałego NaOH w wodzie nie polega na wytworzeniu jonów przez nową reakcję chemiczną. Na⁺ i OH⁻ były już składnikami jego sieci krystalicznej. W wodzie stają się ruchliwymi, uwodnionymi jonami. Jest to zupełnie inny proces niż reakcja tych jonów z tłuszczami. NaOH rozpuszcza się egzotermicznie, a jednocześnie sam etap jego rozpuszczania jest klasyfikowany jako przemiana fizyczna — wydzielanie ciepła samo w sobie nie jest kryterium rozpoznania reakcji chemicznej. [20]
@@ -256,25 +256,25 @@ W cieplejszej części bloku może pojawić się tzw. faza żelowa — zmiana st
 
 ### Samonagrzewanie po przelaniu do formy — obserwacje z 28.12.2026
 
-Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu na środku masy oraz niezależnym czujnikiem otoczenia. Forma silikonowa znajdowała się w drewnianej obudowie o grubości kilku milimetrów (według opisu wykonawcy). Poniższe wartości są wybranymi średnimi z pięciominutowych przedziałów pomiaru temperatury; godziny są początkiem przedziału w czasie polskim (CET). ΔT obliczono jako różnicę średnich obu czujników.
+Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu na środku masy oraz niezależnym czujnikiem otoczenia. Forma silikonowa znajdowała się w drewnianej obudowie o grubości kilku milimetrów (według opisu wykonawcy). Poniższe wartości są wybranymi średnimi z pięciominutowych przedziałów pomiaru temperatury; podany czas względny oznacza początek przedziału od przyjętego czasu 0 h (pierwszy zapis temperatury masy 37,9°C po formowaniu). Dokładna chwila przelania nie jest znana i czasy są przybliżone. ΔT obliczono jako różnicę średnich obu czujników.
 
-| Data i godzina | Masa mydlana | Otoczenie | ΔT |
+| Czas od formowania | Masa mydlana | Otoczenie | ΔT |
 |---|---:|---:|---:|
-| 27.12 15:15 | 37,9°C | 21,7°C | 16,2°C |
-| 27.12 18:00 | 33,2°C | 22,4°C | 10,8°C |
-| 27.12 21:00 | 28,5°C | 22,1°C | 6,4°C |
-| 28.12 00:00 | 26,1°C | 21,8°C | 4,3°C |
-| 28.12 03:00 | 25,1°C | 21,7°C | 3,4°C |
-| 28.12 05:00 | 25,1°C | 21,7°C | 3,4°C |
-| 28.12 06:00 | 25,5°C | 21,7°C | 3,8°C |
-| 28.12 07:00 | 26,9°C | 21,7°C | 5,2°C |
-| 28.12 07:50 | 28,5°C | 21,6°C | 6,9°C |
+| 0 h | 37,9°C | 21,7°C | 16,2°C |
+| 2 h 45 min | 33,2°C | 22,4°C | 10,8°C |
+| 5 h 45 min | 28,5°C | 22,1°C | 6,4°C |
+| 8 h 45 min | 26,1°C | 21,8°C | 4,3°C |
+| 11 h 45 min | 25,1°C | 21,7°C | 3,4°C |
+| 13 h 45 min | 25,1°C | 21,7°C | 3,4°C |
+| 14 h 45 min | 25,5°C | 21,7°C | 3,8°C |
+| 15 h 45 min | 26,9°C | 21,7°C | 5,2°C |
+| 16 h 35 min | 28,5°C | 21,6°C | 6,9°C |
 
 **Trzy etapy bilansu cieplnego:**
 
 1. **Stygnięcie:** po formowaniu temperatura stopniowo spadała. Sam spadek temperatury nie wyklucza reakcji egzotermicznej: masa może tracić do otoczenia więcej ciepła, niż w danej chwili wytwarza. Samo spowolnienie stygnięcia jest jedynie przesłanką, ponieważ przy malejącej różnicy temperatur straty ciepła naturalnie maleją.
-2. **Plateau:** od 03:00 do końca przedziału 05:10–05:15 zarejestrowano stałe 25,1°C przy otoczeniu 21,7°C. To ponad dwie godziny bez widocznego stygnięcia. Wynik jest zgodny z w przybliżeniu zrównoważonym bilansem ciepła w miejscu pomiaru, ale nie rozstrzyga samodzielnie jego przyczyn.
-3. **Ponowne samonagrzewanie:** od przedziału 05:15–05:20 temperatura zaczęła rosnąć, osiągając średnio 28,5°C w przedziale 07:50–07:55 (maks. 28,6°C). W tym czasie otoczenie lekko się ochłodziło, a różnica temperatur wzrosła z 3,4 do 6,9°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
+2. **Plateau:** od 11 h 45 min do ok. 14 h od formowania zarejestrowano stałe 25,1°C przy otoczeniu 21,7°C. To ponad dwie godziny bez widocznego stygnięcia. Wynik jest zgodny z w przybliżeniu zrównoważonym bilansem ciepła w miejscu pomiaru, ale nie rozstrzyga samodzielnie jego przyczyn.
+3. **Ponowne samonagrzewanie:** od przedziału 14 h – 14 h 5 min temperatura zaczęła rosnąć, osiągając średnio 28,5°C w przedziale 16 h 35–40 min (maks. 28,6°C). W tym czasie otoczenie lekko się ochłodziło, a różnica temperatur wzrosła z 3,4 do 6,9°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
 
 W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Nie wyznaczono jeszcze maksimum wtórnego samonagrzewania; monitoring trwa.
 
@@ -338,7 +338,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 
 | Badanie | Co mierzyć? | Czego się spodziewamy / co można ocenić? |
 |---|---|---|
-| Temperatura w formie | Wartości i godziny pomiaru, temperatura otoczenia | Czy wystąpiło samonagrzewanie, maksimum temperatury i kiedy nastąpiło chłodzenie? |
+| Temperatura w formie | Wartości i czas od formowania, temperatura otoczenia | Czy wystąpiło samonagrzewanie, maksimum temperatury i kiedy nastąpiło chłodzenie? |
 | Masa | Masa tej samej wybranej kostki od dnia rozformowania, powtarzana w porównywalnych warunkach | Spadek masy może wynikać m.in. z odparowania wody. Straty przy formowaniu i krojeniu trzeba rozdzielić od dojrzewania. |
 | Twardość | Porównanie kostek w ustalony, powtarzalny sposób | Czy kostki robią się twardsze wraz z upływem czasu? |
 | Pienienie | Wysokość i trwałość piany przy jednakowej masie mydła, ilości wody i sposobie mieszania | Czy przewidywania kalkulatora mają odzwierciedlenie w obserwacjach i jak wpływa na to twardość wody? |
@@ -386,7 +386,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Udało się otrzymać lekkie trace oraz przelać masę do formy; nie zaobserwowano przyspieszonego gęstnienia po zastosowaniu aromatu różanego.
 - Podczas powolnego rozpuszczania NaOH temperatura roztworu osiągnęła prawie 92°C. To uzasadnia kontrolowane dozowanie i chłodzenie oraz bezwzględny zakaz odwracania kolejności dodawania zasady i wody.
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
-- Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, a następnie wzrost do 28,5°C przy otoczeniu 21,6°C (28.12, przedział od 07:50 CET). Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu.
+- Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, a następnie wzrost do 28,5°C przy otoczeniu 21,6°C (po ok. 16 h 35 min od formowania). Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu.
 - Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
 - Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
 
