@@ -246,6 +246,36 @@ Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu 
 
 W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Nie wyznaczono jeszcze maksimum wtórnego samonagrzewania; monitoring trwa.
 
+### Dlaczego masa może zacząć się samoczynnie ogrzewać dopiero po kilku godzinach?
+
+**Skąd pochodzi energia?** Zmydlanie jest reakcją egzotermiczną: podczas zasadowej hydrolizy estrów tłuszczu i powstawania glicerolu oraz anionów karboksylanowych zmieniają się wiązania i oddziaływania między cząsteczkami oraz jonami. Bilans energetyczny całej przemiany prowadzi do wydzielania ciepła. Nie wynika to z samego rozrywania wiązań (które wymaga energii), lecz z różnicy energii pomiędzy substratami a produktami, z uwzględnieniem środowiska reakcji. Źródłem obserwowanego opóźnionego samonagrzewania nie musi być ciepło pozostałe po rozpuszczaniu NaOH: ług został wcześniej schłodzony, a zmydlanie zachodzi dalej w formie.
+
+**Dlaczego reakcja może przyspieszyć, mimo że początkowo masa stygnie?**
+
+1. **Narastające ułatwienie kontaktu reagentów.** Tłuszcz i wodny roztwór NaOH początkowo tworzą odrębne fazy. Mieszanie mechaniczne rozprasza je, lecz po jego zakończeniu warunki kontaktu zmieniają się nadal w miarę powstawania produktów. Cząsteczki mydła mają część hydrofilową i hydrofobową. Ułatwiają emulgowanie, stabilizują rozproszenie faz i mogą zwiększać dostępność reagentów na granicach faz oraz w strukturach bogatych w mydło. Więcej powstałego mydła może zatem ułatwiać powstawanie kolejnego mydła — forma dodatniego sprzężenia zwrotnego opisywana w literaturze jako autokatalityczny przebieg zmydlania. Nie jest to twierdzenie, że mydło zmienia samoistnie mechanizm każdej elementarnej reakcji chemicznej. W badaniach zmydlania wysokooleinowego oleju słonecznikowego NaOH zaobserwowano sigmoidalny przebieg kinetyki (wolny początek, przyspieszenie, spowolnienie); badano inną recepturę, więc nie przenosimy ilościowo jej wyników na naszą partię. [17, 18]
+
+2. **Malejące straty ciepła.** Zaraz po formowaniu masa była o około 16,2°C cieplejsza od otoczenia. W miarę chłodzenia różnica temperatur malała, więc w przybliżeniu malała też moc przekazywana do otoczenia. Reakcja nie musi przyspieszyć, aby temperatura przestała spadać: wystarczy, że moc wewnętrznego wydzielania ciepła zacznie przewyższać malejące straty. Samo spowolnienie chłodzenia nie jest więc dowodem przyspieszenia reakcji.
+
+3. **Termiczne dodatnie sprzężenie zwrotne.** Kiedy masa zaczyna się ogrzewać, rośnie udział cząsteczek o energii wystarczającej do pokonania bariery aktywacji. Stała szybkości wielu reakcji chemicznych rośnie wraz z temperaturą zgodnie z równaniem Arrheniusa (przy dodatniej energii aktywacji): [19]
+
+   ```text
+   k = A × exp(−Ea / (R × T))
+   ```
+
+   k — stała szybkości reakcji; A — współczynnik przedeksponencjalny; Ea — energia aktywacji; R — stała gazowa; T — temperatura bezwzględna w kelwinach. Nie oznacza to, że wzrost temperatury obniża energię aktywacji. Wyższa temperatura może zwiększyć szybkość zmydlania, a szybsze zmydlanie może wydzielać więcej ciepła w jednostce czasu. To drugie sprzężenie zwrotne wzmacnia możliwy wcześniejszy efekt poprawy kontaktu reagentów; samo nie wyjaśnia, dlaczego masa zaczęła się ogrzewać po okresie chłodzenia.
+
+```text
+Powstające mydło → lepszy kontakt tłuszczu i ługu
+                 → możliwość szybszego zmydlania
+                 → większa moc wydzielania ciepła
+                 → wzrost temperatury (jeśli straty są mniejsze)
+                 → możliwość dalszego przyspieszenia reakcji
+```
+
+**Dlaczego wzrost temperatury w końcu ustaje?** Z czasem zużywają się reagenty, w szczególności dostępne jony OH⁻. Zmieniają się także lepkość, struktura masy i warunki transportu reagentów. Jednocześnie wyższa temperatura zwiększa straty ciepła do otoczenia. W uproszczonym modelu maksimum temperatury przypada w chwili, gdy moc wytwarzanego ciepła znów zrówna się z mocą strat; później masa stygnie, choć reakcja może jeszcze zachodzić. Maksimum temperatury nie jest tym samym co maksimum szybkości zmydlania ani jego zakończenie.
+
+**Co wynika z naszego pomiaru?** Opóźniony wzrost temperatury w środku bloku jest zgodny z powyższymi mechanizmami. Nie mierzyliśmy jednak ilości produktów, stężenia pozostałych reagentów ani szybkości zmydlania w czasie. Na przebieg mogą wpływać również wymiana ciepła wewnątrz bloku, zmiana struktury lub krystalizacja składników (również potencjalnie egzotermiczna). Zatem autokatalityczne przyspieszenie i termiczne sprzężenie zwrotne to uzasadnione wyjaśnienia, a nie osobno potwierdzone mechanizmy w tej konkretnej partii. Nie stwierdzamy na podstawie wykresu fazy żelowej.
+
 ### Dlaczego mydło usuwa tłusty brud?
 
 Cząsteczki soli sodowych kwasów tłuszczowych są amfifilowe: mają niepolarny ogon węglowodorowy i hydrofilową, ujemnie naładowaną grupę karboksylanową.
@@ -315,6 +345,8 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 5. Dlaczego lekki trace nie oznacza końca reakcji?
 6. Co zobaczymy w doświadczeniu z twardą wodą i jakie jony za to odpowiadają?
 7. Dlaczego prawidłowe pH i upływ 8 tygodni nie wystarczą jako jedyne dowody bezpieczeństwa?
+8. Dlaczego produkt reakcji — mydło — może ułatwiać powstawanie kolejnych jego cząsteczek? Jak różni się to od termicznego sprzężenia zwrotnego?
+9. Czy maksimum temperatury oznacza największą szybkość reakcji albo jej zakończenie? Dlaczego nie?
 
 ## 9. Wnioski na obecnym etapie
 
@@ -347,5 +379,9 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 15. Ansell, [EN ISO 374:2016 — Glove Markings](https://www.ansell.com/-/media/projects/ansell/website/pdf/resource-center/en-resource-center/en-iso-374-markings-pdf-guide.ashx?hash=93BF73778D7D1ECACD417A7622AF7379&rev=0613768bd844409e8c583043f04b4a40&sc_lang=en) — znaczenie kodów substancji, w tym K.
 
 16. 3M Polska, [Maska pełnotwarzowa 6800](https://www.3mpolska.pl/3M/pl_PL/p/dc/v000187475/) — opis modelu, wizjera, więźby i systemu mocowania filtrów.
+
+17. G. Poulenat, S. Sentenac, Z. Mouloungui (2003), [Fourier-transform infrared spectra of fatty acid salts — Kinetics of high-oleic sunflower oil saponification](https://aocs.onlinelibrary.wiley.com/doi/abs/10.1007/s11743-003-0274-1), *Journal of Surfactants and Detergents*, 6, 305–310. — autokatalityczna kinetyka zmydlania oleju wysokooleinowego; interpretacja na podstawie opublikowanego streszczenia, nie pełnego tekstu badań.
+18. *Riegel's Handbook of Industrial Chemistry*, [rozdz. 27.1, Neutral Fat Saponification](https://enky-afina.ru/f/311_riegels_handbook_of_industrial_chemistry.pdf#page=707) — wpływ powstającego mydła na emulgowanie, dostępność reagentów i szybkość zmydlania w układzie o dwóch fazach.
+19. OpenStax, [Chemistry 2e, 12.5 Collision Theory](https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory) — energia aktywacji i równanie Arrheniusa.
 
 Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. oraz statystyk temperatury Home Assistant z 27–28.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
