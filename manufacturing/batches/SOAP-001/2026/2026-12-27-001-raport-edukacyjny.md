@@ -12,6 +12,38 @@ Celem było pokazanie, że mydło nie powstaje jedynie z połączenia kilku skł
 
 W chwili opracowania raportu zakończono formowanie, ale dojrzewanie i badania gotowych kostek jeszcze trwają lub są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
 
+### Kalendarzyk całego doświadczenia — od surowców do dojrzałej kostki
+
+Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze obserwacje i plan dalszego doświadczenia. Wyróżniamy **F — przemianę fizyczną** (zmiana stanu, postaci, rozproszenia lub struktury bez powstania nowej substancji) oraz **C — przemianę chemiczną** (powstają substancje o innym składzie lub budowie chemicznej); **F + C** oznacza, że oba rodzaje przemian zachodzą równolegle. Pomiar, ważenie i obliczenia nie są same w sobie przemianami materiału. [20]
+
+| Kiedy / etap | Natura procesu | Co dzieje się z materią? | Co widzimy lub mierzymy? |
+|---|---|---|---|
+| **27.12, przed połączeniem faz — przygotowanie** | Czynności techniczne | Obliczenie receptury, sprawdzenie naważek; skład chemiczny surowców pozostaje niezmieniony. | Ważenie, dobór proporcji oraz dokumentacja. |
+| **27.12 — faza tłuszczowa** | **F** — topnienie i mieszanie | Stałe i półstałe tłuszcze stają się płynne, a różne oleje tworzą wspólną mieszaninę. Cząsteczki triacylogliceroli nie są przekształcane w mydło przez samo ogrzewanie i mieszanie. | Jednorodna płynna faza; 39,5°C przed łączeniem. |
+| **27.12 — przygotowanie roztworu cukru** | **F** — rozpuszczanie | Cząsteczki sacharozy rozpraszają się pomiędzy cząsteczkami wody, nie rozpadając się na jony. | Jednorodny roztwór cukru; oddzielna część naważki wody. |
+| **27.12 — sporządzenie ługu** | **F** — rozpuszczanie jonowe, dysocjacja i hydratacja (proces fizykochemiczny) | Istniejące już w krysztale NaOH jony Na⁺ i OH⁻ zostają rozdzielone i otoczone cząsteczkami wody. Uwolnione ciepło wynika z bilansu energii rozdzielania i hydratacji jonów. To nie jest jeszcze zmydlanie. | Silny wzrost temperatury do prawie 92°C pomimo powolnego dozowania. |
+| **27.12 — chłodzenie ługu** | **F** — wymiana ciepła | Energia cieplna jest oddawana do otoczenia; zasadniczy skład roztworu nie zmienia się wskutek samego chłodzenia. | 39,0°C przed łączeniem z tłuszczami. |
+| **27.12 — połączenie faz** | **F + C** — emulgowanie i początek zmydlania | Mieszanie rozprasza niemieszające się dobrze fazy i ułatwia ich kontakt. Jony OH⁻ reagują z wiązaniami estrowymi tłuszczów; zaczynają powstawać sole kwasów tłuszczowych i glicerol. | Początkowa emulsja, kolejne dodatki. |
+| **27.12 — dodawanie cukru, miki i aromatu oraz mieszanie do trace** | **F + C** | Rozprowadzenie dodatków oraz dalsze emulgowanie są głównie fizyczne; zmydlanie równolegle postępuje. Powstające mydło stabilizuje rozproszenie faz; zmienia się lepkość i struktura mieszaniny. Nie badano osobnych reakcji dodatków. | Lekki trace po mieszaniu; brak obserwowanej akceleracji po dodaniu aromatu. |
+| **27.12, ok. 15:15 — forma i początkowe stygnięcie** | **F + C** | Masa przyjmuje kształt formy i oddaje ciepło. Reakcja może postępować mimo spadku temperatury, jeśli straty przewyższają wydzielanie ciepła. | Pierwsze zapisane temperatury 37,9°C (masa) i 21,7°C (otoczenie). O 00:00 masa miała ok. 26,1°C. |
+| **28.12, 03:00–05:15 — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
+| **28.12, od ok. 05:15 — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | W historii HA odnotowano dotychczas 29,6°C w godzinach około 09:30–09:45 (wstępny wynik monitoringu, nie zamknięta seria). |
+| **28.12, po wtórnym maksimum — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | O 11:40 średnio 28,1°C w masie i 21,9°C w otoczeniu. Monitoring trwa. |
+| **30.12 — planowane rozformowanie i krojenie (ok. 3 doby)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
+| **Od rozformowania do co najmniej 21.02.2027 — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
+| **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
+
+**Ważne rozróżnienie:** rozpuszczanie stałego NaOH w wodzie nie polega na wytworzeniu jonów przez nową reakcję chemiczną. Na⁺ i OH⁻ były już składnikami jego sieci krystalicznej. W wodzie stają się ruchliwymi, uwodnionymi jonami. Jest to zupełnie inny proces niż reakcja tych jonów z tłuszczami. NaOH rozpuszcza się egzotermicznie, a jednocześnie sam etap jego rozpuszczania jest klasyfikowany jako przemiana fizyczna — wydzielanie ciepła samo w sobie nie jest kryterium rozpoznania reakcji chemicznej. [20]
+
+**Fazy zmydlania nie są rozłączne czasowo.** Chemicznie triacyloglicerole mogą kolejno tracić reszty kwasów tłuszczowych, przechodząc przez diacyloglicerole i monoacyloglicerole do glicerolu. Przy każdym takim przekształceniu powstaje anion odpowiedniego kwasu tłuszczowego (sól sodowa w obecności Na⁺). Liczne cząsteczki przechodzą te przemiany równocześnie, z różną szybkością. Uproszczony schemat:
+
+```text
+Triacyloglicerol → diacyloglicerol → monoacyloglicerol → glicerol
+                  + 1 mydło         + 1 mydło          + 1 mydło
+```
+
+Każda strzałka oznacza etap zasadowej hydrolizy jednego wiązania estrowego. Nie mierzyliśmy stężeń produktów pośrednich i nie przypisujemy kolejnych strzałek konkretnym godzinom z wykresu. Trace, plateau, wtórne maksimum i dojrzewanie są opisem wyglądu lub bilansu cieplnego całej masy, a nie osobnymi, dokładnie wyznaczonymi etapami reakcji molekularnej.
+
 ## 2. Co to jest mydło i jak powstaje?
 
 Tłuszcze i oleje roślinne zawierają przede wszystkim triacyloglicerole (triglicerydy), czyli estry glicerolu i trzech kwasów tłuszczowych. Każda cząsteczka ma trzy wiązania estrowe. Łańcuchy kwasów tłuszczowych mogą mieć różne długości, a w części z nich występują wiązania podwójne.
@@ -307,7 +339,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | Badanie | Co mierzyć? | Czego się spodziewamy / co można ocenić? |
 |---|---|---|
 | Temperatura w formie | Wartości i godziny pomiaru, temperatura otoczenia | Czy wystąpiło samonagrzewanie, maksimum temperatury i kiedy nastąpiło chłodzenie? |
-| Masa | Masa bloku lub kolejnych kostek w tych samych warunkach, powtarzana w czasie | Spadek masy może wynikać m.in. z odparowania wody. Straty przy formowaniu i krojeniu trzeba rozdzielić od dojrzewania. |
+| Masa | Masa tej samej wybranej kostki od dnia rozformowania, powtarzana w porównywalnych warunkach | Spadek masy może wynikać m.in. z odparowania wody. Straty przy formowaniu i krojeniu trzeba rozdzielić od dojrzewania. |
 | Twardość | Porównanie kostek w ustalony, powtarzalny sposób | Czy kostki robią się twardsze wraz z upływem czasu? |
 | Pienienie | Wysokość i trwałość piany przy jednakowej masie mydła, ilości wody i sposobie mieszania | Czy przewidywania kalkulatora mają odzwierciedlenie w obserwacjach i jak wpływa na to twardość wody? |
 | pH | Pomiar zdefiniowanego wodnego roztworu, przy ustalonym stężeniu i temperaturze | Porównanie warunków na kolejnych etapach. Mydła sodowe mają zwykle odczyn zasadowy. |
@@ -383,5 +415,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 17. G. Poulenat, S. Sentenac, Z. Mouloungui (2003), [Fourier-transform infrared spectra of fatty acid salts — Kinetics of high-oleic sunflower oil saponification](https://aocs.onlinelibrary.wiley.com/doi/abs/10.1007/s11743-003-0274-1), *Journal of Surfactants and Detergents*, 6, 305–310. — autokatalityczna kinetyka zmydlania oleju wysokooleinowego; interpretacja na podstawie opublikowanego streszczenia, nie pełnego tekstu badań.
 18. *Riegel's Handbook of Industrial Chemistry*, [rozdz. 27.1, Neutral Fat Saponification](https://enky-afina.ru/f/311_riegels_handbook_of_industrial_chemistry.pdf#page=707) — wpływ powstającego mydła na emulgowanie, dostępność reagentów i szybkość zmydlania w układzie o dwóch fazach.
 19. OpenStax, [Chemistry 2e, 12.5 Collision Theory](https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory) — energia aktywacji i równanie Arrheniusa.
+
+20. OpenStax, [Chemistry 2e, 11.2 Electrolytes](https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes) oraz [Physical and Chemical Properties](https://openstax.org/books/chemistry/pages/1-3-physical-and-chemical-properties) — rozróżnienie dysocjacji jonowej od reakcji chemicznej i przemian fizycznych od chemicznych.
 
 Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. oraz statystyk temperatury Home Assistant z 27–28.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
