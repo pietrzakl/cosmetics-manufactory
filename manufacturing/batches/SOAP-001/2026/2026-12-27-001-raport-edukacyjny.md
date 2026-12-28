@@ -222,6 +222,30 @@ NaOH wydziela ciepło podczas rozpuszczania, a zmydlanie również może powodow
 
 W cieplejszej części bloku może pojawić się tzw. faza żelowa — zmiana stanu fizycznego i wyglądu masy. Często jest ona widoczna jako ciemniejszy lub bardziej przejrzysty obszar. W tym doświadczeniu nie zakładamy, że żelowanie nastąpiło: dopiero oględziny lub inne odpowiednie obserwacje mogą to potwierdzić. Nie wymuszamy dodatkowego samonagrzewania. Dodatek cukru jest jednym z powodów, dla których obserwujemy temperaturę.
 
+### Samonagrzewanie po przelaniu do formy — obserwacje z 28.12.2026
+
+Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu na środku masy oraz niezależnym czujnikiem otoczenia. Forma silikonowa znajdowała się w drewnianej obudowie o grubości kilku milimetrów (według opisu wykonawcy). Poniższe wartości są wybranymi średnimi z pięciominutowych przedziałów statystyk Home Assistant; godziny są początkiem przedziału w czasie polskim (CET). ΔT obliczono jako różnicę średnich obu czujników.
+
+| Data i godzina | Masa mydlana | Otoczenie | ΔT |
+|---|---:|---:|---:|
+| 27.12 15:15 | 37,9°C | 21,7°C | 16,2°C |
+| 27.12 18:00 | 33,2°C | 22,4°C | 10,8°C |
+| 27.12 21:00 | 28,5°C | 22,1°C | 6,4°C |
+| 28.12 00:00 | 26,1°C | 21,8°C | 4,3°C |
+| 28.12 03:00 | 25,1°C | 21,7°C | 3,4°C |
+| 28.12 05:00 | 25,1°C | 21,7°C | 3,4°C |
+| 28.12 06:00 | 25,5°C | 21,7°C | 3,8°C |
+| 28.12 07:00 | 26,9°C | 21,7°C | 5,2°C |
+| 28.12 07:50 | 28,5°C | 21,6°C | 6,9°C |
+
+**Trzy etapy bilansu cieplnego:**
+
+1. **Stygnięcie:** po formowaniu temperatura stopniowo spadała. Sam spadek temperatury nie wyklucza reakcji egzotermicznej: masa może tracić do otoczenia więcej ciepła, niż w danej chwili wytwarza. Samo spowolnienie stygnięcia jest jedynie przesłanką, ponieważ przy malejącej różnicy temperatur straty ciepła naturalnie maleją.
+2. **Plateau:** od 03:00 do końca przedziału 05:10–05:15 zarejestrowano stałe 25,1°C przy otoczeniu 21,7°C. To ponad dwie godziny bez widocznego stygnięcia. Wynik jest zgodny z w przybliżeniu zrównoważonym bilansem ciepła w miejscu pomiaru, ale nie rozstrzyga samodzielnie jego przyczyn.
+3. **Ponowne samonagrzewanie:** od przedziału 05:15–05:20 temperatura zaczęła rosnąć, osiągając średnio 28,5°C w przedziale 07:50–07:55 (maks. 28,6°C). W tym czasie otoczenie lekko się ochłodziło, a różnica temperatur wzrosła z 3,4 do 6,9°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
+
+W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Nie wyznaczono jeszcze maksimum wtórnego samonagrzewania; monitoring trwa.
+
 ### Dlaczego mydło usuwa tłusty brud?
 
 Cząsteczki soli sodowych kwasów tłuszczowych są amfifilowe: mają niepolarny ogon węglowodorowy i hydrofilową, ujemnie naładowaną grupę karboksylanową.
@@ -259,7 +283,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | pH | Pomiar zdefiniowanego wodnego roztworu, przy ustalonym stężeniu i temperaturze | Porównanie warunków na kolejnych etapach. Mydła sodowe mają zwykle odczyn zasadowy. |
 | Wolne alkalia | Oznaczenie właściwą metodą laboratoryjną, pod opieką nauczyciela lub w odpowiednim laboratorium | Rozstrzyga osobną kwestię pozostałości wolnej zasady; samo pH, wygląd i czas dojrzewania nie dowodzą jej braku. |
 
-**Nie wykonano jeszcze tych badań, nie ma więc danych wynikowych.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
+**Monitoring temperatury trwa i dostarczył już wyników opisanych w sekcji 6. Pozostałe badania nie zostały jeszcze wykonane.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
 
 ## 8. Propozycja prezentacji w liceum (materiał do slajdów i pokazu)
 
@@ -271,7 +295,7 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | 4. Stechiometria i SoapCalc | Fragment wydruku 750 g, 7%, 103,05 g NaOH i stosunek 2,3:1. | „Każdy tłuszcz ma własną liczbę zmydlania, dlatego nie stosujemy jednej dawki NaOH dla wszystkich olejów.” |
 | 5. Bezpieczeństwo i przygotowanie | Zdjęcie zabezpieczonego stanowiska i zastosowanych środków ochronnych (maska pełnotwarzowa 3M 6800, filtry A2B2E2K2HgP3 R, rękawice nitrylowe Solvex), schemat prawidłowej kolejności NaOH → woda i przekreślonej kolejności woda → NaOH; odczyty prawie 92°C oraz 39°C po schłodzeniu. Bez przygotowywania ługu na żywo. | „Nawet przy powolnym wsypywaniu zasady do wody uzyskaliśmy prawie 92°C. Odwrócenie kolejności grozi miejscowym przegrzaniem, gwałtownym wrzeniem i rozpryskiem gorącego, stężonego ługu. Dlatego kontrolujemy tempo i odprowadzamy ciepło.” |
 | 6. Łączenie faz i trace | Fotografie lub nagranie mieszania i lekkiego trace. | „Rozdrobnienie faz zwiększa powierzchnię kontaktu, a powstające mydło wspomaga emulgowanie. Trace pokazuje zmianę lepkości, nie zakończenie reakcji.” |
-| 7. Formowanie i temperatura | Zdjęcie formy z sondą, tabela lub później wykres temperatur z monitoringu. | „Reakcja trwa również po przelaniu do formy. Mierzymy temperaturę, ale sam jej wzrost nie dowodzi pełnego przereagowania.” |
+| 7. Formowanie i temperatura | Zdjęcie formy z sondą i wykres temperatury masy oraz otoczenia: stygnięcie, plateau i ponowny wzrost. | „Najpierw masa stygła, potem utrzymywała temperaturę powyżej otoczenia, a wreszcie sama się ogrzewała. To mocna przesłanka wydzielania ciepła podczas zmydlania; nie oznacza jeszcze zakończenia reakcji.” |
 | 8. Jak działa i dojrzewa mydło? | Schemat cząsteczki i miceli, porównanie piany w wodach, późniejsze wyniki doświadczalne. | „Mydło łączy świat wody i tłuszczów. Dopiero pomiary gotowej kostki pozwalają ocenić, czy nasze przewidywania się potwierdziły.” |
 
 ### Bezpieczny pokaz uzupełniający — polarna i niepolarna faza
@@ -298,6 +322,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Udało się otrzymać lekkie trace oraz przelać masę do formy; nie zaobserwowano przyspieszonego gęstnienia po zastosowaniu aromatu różanego.
 - Podczas powolnego rozpuszczania NaOH temperatura roztworu osiągnęła prawie 92°C. To uzasadnia kontrolowane dozowanie i chłodzenie oraz bezwzględny zakaz odwracania kolejności dodawania zasady i wody.
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
+- Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, a następnie wzrost do 28,5°C przy otoczeniu 21,6°C (28.12, przedział od 07:50 CET). Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu.
 - Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
 - Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
 
@@ -323,4 +348,4 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 
 16. 3M Polska, [Maska pełnotwarzowa 6800](https://www.3mpolska.pl/3M/pl_PL/p/dc/v000187475/) — opis modelu, wizjera, więźby i systemu mocowania filtrów.
 
-Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
+Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. oraz statystyk temperatury Home Assistant z 27–28.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
