@@ -284,12 +284,12 @@ W cieplejszej części bloku może pojawić się tzw. faza żelowa — zmiana st
 
 ### Samonagrzewanie po przelaniu do formy — obserwacje z 28.12.2026
 
-Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu na środku masy oraz niezależnym czujnikiem otoczenia. Forma silikonowa znajdowała się w drewnianej obudowie o grubości kilku milimetrów (według opisu wykonawcy). Poniższe wartości są wybranymi średnimi z pięciominutowych przedziałów pomiaru temperatury; podany czas względny oznacza początek przedziału od przyjętego czasu 0 h (pierwszy zapis temperatury masy 37,9°C po formowaniu). Dokładna chwila przelania nie jest znana i czasy są przybliżone. ΔT obliczono jako różnicę średnich obu czujników.
+Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu na środku masy oraz osobnym czujnikiem temperatury lokalnego otoczenia, umieszczonym na zewnątrz formy, w jej pobliżu. Forma silikonowa znajdowała się w drewnianej obudowie o grubości kilku milimetrów (według opisu wykonawcy). Poniższe wartości są wybranymi średnimi z pięciominutowych przedziałów pomiaru temperatury; podany czas względny oznacza początek przedziału od przyjętego czasu 0 h (pierwszy zapis temperatury masy 37,9°C po formowaniu). Dokładna chwila przelania nie jest znana i czasy są przybliżone. ΔT obliczono jako różnicę średnich obu czujników.
 
 | Czas od formowania | Masa mydlana | Otoczenie | ΔT |
 |---|---:|---:|---:|
 | 0 h | 37,9°C | 21,7°C | 16,2°C |
-| 2 h 45 min | 33,2°C | 22,4°C | 10,8°C |
+| 2 h 45 min | 33,2°C | 22,4°C\* | 10,8°C |
 | 5 h 45 min | 28,5°C | 22,1°C | 6,4°C |
 | 8 h 45 min | 26,1°C | 21,8°C | 4,3°C |
 | 11 h 45 min | 25,1°C | 21,7°C | 3,4°C |
@@ -297,6 +297,8 @@ Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu 
 | 14 h 45 min | 25,5°C | 21,7°C | 3,8°C |
 | 15 h 45 min | 26,9°C | 21,7°C | 5,2°C |
 | 16 h 35 min | 28,5°C | 21,6°C | 6,9°C |
+
+\* Początkowy wzrost odczytu temperatury otoczenia z 21,7°C do 22,4°C mógł częściowo wynikać z ciepła oddawanego przez formę: czujnik znajdował się blisko niej i mógł rejestrować lokalnie ogrzane powietrze lub odbierać ciepło na drodze promieniowania. Nie oznacza to automatycznie wzrostu temperatury całego pomieszczenia. Nie wykonano pomiaru porównawczego w większej odległości od formy; nie rozstrzygamy przyczyny wzrostu i nie korygujemy odczytów. Wartości ΔT odnoszą się do zmierzonej temperatury lokalnego otoczenia, nie do niezależnego pomiaru temperatury całego pomieszczenia.
 
 **Trzy etapy bilansu cieplnego:**
 
