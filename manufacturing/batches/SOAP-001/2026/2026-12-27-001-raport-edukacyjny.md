@@ -8,6 +8,8 @@ Celem było pokazanie, że mydło nie powstaje jedynie z połączenia kilku skł
 
 **Pytanie badawcze:** jak dobór tłuszczów, ilość wodorotlenku sodu, temperatura i mieszanie wpływają na przebieg zmydlania i oczekiwane właściwości mydła?
 
+Pytanie porządkuje wyjaśnienie chemii i technologii procesu; jedna wykonana partia nie pozwala niezależnie zmierzyć wpływu każdego z wymienionych czynników. W dalszej części projektu zaplanowano porównanie gotowych mydeł z dwóch różnych receptur (sekcja 7). Pytanie porównawcze: jak różnią się pienienie, trwałość piany, emulgowanie tłuszczu i inne właściwości obu kostek w tych samych warunkach testu?
+
 **Hipoteza:** połączenie tłuszczów bogatych w różne kwasy tłuszczowe pozwoli otrzymać mydło, które po dojrzewaniu powinno być odpowiednio twarde, dobrze się pienić i łatwo spłukiwać. Hipotezę należy sprawdzić doświadczalnie.
 
 W chwili opracowania raportu zakończono formowanie, ale dojrzewanie i badania gotowych kostek jeszcze trwają lub są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
@@ -413,7 +415,68 @@ Dla doświadczenia plan przyjęty z góry to **co najmniej 8 tygodni**, czyli na
 | pH | Pomiar zdefiniowanego wodnego roztworu, przy ustalonym stężeniu i temperaturze | Porównanie warunków na kolejnych etapach. Mydła sodowe mają zwykle odczyn zasadowy. |
 | Wolne alkalia | Oznaczenie właściwą metodą laboratoryjną, pod opieką nauczyciela lub w odpowiednim laboratorium | Rozstrzyga osobną kwestię pozostałości wolnej zasady; samo pH, wygląd i czas dojrzewania nie dowodzą jej braku. |
 
-**Monitoring przebiegu cieplnego dostarczył wyników opisanych w sekcji 6 i nadal trwa. Pozostałe badania nie zostały jeszcze wykonane.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
+**Monitoring przebiegu cieplnego dostarczył wyników opisanych w sekcji 6 i został zakończony po ustabilizowaniu zgodnych wskazań czujników. Pozostałe badania nie zostały jeszcze wykonane.** Do czasu odpowiedniej kontroli chemicznej i oceny ryzyka przygotowane mydło jest próbką demonstracyjną, nie produktem do testowania na skórze, rozdawania lub stosowania przez uczniów.
+
+### Rozszerzenie badania: porównanie z mydłem z 9 sierpnia 2026 r.
+
+Do etapu badań gotowych kostek wybrano drugą, wcześniej wykonaną recepturę. Jej skład pochodzi z zapisów wykonawcy, podanych i skorygowanych 29.12.2026 r. To **próbka porównawcza**, a nie kontrolna partia wykonana równocześnie w identycznych warunkach. Nie mamy pełnego zapisu przebiegu produkcji sierpniowej ani danych o czystości surowców i temperaturach podczas jej sporządzania. Punktem odniesienia jest ta sama masa podstawowej fazy tłuszczowej w przybliżeniu (750 g wobec 755 g). Wyniki badań porównawczych nie są jeszcze znane.
+
+**Receptury — podstawowa faza tłuszczowa**
+
+| Tłuszcz | A: mydło szkolne (27.12.2026) | Udział | B: mydło sierpniowe (09.08.2026) | Udział |
+|---|---:|---:|---:|---:|
+| Oliwa z oliwek | 240 g | 32,0% | 188 g | 24,9% |
+| Olej kokosowy | 225 g | 30,0% | 135 g | 17,9% |
+| Masło shea | 165 g | 22,0% | 170 g | 22,5% |
+| Olej rycynowy | 60 g | 8,0% | 91 g | 12,1% |
+| Masło kakaowe | 60 g | 8,0% | — | — |
+| Olej słonecznikowy wysokooleinowy (high oleic) | — | — | 57 g | 7,5% |
+| Olej migdałowy | — | — | 70 g | 9,3% |
+| Olej jojoba | — | — | 25 g | 3,3% |
+| Lanolina | — | — | 19 g | 2,5% |
+| **Razem** | **750 g** | **100%** | **755 g** | **100%** |
+
+Udziały podano w odniesieniu do podstawowej fazy tłuszczowej, z zaokrągleniem do jednego miejsca po przecinku. Jojoba i lanolina zawierają przede wszystkim estry woskowe i inne związki, więc nie są typowymi mieszaninami triacylogliceroli takimi jak pozostałe oleje i masła. Sierpniowe mydło dodatkowo zawiera mleko kozie w proszku; jego tłuszcz jest poza podaną sumą 755 g, ponieważ nie oznaczono składu mleka.
+
+| Pozostałe składniki | A: szkolne | B: sierpniowe |
+|---|---:|---:|
+| NaOH | 103,05 g | 97,72 g |
+| Woda | 237 g | 262 g |
+| Sacharoza | 12 g | 8 g |
+| Mleczan sodu | — | 5,5 g |
+| Witamina E | — | 5 g |
+| Jedwab | — | 0,7 g |
+| Mleko kozie w proszku | — | 15 g |
+| Glinka | — | 8,2 g |
+| Mika | 3 g | nie podano |
+| Kompozycja zapachowa | 15 g | nie podano |
+| **Suma zgłoszonych naważek** | **1120,05 g** | **1157,12 g** |
+
+Nie ustalono nominalnej redukcji ługu dla receptury B ani dokładnego składu mleka, stężenia roztworu mleczanu sodu, rodzaju jedwabiu i ewentualnego aromatu. Z samych mas NaOH nie wolno wnioskować o procentowej zawartości niezmydlonego tłuszczu ani o bezpieczeństwie mydeł, ponieważ różnią się składami. Nie wyznaczono ich rzeczywistej zawartości wody.
+
+**Dlaczego te receptury mogą zachowywać się inaczej?** W próbce A udział oleju kokosowego jest znacznie większy (30% wobec około 18%); typowe sole kwasów laurynowego i mirystynowego sprzyjają obfitej pianie. Próbka B zawiera więcej oleju rycynowego (około 12% wobec 8%), który może wpływać na stabilność piany. Mleczan sodu, cukier, mleko, glinka, lanolina i inne dodatki mogą dodatkowo zmieniać rozpuszczanie się kostki, strukturę masy i właściwości piany; nie izolowano ich wpływu. [2, 3]
+
+**Hipotezy sformułowane przed pomiarami porównawczymi:**
+
+1. Mydło szkolne może dawać większą początkową objętość piany w porównywalnych warunkach, ze względu na większy udział oleju kokosowego.
+2. Mydło sierpniowe może tworzyć bardziej trwałą lub kremową pianę, między innymi dzięki większemu udziałowi oleju rycynowego; rzeczywisty wynik będzie zależeć od całej receptury.
+3. Nie przewidujemy jednoznacznego zwycięzcy pomiaru twardości — skład, mleczan sodu, zawartość wody i czas dojrzewania mogą działać w różnych kierunkach.
+4. W obu próbkach twardsza woda może zmniejszać pienienie i zwiększać ilość trudno rozpuszczalnych osadów soli wapniowych i magnezowych. [9]
+
+**Plan porównania (po kontroli chemicznej i akceptacji nauczyciela)**
+
+| Właściwość | Proponowany pomiar | Kontrolowane warunki |
+|---|---|---|
+| Początkowe pienienie | Wysokość słupa piany bezpośrednio po jednakowym mieszaniu | Identyczna masa mydła, objętość i temperatura wody, naczynia, liczba i intensywność wstrząśnięć |
+| Trwałość piany | Wysokość piany po 1, 3 i 5 min; można obliczyć procent pozostałej wysokości względem początkowej | Te same warunki i czas rozpoczęcia pomiaru |
+| Emulgowanie | Porównanie rozproszenia oleju i ponownego rozdzielania faz po ustalonym czasie | Jednakowe ilości wody, oleju i mydła, identyczne naczynia i sposób mieszania; próbka wody z olejem bez mydła jako odniesienie |
+| Wpływ twardości wody | Powtórzenie testu pienienia w wodzie o małej i większej, znanej twardości | Porównywanie obu mydeł w każdej z wód osobno |
+| Twardość | Porównanie odporności na odkształcenie ustaloną metodą | Porównywalna geometria, stałe obciążenie i czas jego działania, takie same warunki |
+| pH | Pomiar roztworów o jednakowym, uprzednio ustalonym stężeniu i temperaturze | Ta sama metoda pomiaru i sposób przygotowania próbek |
+
+W każdym teście warto przygotować co najmniej trzy niezależnie odmierzone próbki z każdego mydła, zapisać indywidualne wyniki, średnią i zakres wartości oraz wskazać ewentualne odchylenia. Powtórzenia z tej samej partii świadczą o powtarzalności testu, ale nie są niezależnymi powtórzeniami produkcji. Porównanie równych mas kostek jest porównaniem użytkowym, nie porównaniem równej masy substancji powierzchniowo czynnych: rzeczywista zawartość wody i składników niesurfaktantowych mogą się różnić.
+
+**Ograniczenia porównania.** Jeśli test zostanie wykonany po ośmiu tygodniach od produkcji mydła szkolnego, próbka B będzie miała około 28 tygodni. Obie różnią się wiekiem, recepturą, dodatkami i potencjalnie warunkami produkcji oraz przechowywania. Wyniki pozwolą porównać dwa konkretne mydła, ale nie dowieść, że obserwowaną różnicę spowodował wyłącznie określony tłuszcz lub dodatek. Do badania wpływu jednego składnika należałoby wytworzyć partie różniące się tylko tym czynnikiem i dojrzewające w tych samych warunkach. Do badania porównawczego nie używamy świeżej lub niezweryfikowanej chemicznie masy; nie planujemy testów na skórze uczniów.
 
 ## 8. Propozycja prezentacji w liceum (materiał do slajdów i pokazu)
 
