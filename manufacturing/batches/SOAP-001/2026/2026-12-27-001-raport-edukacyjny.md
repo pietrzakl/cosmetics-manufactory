@@ -12,7 +12,7 @@ Dobór tłuszczów, ilość NaOH, temperatura i mieszanie stanowią elementy wyj
 
 **Hipoteza:** połączenie tłuszczów bogatych w różne kwasy tłuszczowe pozwoli otrzymać mydło, które po dojrzewaniu powinno być odpowiednio twarde, dobrze się pienić i łatwo spłukiwać. Hipotezę należy sprawdzić doświadczalnie.
 
-W chwili aktualizacji raportu zakończono formowanie i monitoring temperatury; trwa dojrzewanie, a badania gotowych kostek są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
+W chwili aktualizacji raportu zakończono formowanie i monitoring temperatury, a po około dwóch dobach rozformowano i zważono blok. Trwa dojrzewanie; badania gotowych kostek są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
 
 ### Kalendarzyk całego doświadczenia — od surowców do dojrzałej kostki
 
@@ -31,7 +31,7 @@ Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze o
 | **11 h 45 min – 14 h — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
 | **Od ok. 14 h — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał wtórne maksimum 29,6°C po ok. 18 h 10–30 min, czyli wzrost o 4,5°C względem plateau. |
 | **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po ok. 20 h masa nadal była cieplejsza od otoczenia. Po ok. 40 h oba czujniki wskazywały 21,8°C. |
-| **Ok. 2 doby — planowane rozformowanie i krojenie (29.12)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
+| **Ok. 2 doby — rozformowanie (29.12)** | Głównie **F** (czynność mechaniczna) | Wyjęcie bloku z formy i późniejszy podział na kostki zmieniają jego kształt i dostępną powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Blok wyjęto z formy; zmierzona masa **1075 g**. Pomiar masy wybranej kostki po pokrojeniu pozostaje do wykonania lub udokumentowania. |
 | **Od rozformowania do co najmniej 8 tygodni od formowania (21.02.2027) — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
 | **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
 
@@ -390,9 +390,11 @@ To wyjaśnia, dlaczego w twardej wodzie mydło może tworzyć mniej piany i pozo
 
 Po przelaniu do formy świeża masa nie jest gotowym wyrobem do użycia. Zmydlanie może dalej postępować, a podczas dojrzewania odparowuje część wody i rozwija się struktura fizyczna kostki. [10]
 
-**Dlaczego czekamy, a potem kroimy?** Początkowo masa jest płynna lub miękka, więc forma utrzymuje jej kształt. Zbyt wczesne rozformowanie może zdeformować blok, pozostawić część masy na ściankach i zwiększyć ryzyko kontaktu ze świeżą masą. Zbyt późne krojenie może być trudniejsze, gdy blok zdąży silnie stwardnieć. Plan dwóch dni jest punktem kontroli stanu bloku, nie gwarancją gotowości do rozformowania. Podział na kostki zwiększa stosunek powierzchni do objętości, co sprzyja odprowadzaniu wilgoci. 
+**Dlaczego czekamy, a potem kroimy?** Początkowo masa jest płynna lub miękka, więc forma utrzymuje jej kształt. Zbyt wczesne rozformowanie może zdeformować blok, pozostawić część masy na ściankach i zwiększyć ryzyko kontaktu ze świeżą masą. Zbyt późne krojenie może być trudniejsze, gdy blok zdąży silnie stwardnieć. W tym doświadczeniu blok wyjęto z formy po około dwóch dobach. Taki czas nie jest uniwersalną gwarancją gotowości do rozformowania. Podział na kostki zwiększa stosunek powierzchni do objętości, co sprzyja odprowadzaniu wilgoci. 
 
 **Dlaczego dojrzewanie trwa tygodnie?** Zakończenie zauważalnego samonagrzewania nie oznacza, że cała woda odparowała ani że kostka osiągnęła docelową strukturę. W trakcie dojrzewania stopniowe odparowanie wody i zmiany struktury soli kwasów tłuszczowych wpływają na twardość, rozpuszczanie się kostki i jej właściwości podczas mycia. Zmydlanie i dojrzewanie nie są jednym i tym samym procesem.
+
+**Bilans masy po rozformowaniu (29.12.2026):** suma zgłoszonych naważek wynosiła 1120,05 g, a masa rozformowanego bloku 1075 g. Różnica to około 45 g (4,0% sumy naważek). Ponieważ nie zważono masy rzeczywiście przelanej do formy, różnica może obejmować zarówno odparowanie wody i innych substancji lotnych, jak i pozostałości na sprzęcie lub formie oraz inne straty materiału. Nie jest to pomiar ilości odparowanej wody ani ubytku masy samego bloku podczas leżakowania.
 
 **Dlaczego ważymy tę samą kostkę?** Pozwala to odróżnić zmianę masy podczas leżakowania od różnic wielkości między kostkami i strat podczas krojenia. Pierwszy pomiar po rozformowaniu i pokrojeniu jest punktem odniesienia m₀; dla kolejnego pomiaru m(t) względny ubytek masy wynosi:
 
@@ -563,7 +565,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Podczas powolnego rozpuszczania NaOH temperatura roztworu osiągnęła prawie 92°C. To uzasadnia kontrolowane dozowanie i chłodzenie oraz bezwzględny zakaz odwracania kolejności dodawania zasady i wody.
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
 - Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, wtórne maksimum 29,6°C (wzrost o 4,5°C po ok. 18 h 20 min od formowania) oraz ponowne chłodzenie do zgodnych wskazań obu czujników (21,8°C po ok. 39 h 35 min, utrzymane przez co najmniej 30 min). Wcześniejsza chwilowa zbieżność po ok. 28,5 h była związana z przejściowym wzrostem odczytu otoczenia. Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu; nie określa stopnia przereagowania.
-- Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
+- Zgłoszona masa składników wynosiła 1120,05 g; po około dwóch dobach rozformowany blok ważył 1075 g, czyli około 45 g mniej (4,0% sumy naważek). Nie oznacza to, że dokładnie tyle wody odparowało.
 - Pełna ocena właściwości i weryfikacja hipotez wymagają zakończenia dojrzewania i wykonania zaplanowanych badań porównawczych.
 
 ## 10. Źródła i materiały pomocnicze
