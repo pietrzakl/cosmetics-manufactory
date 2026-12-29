@@ -6,13 +6,13 @@
 
 Celem było pokazanie, że mydło nie powstaje jedynie z połączenia kilku składników, lecz w wyniku reakcji chemicznej — zasadowej hydrolizy tłuszczów (zmydlania). Przygotowano jedną partię mydła sodowego z pięciu tłuszczów roślinnych, obserwowano zmianę konsystencji, rejestrowano temperaturę i zaplanowano dojrzewanie produktu oraz późniejsze porównanie jego właściwości.
 
-**Pytanie badawcze:** jak dobór tłuszczów, ilość wodorotlenku sodu, temperatura i mieszanie wpływają na przebieg zmydlania i oczekiwane właściwości mydła?
+**Pytanie badawcze:** jak przebiega zmydlanie tłuszczów metodą cold process i jakie zjawiska fizyczne oraz chemiczne można zaobserwować od przygotowania surowców do dojrzałej kostki?
 
-Pytanie porządkuje wyjaśnienie chemii i technologii procesu; jedna wykonana partia nie pozwala niezależnie zmierzyć wpływu każdego z wymienionych czynników. W dalszej części projektu zaplanowano porównanie gotowych mydeł z dwóch różnych receptur (sekcja 7). Pytanie porównawcze: jak różnią się pienienie, trwałość piany, emulgowanie tłuszczu i inne właściwości obu kostek w tych samych warunkach testu?
+Dobór tłuszczów, ilość NaOH, temperatura i mieszanie stanowią elementy wyjaśnienia chemii i technologii procesu; jedna wykonana partia nie pozwala niezależnie zmierzyć wpływu każdego z tych czynników. W dalszej części projektu zaplanowano porównanie gotowych mydeł z dwóch różnych receptur (sekcja 7). Pytanie porównawcze: jak różnią się pienienie, trwałość piany, emulgowanie tłuszczu i inne właściwości obu kostek w tych samych warunkach testu?
 
 **Hipoteza:** połączenie tłuszczów bogatych w różne kwasy tłuszczowe pozwoli otrzymać mydło, które po dojrzewaniu powinno być odpowiednio twarde, dobrze się pienić i łatwo spłukiwać. Hipotezę należy sprawdzić doświadczalnie.
 
-W chwili opracowania raportu zakończono formowanie, ale dojrzewanie i badania gotowych kostek jeszcze trwają lub są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
+W chwili aktualizacji raportu zakończono formowanie i monitoring temperatury; trwa dojrzewanie, a badania gotowych kostek są planowane. Nie przedstawiamy przewidywanych wyników jako wykonanych pomiarów.
 
 ### Kalendarzyk całego doświadczenia — od surowców do dojrzałej kostki
 
@@ -30,7 +30,7 @@ Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze o
 | **0 h — forma i początkowe stygnięcie** | **F + C** | Masa przyjmuje kształt formy i oddaje ciepło. Reakcja może postępować mimo spadku temperatury, jeśli straty przewyższają wydzielanie ciepła. | Pierwsze zapisane temperatury 37,9°C (masa) i 21,7°C (otoczenie). Po 8 h 45 min masa miała ok. 26,1°C. |
 | **11 h 45 min – 14 h — plateau** | **F + C** | Masa pozostaje cieplejsza od otoczenia; prawdopodobne dalsze wydzielanie ciepła podczas zmydlania może w przybliżeniu równoważyć straty. | 25,1°C przez ponad dwie godziny, otoczenie 21,7°C. |
 | **Od ok. 14 h — wtórne samonagrzewanie** | **F + C** | Powstające mydło może poprawiać kontakt reagentów. Gdy wydzielanie ciepła przewyższa straty, temperatura wzrasta; wyższa temperatura może dodatkowo przyspieszać reakcję. | Monitoring temperatury wykazał wtórne maksimum 29,6°C po ok. 18 h 10–30 min, czyli wzrost o 4,5°C względem plateau. |
-| **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po 20 h 25 min średnio 28,1°C w masie i 21,9°C w otoczeniu. Od ok. 36 h różnica wynosiła przeważnie 0,1°C lub mniej po zaokrągleniu. Po 39 h 35 min oba czujniki wskazywały 21,8°C, a zgodność utrzymała się do końca analizowanego monitoringu (40 h). |
+| **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po ok. 20 h masa nadal była cieplejsza od otoczenia. Po ok. 40 h oba czujniki wskazywały 21,8°C. |
 | **Ok. 3 doby — planowane rozformowanie i krojenie (30.12)** | Głównie **F** (czynności mechaniczne) | Podział bloku na kostki zmienia kształt i powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Plan: sprawdzenie stanu bloku, rozformowanie tylko w odpowiednich warunkach, ważenie wybranej kostki jako punkt odniesienia do późniejszych pomiarów. |
 | **Od rozformowania do co najmniej 8 tygodni od formowania (21.02.2027) — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
 | **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
@@ -92,7 +92,7 @@ Otrzymujemy glicerol i stearynian sodu. W rzeczywistej mieszaninie powstaje wiel
 | Różana kompozycja zapachowa | 15 g | Nadaje zapach; nie odpowiada za powstawanie mydła |
 | **Suma wszystkich naważek** | **1120,05 g** | Masa początkowych składników, a nie zmierzona masa bloku |
 
-Z całkowitej naważki wody wydzielono 20 ml do rozpuszczenia cukru. Nie była to dodatkowa woda. Ilość cukru stanowiła 1,6%, aromatu 2%, a miki 0,4% masy tłuszczów.
+Z całkowitej naważki wody wydzielono 20 ml do rozpuszczenia cukru. Nie była to dodatkowa woda. Ilość cukru stanowiła 1,6%, aromatu 2%, a miki 0,4% masy tłuszczów. Wydruk SoapCalc podaje nominalną masę 1105,05 g przed dojrzewaniem, ponieważ obejmuje tylko tłuszcze, wodę, NaOH i aromat; po uwzględnieniu dodatkowych 12 g cukru i 3 g miki otrzymujemy 1120,05 g zgłoszonych naważek. To bilans składników, nie pomiar masy bloku po przelaniu.
 
 ### Dlaczego właśnie te pięć tłuszczów?
 
@@ -175,7 +175,7 @@ Model prognozuje stosunek kwasów nasyconych do nienasyconych 46:54. Wyniki leż
 
 ## 5. Rzeczywisty przebieg doświadczenia — krok po kroku
 
-Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Nie jest samodzielną instrukcją sporządzania stężonego ługu przez uczniów. W szkolnym pokazie należy wykorzystać dokumentację przebiegu, gotowe bezpieczne materiały demonstracyjne i zatwierdzone przez nauczyciela doświadczenia. Czynności z NaOH, gorącym ługiem i świeżą masą wymagają oceny ryzyka, odpowiednio przystosowanej pracowni, kompatybilnego sprzętu i obsługi przez kompetentną osobę dorosłą. [6]
+Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje (na podstawie zapisów i deklaracji wykonawców). Nie jest samodzielną instrukcją sporządzania stężonego ługu przez uczniów. W szkolnym pokazie należy wykorzystać dokumentację przebiegu, gotowe bezpieczne materiały demonstracyjne i zatwierdzone przez nauczyciela doświadczenia. Czynności z NaOH, gorącym ługiem i świeżą masą wymagają oceny ryzyka, odpowiednio przystosowanej pracowni, kompatybilnego sprzętu i obsługi przez kompetentną osobę dorosłą. [6]
 
 | Etap | Co rzeczywiście wykonano? | Znaczenie chemiczne / technologiczne |
 |---|---|---|
@@ -188,7 +188,7 @@ Poniższy opis przedstawia już wykonane czynności i zgromadzone obserwacje. Ni
 | **7. Połączenie faz i dodatki** | Delikatnie połączono ług z tłuszczami, następnie dodano roztwór cukru i mikę. Aromat dodano na końcu kolejności dozowania. | Na początkowym etapie mieszamy dwie niemieszające się dobrze fazy; równocześnie postępuje reakcja zmydlania. Mieszanie ma również równomiernie rozprowadzić dodatki: cukier w fazie wodnej, cząstki miki w zawiesinie oraz aromat w masie. Aromat dodano na końcu, dzięki czemu można było obserwować jego wpływ na tempo gęstnienia (niektóre kompozycje zapachowe, np. wybrane cytrusowe, a szczególnie niektóre kwiatowe i korzenne, mogą powodować niekorzystną akcelerację: gwałtowny wzrost lepkości skracający czas na przełożenie masy do formy, utrudniający równomierne wypełnienie formy, a w skrajnym przypadku prowadzący do szybkiego zestalenia masy w naczyniu. Zależy to od składu konkretnego aromatu i receptury, nie od samego rodzaju zapachu; akceleracja gęstnienia nie jest bezpośrednim pomiarem chemicznej szybkości zmydlania. [24, 25]). W tej partii po dodaniu aromatu różanego nie zaobserwowano takiego niekorzystnego przyspieszenia. |
 | **8. Mieszanie** | Mieszano mechanicznie około 5 minut, następnie wykonano kilka krótkich impulsów blendera. Po dodaniu aromatu nie zaobserwowano przyspieszonego gęstnienia. Dokładna łączna długość impulsów nie była mierzona. | Mieszadło mechaniczne zapewniało ruch całej objętości mieszaniny, natomiast krótkie impulsy blendera wspomagały rozdrobnienie kropli oraz rozwój emulsji. Większa powierzchnia kontaktu sprzyja kontaktowi jonów OH⁻ z estrami. Kryterium technologiczne stanowi stan emulsji i konsystencja masy, a nie sam upływ pięciu minut; obserwacja aromatu dotyczy tej partii. |
 | **9. Obserwacja lekkiego trace** | Przelano masę do formy przy lekkim trace. Przeprowadzono dodatkowe mieszanie ręczne w ramach demonstracji zjawiska. | Trace jest widocznym śladem na powierzchni gęstniejącej masy, który powoli zanika. Wybrany lekki trace stanowił praktyczny punkt kontrolny przed formowaniem: wskazuje na rozwój emulsji przy zachowaniu płynności potrzebnej do wypełnienia formy. Nie gwarantuje stabilności, jednorodności chemicznej, pełnego przereagowania ani braku wolnej zasady. Szczegóły w sekcji 6. [8, 21, 22] |
-| **10. Formowanie i monitoring temperatury** | Umieszczono sondę w przybliżeniu na środku bloku, zakończono formowanie, oznakowano formę i wyniesiono ją do miejsca monitorowania. Pierwsze zapisane odczyty: 37,9°C w masie i 21,7°C w otoczeniu. | Wypełnienie formy nadaje blokowi kształt i określa geometrię wymiany ciepła. Sonda w środku śledzi część masy, która może zachowywać się termicznie inaczej niż powierzchnia; czujnik otoczenia pozwala oddzielić wpływ warunków zewnętrznych. Pomiar temperatury w czasie ujawnia niewidoczne z zewnątrz etapy samonagrzewania, ale nie jest pomiarem stopnia reakcji. Oznakowanie wiąże pomiary z właściwą partią. |
+| **10. Formowanie i monitoring temperatury** | Umieszczono sondę w przybliżeniu na środku bloku, zakończono formowanie, oznakowano formę i wyniesiono ją do miejsca monitorowania. Pierwsze zapisane odczyty: 37,9°C w masie i 21,7°C w otoczeniu. | Wypełnienie formy nadaje blokowi kształt i określa geometrię wymiany ciepła. Sonda w środku śledzi część masy, która może zachowywać się termicznie inaczej niż powierzchnia; czujnik otoczenia stanowi punkt odniesienia do oceny wpływu warunków zewnętrznych. Pomiar temperatury w czasie ujawnia niewidoczne z zewnątrz etapy samonagrzewania, ale nie jest pomiarem stopnia reakcji. Oznakowanie wiąże pomiary z właściwą partią. |
 | **11. Sprzątanie** | Usunięto formę ze stanowiska, przeznaczono sprzęt do mycia, umyto i zdezynfekowano blat oraz sprawdzono powierzchnie wokół stanowiska. | Świeża masa może zawierać wolny NaOH, dlatego konieczne jest ograniczenie kontaktu i zanieczyszczenia otoczenia. Sprzątanie i kontrola sąsiednich powierzchni oddzielają etap pracy z substancjami żrącymi od normalnego użytkowania stanowiska. Samo zdezynfekowanie nie zastępuje usunięcia pozostałości chemicznych. |
 
 **Wniosek BHP:** w doświadczeniu wykorzystano szkło borokrzemowe 3.3, ale odporność konkretnego naczynia na gorący, stężony roztwór NaOH nie była potwierdzona. Nie jest to zalecany wzorzec wyposażenia szkolnego. Do przyszłego przygotowania ługu należy dobrać naczynie z materiału o udokumentowanej odporności chemicznej i cieplnej. W prezentacji nie należy odtwarzać pracy ze stężonym ługiem na żywo; można pokazać fotografie sporządzania roztworu, wykres temperatury i schemat reakcji. [6, 7]
@@ -250,7 +250,7 @@ Są to uzasadnienia zastosowanych rozwiązań i ogólne zasady ograniczania ryzy
 
 ### Emulgowanie i trace
 
-Olej jest niepolarny, a woda polarna. Bez mieszania fazy mają tendencję do rozdzielania się. Mieszanie rozdrabnia jedną z faz na krople i zwiększa powierzchnię kontaktu. Początkowo w świeżej mieszaninie zaczynają również pojawiać się produkty zmydlania, które są powierzchniowo czynne, więc pomagają stabilizować emulsję.
+Olej jest przede wszystkim hydrofobowy, choć jego triacyloglicerole zawierają polarne grupy estrowe; woda jest polarna. Bez mieszania fazy mają tendencję do rozdzielania się. Mieszanie rozdrabnia jedną z faz na krople i zwiększa powierzchnię kontaktu. Początkowo w świeżej mieszaninie zaczynają również pojawiać się produkty zmydlania, które są powierzchniowo czynne, więc pomagają stabilizować emulsję.
 
 W miarę postępu reakcji i tworzenia struktury masy wzrasta lepkość. Zaobserwowany lekki trace pozwolił uchwycić moment, w którym masa była już gęstniejąca, ale nadal płynna i łatwa do przelania. Po wymieszaniu mechanicznie demonstracja ręczna pozwoliła zobaczyć ślad pozostawiany na powierzchni przez spływającą masę. [8]
 
@@ -266,7 +266,7 @@ Można tu wykorzystać prostą zależność geometryczną. Dla tej samej objęto
 | Gęsty trace | Wyraźny, długo utrzymujący się ślad; masa znacznie mniej płynna | Może być użyteczny w innych projektach, lecz nie był celem tej partii: utrudniałby wypełnienie formy, wyrównanie i mógł sprzyjać powstawaniu pustych przestrzeni. |
 | Fałszywy trace | Gęstnienie związane np. z krzepnięciem tłuszczów, a nie z rozwojem stabilnej emulsji | Sama lepkość nie jest dowodem dobrego rozproszenia. W naszej recepturze występuje dużo tłuszczów stałych, dlatego kontrolowano ich stopienie i temperaturę. |
 
-**Trace nie jest koniecznym chemicznym warunkiem zmydlania.** Istotny jest stan emulsji; widoczny lekki trace wybrano jako wygodny i dydaktycznie czytelny punkt kontroli. Nie dążono do jak największej lepkości ani nie uznano jej za miarę stopnia reakcji. Zmydlanie zachodzi nadal po formowaniu, co pokazuje późniejszy przebieg temperatury. Ocena trace nie zastępuje kontroli chemicznej gotowego mydła. [21, 22]
+**Trace nie jest koniecznym chemicznym warunkiem zmydlania.** Istotny jest stan emulsji; widoczny lekki trace wybrano jako wygodny i dydaktycznie czytelny punkt kontroli. Nie dążono do jak największej lepkości ani nie uznano jej za miarę stopnia reakcji. Zmydlanie może zachodzić nadal po formowaniu; późniejszy przebieg temperatury jest zgodny z takim wyjaśnieniem. Ocena trace nie zastępuje kontroli chemicznej gotowego mydła. [21, 22]
 
 ### Energia i temperatura reakcji
 
@@ -308,7 +308,7 @@ Temperaturę monitorowano dwoma czujnikami: sondą umieszczoną w przybliżeniu 
 | 39 h 35 min | 21,8°C | 21,8°C | 0,0°C |
 | 40 h | 21,8°C | 21,8°C | 0,0°C |
 
-Po ok. 28 h 30 min odczyty wynosiły 22,7°C w masie i 22,6°C w otoczeniu (różnica 0,1°C). Kolejne przedziały wykazały jednak, że wzrost odczytu otoczenia był przejściowy: po 28 h 40 min różnica ponownie wynosiła ok. 0,5°C. Nie rozstrzygnięto, czy był to lokalny efekt termiczny, czy błąd czujnika; zachowano oryginalne odczyty. **Dopiero po 39 h 35 min oba czujniki wskazywały zgodnie 21,8°C** i utrzymały tę wartość przez sześć kolejnych pięciominutowych przedziałów (30 min łącznie). Potwierdza to praktyczne wyrównanie wskazań w granicach rozdzielczości odczytów, nie zaś dokładną termodynamiczną równość temperatur ani zakończenie reakcji chemicznej. Nie wyznaczono niepewności bezwzględnej obu czujników.
+W okolicach 28,5 h wystąpił krótki wzrost wskazania czujnika otoczenia, więc chwilowej zbieżności nie uznano za trwałą. Nie ustalono przyczyny tego odczytu; zachowano go w danych. **Około 40 h po formowaniu oba czujniki wskazały 21,8°C i utrzymały tę wartość przez co najmniej 30 minut.** Oznacza to praktyczne wyrównanie wskazań w granicach rozdzielczości pomiaru, nie dokładną równość temperatur ani zakończenie zmydlania.
 
 \* Początkowy wzrost odczytu temperatury otoczenia z 21,7°C do 22,4°C mógł częściowo wynikać z ciepła oddawanego przez formę: czujnik znajdował się blisko niej i mógł rejestrować lokalnie ogrzane powietrze lub odbierać ciepło na drodze promieniowania. Nie oznacza to automatycznie wzrostu temperatury całego pomieszczenia. Nie wykonano pomiaru porównawczego w większej odległości od formy; nie rozstrzygamy przyczyny wzrostu i nie korygujemy odczytów. Wartości ΔT odnoszą się do zmierzonej temperatury lokalnego otoczenia, nie do niezależnego pomiaru temperatury całego pomieszczenia.
 
@@ -316,7 +316,7 @@ Po ok. 28 h 30 min odczyty wynosiły 22,7°C w masie i 22,6°C w otoczeniu (ró�
 
 ![Przebieg temperatury masy i lokalnego otoczenia oraz ich różnica](2026-12-27-001-temperatura-wykres.svg)
 
-Wykres przedstawia 481 wspólnych pięciominutowych przedziałów pomiarowych o czasach początku od 0 h do 40 h włącznie; ostatni przedział kończy się po 40 h 5 min. Grube linie są wygładzone przez centrowaną średnią ruchomą z pięciu przedziałów (25 min; na krańcach krótsze dostępne okno). Cienkie linie pokazują oryginalne średnie przedziałowe; różnica na dolnym panelu jest obliczona z obu czujników. Wartości ekstremalne i czasy w tekście pochodzą z pomiarów niewygładzonych — wygładzanie jest wyłącznie zabiegiem ułatwiającym odczyt wykresu. Nie przedstawia się go jako dodatkowego pomiaru ani nie dopasowuje teoretycznej krzywej reakcji.
+Wykres obrazuje około 40 godzin obserwacji. W górnej części przedstawiono temperaturę masy i otoczenia, w dolnej — ich różnicę (ΔT). Krzywe wygładzono średnią ruchomą z około 25 minut, aby łatwo dostrzec cztery etapy: stygnięcie, plateau, wtórne samonagrzewanie i wyrównanie temperatur. Wartości w tabeli pochodzą z danych niewygładzonych. Wygładzanie służy wyłącznie czytelności wykresu; nie zmieniono pomiarów źródłowych ani nie wymuszono zbieżności krzywych.
 
 [Dane źródłowe (CSV)](2026-12-27-001-temperatura-pomiary.csv). Plik zawiera również początkowe przedziały przed przyjętym czasem 0 h (w tym okres, w którym sonda przechodziła do masy); nie uwzględniono ich na wykresie.
 
@@ -325,9 +325,9 @@ Wykres przedstawia 481 wspólnych pięciominutowych przedziałów pomiarowych o 
 1. **Stygnięcie:** po formowaniu temperatura stopniowo spadała. Sam spadek temperatury nie wyklucza reakcji egzotermicznej: masa może tracić do otoczenia więcej ciepła, niż w danej chwili wytwarza. Samo spowolnienie stygnięcia jest jedynie przesłanką, ponieważ przy malejącej różnicy temperatur straty ciepła naturalnie maleją.
 2. **Plateau:** od 11 h 45 min do ok. 14 h od formowania zarejestrowano stałe 25,1°C przy otoczeniu 21,7°C. To ponad dwie godziny bez widocznego stygnięcia. Wynik jest zgodny z w przybliżeniu zrównoważonym bilansem ciepła w miejscu pomiaru, ale nie rozstrzyga samodzielnie jego przyczyn.
 3. **Ponowne samonagrzewanie:** od przedziału 14 h – 14 h 5 min temperatura zaczęła rosnąć, osiągając wtórne maksimum 29,6°C w przedziałach od ok. 18 h 10 min do 18 h 30 min. Wzrost względem plateau wyniósł 4,5°C. Temperatura lokalnego otoczenia pozostawała w pobliżu 21,6–21,8°C, a różnica temperatur wzrosła z 3,4 do około 7,8°C. Przy braku zewnętrznego ogrzewania oraz niezmienionym położeniu sondy jest to mocna eksperymentalna przesłanka wewnętrznego wydzielania ciepła, zgodnego z egzotermicznym zmydlaniem.
-4. **Ponowne chłodzenie i wyrównanie wskazań:** po wtórnym maksimum masa przez kolejne około 21 godzin stopniowo stygła. Przejściowa zbieżność wskazań po 28 h 30 min nie utrzymała się; od ok. 36 h różnica wynosiła przeważnie 0,1°C lub mniej po zaokrągleniu (przejściowo do 0,2°C między 38 h 30 min a 39 h), a po 39 h 35 min oba czujniki wskazywały zgodnie 21,8°C przez co najmniej 30 min. Wyrównanie wskazań nie oznacza chemicznie potwierdzonego zakończenia zmydlania.
+4. **Ponowne chłodzenie i wyrównanie wskazań:** po wtórnym maksimum masa przez kolejne około 21 godzin stopniowo stygła. Około 40 h po formowaniu oba czujniki wskazywały zgodnie 21,8°C. Wyrównanie wskazań nie oznacza chemicznie potwierdzonego zakończenia zmydlania.
 
-W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Wtórne maksimum zarejestrowano po ok. 18 h 20 min, a trwałą w obserwowanym przedziale zgodność wskazań po ok. 39 h 35 min.
+W uproszczonym modelu jednorodnej termicznie masy: zmiana energii cieplnej = ciepło wytwarzane wewnątrz − ciepło oddawane do otoczenia. Jeśli wytwarzanie przeważa nad stratami, temperatura wzrasta. Pomiar jednej sondy nie pozwala oddzielić wkładu zmydlania od innych procesów cieplnych ani wyznaczyć ciepła reakcji lub jej stopnia zaawansowania. Wtórne maksimum zarejestrowano po około 18 godzinach, a stabilną zgodność wskazań po około 40 godzinach.
 
 ### Dlaczego masa może zacząć się samoczynnie ogrzewać dopiero po kilku godzinach?
 
@@ -368,7 +368,7 @@ Te efekty nie są sprzeczne: na pewnym etapie kontakt tłuszczu z ługiem może 
 
 ### Dlaczego mydło usuwa tłusty brud?
 
-Cząsteczki soli sodowych kwasów tłuszczowych są amfifilowe: mają niepolarny ogon węglowodorowy i hydrofilową, ujemnie naładowaną grupę karboksylanową.
+Aniony kwasów tłuszczowych tworzące mydła sodowe są amfifilowe: mają niepolarny ogon węglowodorowy i hydrofilową, ujemnie naładowaną grupę karboksylanową. Jony sodu są przeciwjonami.
 
 ```text
 R–COO⁻ Na⁺
@@ -376,7 +376,7 @@ R–COO⁻ Na⁺
 ogon  hydrofilowa głowa
 ```
 
-Ogon wykazuje powinowactwo do tłuszczów, a głowa do wody. W odpowiednich warunkach stężenia i temperatury cząsteczki tworzą m.in. micele (agregaty surfaktantów). Ułatwiają rozpraszanie i usuwanie tłuszczu podczas płukania. Piana jest zjawiskiem związanym ze stabilizacją granicy gaz–ciecz; jej objętość nie jest prostym miernikiem skuteczności mycia.
+Ogon wykazuje powinowactwo do tłuszczów, a głowa do wody. W odpowiednich warunkach stężenia i temperatury aniony mydła tworzą m.in. micele (agregaty surfaktantów). Ułatwiają rozpraszanie i usuwanie tłuszczu podczas płukania. Piana jest zjawiskiem związanym ze stabilizacją granicy gaz–ciecz; jej objętość nie jest prostym miernikiem skuteczności mycia.
 
 Twarda woda zawiera m.in. jony wapnia i magnezu. Mogą tworzyć z anionami mydła trudno rozpuszczalne sole, przez co część mydła jest zużywana na powstawanie osadu:
 
@@ -463,18 +463,61 @@ Nie ustalono nominalnej redukcji ługu dla receptury B ani dokładnego składu m
 3. Nie przewidujemy jednoznacznego zwycięzcy pomiaru twardości — skład, mleczan sodu, zawartość wody i czas dojrzewania mogą działać w różnych kierunkach.
 4. W obu próbkach twardsza woda może zmniejszać pienienie i zwiększać ilość trudno rozpuszczalnych osadów soli wapniowych i magnezowych. [9]
 
-**Plan porównania (po kontroli chemicznej i akceptacji nauczyciela)**
+### Praktyczne testy obu mydeł — plan i dokumentacja wyników
 
-| Właściwość | Proponowany pomiar | Kontrolowane warunki |
-|---|---|---|
-| Początkowe pienienie | Wysokość słupa piany bezpośrednio po jednakowym mieszaniu | Identyczna masa mydła, objętość i temperatura wody, naczynia, liczba i intensywność wstrząśnięć |
-| Trwałość piany | Wysokość piany po 1, 3 i 5 min; można obliczyć procent pozostałej wysokości względem początkowej | Te same warunki i czas rozpoczęcia pomiaru |
-| Emulgowanie | Porównanie rozproszenia oleju i ponownego rozdzielania faz po ustalonym czasie | Jednakowe ilości wody, oleju i mydła, identyczne naczynia i sposób mieszania; próbka wody z olejem bez mydła jako odniesienie |
-| Wpływ twardości wody | Powtórzenie testu pienienia w wodzie o małej i większej, znanej twardości | Porównywanie obu mydeł w każdej z wód osobno |
-| Twardość | Porównanie odporności na odkształcenie ustaloną metodą | Porównywalna geometria, stałe obciążenie i czas jego działania, takie same warunki |
-| pH | Pomiar roztworów o jednakowym, uprzednio ustalonym stężeniu i temperaturze | Ta sama metoda pomiaru i sposób przygotowania próbek |
+**Wyposażenie:** waga, identyczne przezroczyste naczynia lub słoiki z pokrywkami, linijka, stoper, termometr, podstawowe paski wskaźnikowe pH, woda destylowana i niegazowana woda o znanej zawartości Ca²⁺ i Mg²⁺, olej spożywczy oraz aparat fotograficzny. Do prób opcjonalnych: jednakowe płytki szklane, sztywny płaski trzpień, obciążnik i ocet spożywczy. Nie potrzeba miernika pH do przybliżonej oceny odczynu na potrzeby szkolne.
 
-W każdym teście warto przygotować co najmniej trzy niezależnie odmierzone próbki z każdego mydła, zapisać indywidualne wyniki, średnią i zakres wartości oraz wskazać ewentualne odchylenia. Powtórzenia z tej samej partii świadczą o powtarzalności testu, ale nie są niezależnymi powtórzeniami produkcji. Porównanie równych mas kostek jest porównaniem użytkowym, nie porównaniem równej masy substancji powierzchniowo czynnych: rzeczywista zawartość wody i składników niesurfaktantowych mogą się różnić.
+Badamy kostki A (szkolna) i B (sierpniowa) po odpowiednim dojrzewaniu oraz po kontroli chemicznej i zgodzie nauczyciela na sposób ich wykorzystania. Pracujemy na małych próbkach, nie na skórze. Do próby piany, emulgowania i pH przygotowujemy porównywalną mieszaninę **1% masowo**: np. 1,00 g drobno startego mydła i 99,00 g wody. Mieszamy obie próbki w identyczny sposób i przez taki sam, ustalony czas, w temperaturze pokojowej. Notujemy, jeśli mydło nie rozpuściło się całkowicie — nie wydzielamy selektywnie frakcji rozpuszczalnych. Równa masa kostki nie oznacza równej masy substancji powierzchniowo czynnych.
+
+| Nr | Badanie | Jak wykonać porównanie? | Co dokumentujemy? |
+|---:|---|---|---|
+| 1 | **Wygląd i jednorodność** | Obejrzeć powierzchnię i przekrój obu kostek, porównać barwę, strukturę, pęcherzyki, pęknięcia i ewentualne rozwarstwienie. | Zdjęcia z linijką w identycznym oświetleniu. Nie uznawać jednorodnego wyglądu za dowód bezpieczeństwa. |
+| 2 | **Odczyn (pH) — paski** | Zbadać osobno wodę używaną do przygotowania próbek oraz mieszaniny 1% obu mydeł w tej samej temperaturze. Każdorazowo użyć nowego paska i odczytać według instrukcji producenta. | Zdjęcie paska obok skali producenta, odczyt lub przedział, barwa, zakres i rozdzielczość pasków, temperatura, czas i rodzaj wody. Szczegóły niżej. |
+| 3 | **Ilość piany** | Do identycznych przezroczystych zamykanych naczyń wlać po 50 ml mieszaniny 1%; zachować tę samą wolną przestrzeń. Wykonać 20 jednakowych odwróceń naczynia w ciągu 20 s. | Wysokość słupa piany H₀ w mm, zmierzona możliwie szybko po zakończeniu mieszania (ten sam odstęp czasu dla wszystkich). Zdjęcie obok linijki. |
+| 4 | **Trwałość piany** | Użyć tych samych naczyń z testu 3, nie wstrząsać ponownie. | H₁, H₃ i H₅ po 1, 3 i 5 min. Wykres wysokości piany w czasie; opcjonalnie H(t)/H₀ × 100%, jeśli H₀ > 0. |
+| 5 | **Wpływ twardości wody** | Powtórzyć testy 3–4 dla obu mydeł w wodzie destylowanej i niegazowanej wodzie bogatszej w Ca²⁺ i Mg²⁺. Przygotować mieszaniny osobno w każdej wodzie. | Rodzaj wody, Ca i Mg z etykiety, jeśli dostępne; wysokość i trwałość piany, mętność i widoczny osad. Nie przypisywać całego efektu wyłącznie twardości, gdy wody różnią się też innymi składnikami. |
+| 6 | **Emulgowanie oleju** | W identycznych naczyniach połączyć po 20 ml mieszaniny 1% i po 2 ml tego samego oleju. Próba odniesienia: 20 ml samej wody i 2 ml oleju, bez mydła. Wstrząsać w taki sam sposób. | Zdjęcia bezpośrednio po wymieszaniu, po 1, 5 i 10 min; widoczna wysokość wydzielonej warstwy oleju w mm, czas ponownego rozdzielenia, opis mętności. |
+| 7 | **Usuwanie tłuszczu z powierzchni** | Na jednakowych czystych płytkach szklanych rozprowadzić tę samą małą ilość oleju i płukać tą samą objętością mieszaniny mydła przez ustalony czas, z jednakową mechaniką czyszczenia. Próba odniesienia: sama woda. | Zdjęcia przed i po zabiegu, pozostała widoczna warstwa oleju. Jeśli waga i powtarzalność umożliwiają, porównać masę płytki przed naniesieniem oleju oraz po olejeniu i po wysuszeniu; wynik może uwzględniać pozostałości mydła, więc nie jest ścisłym oznaczeniem tłuszczu. |
+| 8 | **Twardość kostki** | Użyć małego sztywnego trzpienia o płaskim końcu i identycznej, bezpiecznej naważki obciążającej przez ustalony czas; porównywać podobne powierzchnie w tej samej temperaturze. | Średnica trzpienia, obciążenie, czas i głębokość wgłębienia w mm. Jeśli wgłębienia nie da się wiarygodnie zmierzyć, zapisać „poniżej rozdzielczości” lub opisać jakościowo. |
+| 9 | **Zużycie kostki w wodzie** | Oddzielne próbki o podobnym kształcie i masie zważyć, zanurzyć na taki sam czas (np. 5 min) w osobnych naczyniach z taką samą ilością wody, wyjąć i suszyć w porównywalnych warunkach do ustabilizowania masy. | Masa początkowa i po wysuszeniu oraz względny ubytek masy. Test obrazuje odporność użytkową na namaczanie, nie wyłącznie rozpuszczalność — woda, mięknięcie i odrywanie fragmentów mają znaczenie. |
+| 10 | **Zmiana odczynu i zachowania mydła przy zakwaszeniu** (opcjonalny pokaz) | Do oddzielnych niewielkich próbek zatwierdzonego do pokazu roztworu mydła dodać jednakową niewielką porcję octu spożywczego; porównać z próbką bez dodatku. Wykonywać pod nadzorem nauczyciela, bez używania silnych kwasów, ługu lub domowych środków czystości. | pH orientacyjne przed i po, wygląd (zmętnienie, wydzielenie warstwy lub osadu) oraz ewentualna zmiana piany. Widoczny efekt zależy od składu i stopnia zakwaszenia. |
+
+Test 10 pokazuje możliwą reakcję kwasu z anionem mydła: R–COO⁻ + H⁺ ⇌ R–COOH. Powstający kwas tłuszczowy jest zwykle słabiej rozpuszczalny w wodzie niż jego sól sodowa, przez co może wydzielić się z mieszaniny i zmianie mogą ulec jej właściwości powierzchniowo czynne. Nie jest to test bezpieczeństwa produktu ani metoda oznaczania wolnego NaOH.
+
+**Jak zinterpretować paski pH?** Wodny roztwór mydła sodowego jest zwykle zasadowy również wtedy, gdy nie zawiera nadmiaru wolnego NaOH. Anion karboksylanowy ulega hydrolizie zasadowej:
+
+```text
+R–COO⁻ + H₂O ⇌ R–COOH + OH⁻
+```
+
+Paski uniwersalne dają przybliżony odczyt, zależny m.in. od skali, barwy próbki i czasu odczytu. Jeśli posiadane paski są wyłącznie papierkiem lakmusowym, pozwalają jedynie rozpoznać odczyn kwaśny lub zasadowy. Kolor porównujemy ze skalą w tym samym świetle, nie interpolujemy fikcyjnych miejsc po przecinku. Jeśli barwa barwnika lub osadu utrudnia odczyt, zapisujemy go jako niejednoznaczny. Odczyt wody stanowi punkt odniesienia, nie jest kalibracją paska. Jeśli dostępne są roztwory wzorcowe, można sprawdzić wskaźniki przy ich użyciu. [27]
+
+**pH nie jest oznaczeniem wolnej zasady i nie wystarcza do dopuszczenia mydła do kontaktu ze skórą.** Wolny NaOH wymaga osobnego, właściwego badania analitycznego. Przykładową normą opisującą oznaczenie wolnych alkaliów żrących w mydłach jest ISO 456; właściwą metodę dla konkretnych próbek i dodatków dobiera kompetentne laboratorium. [28] Nie wykonujemy testu językiem ani na skórze.
+
+**Ważenie podczas dojrzewania — osobna próba długoterminowa.** Wybraną kostkę szkolną ważymy po rozformowaniu i następnie np. co tydzień, zapisując datę, masę, temperaturę i — jeżeli jest dostępna — wilgotność otoczenia. Nie używamy jej do testów wymagających pobierania materiału ani namaczania. Pozwala to zbudować wykres masy lub procentowego jej ubytku wraz z upływem czasu; starsza kostka nie ma porównywalnego pomiaru początkowego.
+
+**Sposób zapisu i analizy**
+
+- Każde ilościowe badanie, o ile praktyczne, wykonujemy w trzech powtórzeniach z osobno odmierzonymi próbkami; zapisujemy wszystkie wyniki, średnią i zakres min–maks. Nie żądamy większej dokładności niż rozdzielczość przyrządu. W przypadku pasków porównujemy zapisane przedziały lub zgodność kategorii zamiast wyciągać pozornie dokładną średnią.
+- Dokumentujemy warunki: data, wiek próbki, rodzaj i temperatura wody, ilość mydła, wielkość naczyń, czas, numer powtórzenia, metoda odczytu. Dla fotografii stosujemy równą skalę, podobne oświetlenie, ustawienie aparatu i oznaczenia A/B. Nie odrzucamy odchyleń bez opisania przyczyny.
+- Powtórzenia z tej samej partii świadczą o powtarzalności testu, ale nie są niezależnymi powtórzeniami produkcji.
+- Rekomendowany zakres pokazu w klasie to testy 2–6 oraz dokumentacja ubytku masy. Pozostałe są rozszerzeniami do wykonania, jeżeli sprzęt i dostępny czas na to pozwalają.
+
+**Szablon karty wyników** (wypełnić dopiero po wykonaniu testów):
+
+| Test | Próbka A/B/odniesienie | Warunki | Powt. 1 | Powt. 2 | Powt. 3 | Średnia i zakres lub opis | Zdjęcie/film |
+|---|---|---|---|---|---|---|---|
+| Odczyn (pH) | | | | | | | |
+| Piana H₀, mm | | | | | | | |
+| Piana H₁, H₃, H₅, mm | | | | | | | |
+| Piana w twardej wodzie, mm | | | | | | | |
+| Oddzielona warstwa oleju, mm | | | | | | | |
+| Usuwanie tłuszczu | | | | | | | |
+| Twardość / wgłębienie, mm | | | | | | | |
+| Zużycie / ubytek masy, % | | | | | | | |
+| Zachowanie po zakwaszeniu | | | | | | | |
+
+W prezentacji najciekawsze będzie zestawienie słupków wysokości początkowej piany i wykresu jej zanikania w czasie dla obu mydeł w każdej z wód, a także zdjęć próby emulgowania z widoczną próbą bez mydła. Jeżeli wyniki będą inne od przewidywań, przedstawimy je i omówimy możliwe przyczyny, a nie zmienimy wcześniejszych hipotez.
 
 **Ograniczenia porównania.** Jeśli test zostanie wykonany po ośmiu tygodniach od produkcji mydła szkolnego, próbka B będzie miała około 28 tygodni. Obie różnią się wiekiem, recepturą, dodatkami i potencjalnie warunkami produkcji oraz przechowywania. Wyniki pozwolą porównać dwa konkretne mydła, ale nie dowieść, że obserwowaną różnicę spowodował wyłącznie określony tłuszcz lub dodatek. Do badania wpływu jednego składnika należałoby wytworzyć partie różniące się tylko tym czynnikiem i dojrzewające w tych samych warunkach. Do badania porównawczego nie używamy świeżej lub niezweryfikowanej chemicznie masy; nie planujemy testów na skórze uczniów.
 
@@ -510,6 +553,8 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 7. Dlaczego prawidłowe pH i upływ 8 tygodni nie wystarczą jako jedyne dowody bezpieczeństwa?
 8. Dlaczego produkt reakcji — mydło — może ułatwiać powstawanie kolejnych jego cząsteczek? Jak różni się to od termicznego sprzężenia zwrotnego?
 9. Czy maksimum temperatury oznacza największą szybkość reakcji albo jej zakończenie? Dlaczego nie?
+10. Dlaczego dwa mydła o podobnym pH mogą pienić się w różnym stopniu? Czy więcej piany oznacza automatycznie lepsze usuwanie tłuszczu?
+11. Dlaczego potrzebujemy próby bez mydła i jednakowych warunków przy porównywaniu emulgowania?
 
 ## 9. Wnioski na obecnym etapie
 
@@ -519,7 +564,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
 - Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, wtórne maksimum 29,6°C (wzrost o 4,5°C po ok. 18 h 20 min od formowania) oraz ponowne chłodzenie do zgodnych wskazań obu czujników (21,8°C po ok. 39 h 35 min, utrzymane przez co najmniej 30 min). Wcześniejsza chwilowa zbieżność po ok. 28,5 h była związana z przejściowym wzrostem odczytu otoczenia. Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu; nie określa stopnia przereagowania.
 - Zgłoszona masa składników wynosiła 1120,05 g; nie wykonano jeszcze pomiaru masy bloku.
-- Pełna ocena właściwości i potwierdzenie hipotezy wymagają zakończenia dojrzewania i zrealizowania badań.
+- Pełna ocena właściwości i weryfikacja hipotez wymagają zakończenia dojrzewania i wykonania zaplanowanych badań porównawczych.
 
 ## 10. Źródła i materiały pomocnicze
 
@@ -558,4 +603,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 
 26. ASHRAE Handbook — Fundamentals (2021), [rozdz. 4, Heat Transfer: Natural Convection](https://handbook.ashrae.org/Handbooks/F21/SI/f21_ch04/F21_Ch04_si.aspx) — mechanizm konwekcji naturalnej, opór lepkości wobec przepływu cieczy oraz rozróżnienie przewodnictwa cieplnego i wymiany ciepła przez konwekcję. Ogólna podstawa fizyczna, nie pomiar właściwości tej masy mydlanej.
 
-Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. oraz automatycznego monitoringu temperatury z 27–29.12.2026 r. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
+27. US Environmental Protection Agency, [Experiments — Measuring pH with pH Paper](https://19january2021snapshot.epa.gov/sites/static/files/2018-08/documents/how_to_perform_experiments.pdf#page=1) — orientacyjny charakter wskaźników barwnych, stosowanie skali i instrukcji producenta oraz powtarzanie pomiarów.
+28. International Organization for Standardization, [ISO 456:1973, Surface active agents — Analysis of soaps — Determination of free caustic alkali](https://www.iso.org/standard/4478.html) — przykład odrębnej metody analitycznej do oznaczania wolnych alkaliów żrących w mydle.
+
+Dane wykonania pochodzą z rzeczywistych zapisów doświadczenia z 27.12.2026 r. oraz automatycznego monitoringu temperatury z 27–29.12.2026 r. Skład próbki porównawczej z 09.08.2026 r. pochodzi z zapisów wykonawcy podanych 29.12.2026 r.; wyniki badań porównawczych nie są jeszcze dostępne. Raport nie zawiera ewidencji magazynowej, informacji handlowych ani danych osobowych. 
