@@ -114,10 +114,15 @@ notes: 'Źródło: zrzut podsumowania zamówienia użytkownika. Nie doliczać do
   Nazwy handlowe nie potwierdzają składu ani roli surowca. Publiczne dokumenty przygotowano
   w oddzielnym archiwum oczekiwanego zamówienia; dopasowanie po odbiorze.'
 documentation:
-  status: PUBLIC_DOCUMENTS_ARCHIVED_PENDING_RECEIPT
+  status: SUPPLIER_DOCUMENTS_ARCHIVED_PENDING_RECEIPT
   index: materials/orders/2026-12-23-handymade-documents/index.json
   public_pdf_count: 31
-  sds_status: ACCOUNT_LOGIN_REQUIRED
+  sds_status: ARCHIVED_FROM_ORDER_ZIP
+  sds_pdf_count: 7
+  total_pdf_count: 38
+  matched_pdf_count: 27
+  source_zip: dokumentacia-objednavka-208893.zip
+  source_zip_sha256: aef334c41edd5c8c2fe3ee7482f9b6200af3c5aa61f88ebe33da505ed2dc2295
   lot_match: SUPPLIER_CONFIRMED_PENDING_PHYSICAL_LABEL_VERIFICATION
   matched_public_pdf_count: 20
   supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md

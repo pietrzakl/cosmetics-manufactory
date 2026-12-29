@@ -28,10 +28,24 @@ Zamówienie nr **208893**. Wszystkie 7 partii i terminów są zgodne z [potwierd
 | KON111_100 | [PDF](KON111_100/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf) | [PDF](KON111_100/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf) | — | — |
 | VO344_10 | [PDF](VO344_10/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.pdf) | [PDF](VO344_10/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.pdf) | [PDF](VO344_10/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.pdf) | [PDF](VO344_10/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf) |
 
+## Dokumentacja z ZIP zamówienia — 2026-12-29
+
+Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawiera 38 plików PDF. Wszystkie 31 wcześniejszych PDF są identyczne bajtowo (SHA-256); nie duplikowano ich. Uzupełniono 7 polskich kart charakterystyki SDS na poziomie produktu, których kod i nazwę sprawdzono w treści PDF. Razem 27 dokumentów odpowiada zapowiedzianym produktom/partiom; 11 to dokumenty alternatywnych partii. Brak przypisania do faktycznie odebranych opakowań pozostaje bez zmian.
+
+| SKU | SDS | Wersja | Data aktualizacji |
+|---|---|---|---|
+| SOL010_1 | [PDF](SOL010_1/sds/282d748dcc5951ae58ee7a1d6b49eb7f98966d42dc55e5812dba24f8a3ad7245.pdf) | 1.0 | 2026-11-05 |
+| ALK005_500 | [PDF](ALK005_500/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.pdf) | 2.2 | 2026-11-05 |
+| KON111_100 | [PDF](KON111_100/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.pdf) | 2.2 | 2026-11-05 |
+| OL006_100 | [PDF](OL006_100/sds/9e4949a1f2e7255fef67bf9e5805d41c7fcfa2627e11cfbe696638dab923115f.pdf) | 2.2 | 2026-11-05 |
+| VO344_10 | [PDF](VO344_10/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf) | 4.0 | 2026-12-08 |
+| VO238_10 | [PDF](VO238_10/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.pdf) | 3.1 | 2026-11-25 |
+| VO279_10 | [PDF](VO279_10/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.pdf) | 4.1 | 2026-11-05 |
+
 ## Przy odbiorze
 
 - Odczytać fizyczne etykiety, ilości, terminy i numery partii.
 - Dopasować CoA oraz (dla zapachów) IFRA i deklarację alergenów do faktycznego numeru partii; jeśli nie pasuje, uzyskać właściwe dokumenty.
-- Pobrać karty charakterystyki (SDS/KCh) z konta HandyMade dla zakupionych produktów. Witryna wskazuje konieczność logowania; nie pobrano SDS.
+- Sprawdzić zgodność kodów produktów oraz UFI (jeśli dotyczy) na etykietach z 7 zarchiwizowanymi SDS. Nie trzeba pobierać powtórnie otrzymanych kart.
 - Fakt przyjęcia, identyfikatory RM i loty utworzyć dopiero po weryfikacji dostawy. Nie zwiększać stanu magazynowego teraz.
 - Dokumenty nie są oceną bezpieczeństwa ani zgodą na sprzedaż. HOBBY_ONLY.
