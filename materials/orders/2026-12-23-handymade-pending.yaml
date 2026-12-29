@@ -1,9 +1,12 @@
 retailer: HandyMade
-order_number: null
+order_number: '208893'
 ordered_on: null
 recorded_on: '2026-12-23'
 status: AWAITING_DELIVERY
 delivery: GLS
+shipment_status_reported: IN_TRANSIT
+shipment_status_reported_on: '2026-12-29'
+shipment_status_source: user_declaration
 subtotal_pln_gross: 196.93
 shipping_pln_gross: 31.99
 total_pln_gross: 228.92
@@ -15,6 +18,10 @@ items:
   price_pln_gross: 35.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: '12032026SZMM'
+  supplier_confirmed_expiry: '2031-12'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -25,6 +32,10 @@ items:
   price_pln_gross: 33.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: 'M250551N'
+  supplier_confirmed_expiry: '2027-05'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -35,6 +46,10 @@ items:
   price_pln_gross: 53.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: 'EVI0002840'
+  supplier_confirmed_expiry: '2029-01'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -45,6 +60,10 @@ items:
   price_pln_gross: 44.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: 'BB20261101'
+  supplier_confirmed_expiry: '2028-03'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -55,6 +74,10 @@ items:
   price_pln_gross: 11.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: '2047408195'
+  supplier_confirmed_expiry: '2028-06'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -65,6 +88,10 @@ items:
   price_pln_gross: 7.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: '20260115SF'
+  supplier_confirmed_expiry: '2028-01'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -75,6 +102,10 @@ items:
   price_pln_gross: 7.99
   supplier_lot: null
   expires_on: null
+  supplier_confirmed_lot: '260511MSM'
+  supplier_confirmed_expiry: '2028-10'
+  supplier_confirmed_expiry_precision: month
+  supplier_confirmation_on: '2026-12-29'
   received_on: null
   material_id: null
   status: AWAITING_DELIVERY
@@ -87,4 +118,6 @@ documentation:
   index: materials/orders/2026-12-23-handymade-documents/index.json
   public_pdf_count: 31
   sds_status: ACCOUNT_LOGIN_REQUIRED
-  lot_match: PENDING_PHYSICAL_LABEL_VERIFICATION
+  lot_match: SUPPLIER_CONFIRMED_PENDING_PHYSICAL_LABEL_VERIFICATION
+  matched_public_pdf_count: 20
+  supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md
