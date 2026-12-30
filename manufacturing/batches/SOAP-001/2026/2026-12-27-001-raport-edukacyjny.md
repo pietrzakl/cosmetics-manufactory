@@ -33,6 +33,7 @@ Poniższa oś czasu łączy czynności wykonane w dniu produkcji, późniejsze o
 | **Po ok. 18 h 30 min — ponowne stygnięcie** | **F + C** | W miarę zużywania reagentów moc reakcji może maleć, a oddawanie ciepła przeważać. Jednocześnie rozwija się stała struktura mydła, mogą następować przemiany fazowe lub krystalizacja. | Po ok. 20 h masa nadal była cieplejsza od otoczenia. Po ok. 40 h oba czujniki wskazywały 21,8°C. |
 | **Ok. 2 doby — rozformowanie (29.12)** | Głównie **F** (czynność mechaniczna) | Wyjęcie bloku z formy i późniejszy podział na kostki zmieniają jego kształt i dostępną powierzchnię, nie skład chemiczny. Zmydlanie może jeszcze trwać. | Blok wyjęto z formy; zmierzona masa **1075 g**. Krojenie odłożono, ponieważ według oceny wykonawcy blok wymaga dalszego obsychania. |
 | **Nieco ponad 3 doby (30.12) — kolejne ważenie bloku** | **F** — obsychanie | Woda i inne substancje lotne mogą odparowywać z rozformowanego bloku. | Masa 1065 g, o 10 g (0,9%) mniej niż po rozformowaniu. |
+| **30.12 — rozpoczęcie monitorowania wybranej kostki** | **Pomiar** | Po wydzieleniu kostki jej masa stanowi punkt odniesienia do oceny zmian podczas dalszego obsychania i dojrzewania. | Masa początkowa **113,60 g** (dzień 0 monitoringu kostki). |
 | **Od rozformowania do co najmniej 8 tygodni od formowania (21.02.2027) — dojrzewanie** | Głównie **F**, możliwe dalsze **C** | Woda odparowuje, rozwija się struktura stała kostki; pozostałe reagenty mogą jeszcze reagować, szczególnie we wcześniejszym etapie. | Plan: powtarzane ważenie tej samej kostki w porównywalnych warunkach, obserwacja twardości i zmiany masy. |
 | **Najwcześniej po planowanych 8 tygodniach — ocena i pokaz** | Pomiar właściwości, **F + C** zależnie od badania | Rozpuszczanie, tworzenie piany i emulgowanie to przede wszystkim zjawiska fizykochemiczne; reakcja jonów mydła z jonami wapnia/magnezu w twardej wodzie tworzy trudno rozpuszczalne sole (przemiana chemiczna). | Planowane badania porównawcze oraz kontrola chemiczna; czas dojrzewania nie jest samodzielnym kryterium dopuszczenia mydła do użycia. |
 
@@ -499,6 +500,14 @@ Paski uniwersalne dają przybliżony odczyt, zależny m.in. od skali, barwy pró
 
 **Ważenie podczas dojrzewania — osobna próba długoterminowa.** Wybraną kostkę szkolną ważymy po pokrojeniu i następnie np. co tydzień, zapisując datę, masę, temperaturę i — jeżeli jest dostępna — wilgotność otoczenia. Nie używamy jej do testów wymagających pobierania materiału ani namaczania. Pozwala to zbudować wykres masy lub procentowego jej ubytku wraz z upływem czasu; starsza kostka nie ma porównywalnego pomiaru początkowego.
 
+**Rzeczywiste pomiary wybranej kostki szkolnej** — dzień 0 monitoringu odpowiada 30.12.2026, nie dniowi formowania całego bloku. Masa odniesienia m₀ = 113,60 g. Kolejne wyniki będą odnosić się do tej samej kostki.
+
+| Data | Dni od pierwszego ważenia kostki | Masa [g] | Ubytek masy od m₀ [g] | Ubytek [%] |
+|---|---:|---:|---:|---:|
+| 30.12.2026 | 0 | **113,60** | 0,00 | 0,00 |
+
+Temperatury i wilgotności podczas pierwszego ważenia kostki nie podano.
+
 **Sposób zapisu i analizy**
 
 - Każde ilościowe badanie, o ile praktyczne, wykonujemy w trzech powtórzeniach z osobno odmierzonymi próbkami; zapisujemy wszystkie wyniki, średnią i zakres min–maks. Nie żądamy większej dokładności niż rozdzielczość przyrządu. W przypadku pasków porównujemy zapisane przedziały lub zgodność kategorii zamiast wyciągać pozornie dokładną średnią.
@@ -567,6 +576,7 @@ Użyć gotowego mydła w dwóch próbkach: wody destylowanej i wody o znanej wi�
 - Temperatura tłuszczów i ługu bezpośrednio przed łączeniem różniła się o 0,5°C.
 - Monitoring wykazał ponad dwugodzinne plateau przy 25,1°C, wtórne maksimum 29,6°C (wzrost o 4,5°C po ok. 18 h 20 min od formowania) oraz ponowne chłodzenie do zgodnych wskazań obu czujników (21,8°C po ok. 39 h 35 min, utrzymane przez co najmniej 30 min). Wcześniejsza chwilowa zbieżność po ok. 28,5 h była związana z przejściowym wzrostem odczytu otoczenia. Przebieg jest zgodny z egzotermicznym zmydlaniem po formowaniu; nie określa stopnia przereagowania.
 - Zgłoszona masa składników wynosiła 1120,05 g; po około dwóch dobach rozformowany blok ważył 1075 g, a po nieco ponad trzech dobach 1065 g. Różnica pomiędzy kolejnymi ważeniami to 10 g (0,9%). Nie oznacza to dokładnego oznaczenia ilości odparowanej wody.
+- 30.12.2026 rozpoczęto indywidualny monitoring wybranej kostki o masie początkowej 113,60 g.
 - Pełna ocena właściwości i weryfikacja hipotez wymagają zakończenia dojrzewania i wykonania zaplanowanych badań porównawczych.
 
 ## 10. Źródła i materiały pomocnicze
