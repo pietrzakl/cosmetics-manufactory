@@ -2,7 +2,7 @@ retailer: HandyMade
 order_number: '208893'
 ordered_on: null
 recorded_on: '2026-12-23'
-status: RECEIVED_LABELS_VERIFIED
+status: RECEIVED_INSPECTION_COMPLETE_HOBBY_ONLY
 receipt_verified_on: '2026-12-31'
 received_items_count: 7
 delivery: GLS
@@ -45,7 +45,7 @@ items:
   lot_id: RM-0048-2026-12-31-001
   label_evidence: image-1798725314387.jpg
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Mirystynian izopropylu IPM 98%
   product_code: ALK005_500
   quantity: 500
@@ -64,7 +64,7 @@ items:
   lot_id: RM-0049-2026-12-31-001
   label_evidence: ["image-1798725486840.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Pentylene Glycol ECO
   product_code: KON111_100
   quantity: 100
@@ -83,7 +83,7 @@ items:
   lot_id: RM-0050-2026-12-31-001
   label_evidence: ["image-1798725494481.jpg","image-1798725507337.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Olej arganowy tłoczony na zimno, dezodoryzowany BIO
   product_code: OL006_100
   quantity: 100
@@ -104,7 +104,7 @@ items:
   lot_id: RM-0051-2026-12-31-001
   label_evidence: ["image-1798725518459.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Olejek zapachowy Green Tea
   product_code: VO344_10
   quantity: 10
@@ -127,7 +127,7 @@ items:
   ufi_label_verified_on: '2026-12-31'
   label_evidence: ["image-1798725885390.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Olejek zapachowy kruszony melon
   product_code: VO238_10
   quantity: 10
@@ -150,7 +150,7 @@ items:
   ufi_label_verified_on: '2026-12-31'
   label_evidence: ["image-1798725869507.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
+  status: RELEASED_HOBBY_ONLY
 - name: Olejek zapachowy miodowo słodkie mango
   product_code: VO279_10
   quantity: 10
@@ -174,8 +174,8 @@ items:
   ufi_label_evidence: image-1798727645379.jpg
   label_evidence: ["image-1798725903608.jpg", "image-1798727645379.jpg"]
   label_verification: MATCH
-  status: RECEIVED_NOT_RELEASED
-notes: 'Źródło: zrzut zamówienia, potwierdzenie dostawcy, faktura oraz zdjęcia etykiet. 2026-12-31 zweryfikowano wszystkie pozycje i utworzono loty z nominalnymi ilościami. Nie potwierdzono rzeczywistej masy/objętości ani integralności opakowań. Przyjęcie nie oznacza zwolnienia jakościowego.'
+  status: RELEASED_HOBBY_ONLY
+notes: 'Źródło: zrzut zamówienia, potwierdzenie dostawcy, faktura oraz zdjęcia etykiet. 2026-12-31 zweryfikowano wszystkie pozycje i utworzono loty z nominalnymi ilościami. Nie potwierdzono rzeczywistej masy/objętości. 2026-12-31 użytkownik potwierdził idealny stan wszystkich opakowań i zabezpieczeń. Dopuszczenie do prób hobbystycznych nie oznacza oceny bezpieczeństwa produktu ani sprzedaży.'
 documentation:
   status: SUPPLIER_DOCUMENTS_ARCHIVED_LABELS_VERIFIED
   index: materials/orders/2026-12-23-handymade-documents/index.json
@@ -190,3 +190,7 @@ documentation:
   ufi_label_verification: ALL_THREE_FRAGRANCE_UFI_MATCH_SDS
   matched_public_pdf_count: 20
   supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md
+
+receipt_inspection: {"inspection_on":"2026-12-31","source":"USER_DECLARATION","quantity_packages":"MATCH","packaging_condition":"PASS","seals":"PASS","visible_contamination":"NONE_REPORTED","label_condition":"PASS","storage_conditions_confirmed":null,"quantity_measured":false,"scope":"HOBBY_ONLY","use_condition":"Przechowywanie i użycie zgodnie z dokumentacją; ocena właściwości samego surowca przy pierwszym użyciu.","release_source":"USER_CONFIRMED_PHYSICAL_INSPECTION"}
+release_on: '2026-12-31'
+receipt_inspection_ref: materials/orders/2026-12-23-handymade-documents/receipt-inspection-2026-12-31.md

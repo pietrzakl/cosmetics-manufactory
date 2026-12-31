@@ -21,11 +21,13 @@ order_reference: "208893"
 purchase_price_pln_gross: 35.99
 traceability_status: "LABEL_MATCH_SUPPLIER_CONFIRMATION"
 documentation_status: "SDS_TDS_COA_ARCHIVED"
-record_status: "RECEIVED_NOT_RELEASED"
+record_status: "RELEASED_HOBBY_ONLY"
 data_source: "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy"
 label_evidence: "image-1798725314387.jpg"
 document_refs:
   sds: "materials/documents/RM-0048/sds/282d748dcc5951ae58ee7a1d6b49eb7f98966d42dc55e5812dba24f8a3ad7245.pdf"
   tds: "materials/documents/RM-0048/tds/a78d5d9c32b750d420d276936fc876bad34286c1a5c3d3688ac3b91d591d41bd.pdf"
   coa: "materials/documents/RM-0048/coa/838fa5d7a7e16e6aa71a3bf5650b09b5447d8c57c2374ac46c361db23fbef318.pdf"
-notes: "Stan szacowany według nominalnego 1 kg; brak ważenia i potwierdzenia stanu opakowania. Termin 12/2031 na etykiecie, zgodny z CoA. Nie oznacza zwolnienia jakościowego."
+notes: "Stan szacowany według nominalnego 1 kg; brak ważenia; stan opakowania potwierdzony przez użytkownika 2026-12-31. Termin 12/2031 na etykiecie, zgodny z CoA. Dopuszczenie wewnętrzne do prób hobbystycznych, bez oceny bezpieczeństwa produktu."
+receipt_inspection: {"inspection_on":"2026-12-31","source":"USER_DECLARATION","quantity_packages":"MATCH","packaging_condition":"PASS","seals":"PASS","visible_contamination":"NONE_REPORTED","label_condition":"PASS","storage_conditions_confirmed":null,"quantity_measured":false,"scope":"HOBBY_ONLY","use_condition":"Przechowywanie i użycie zgodnie z dokumentacją; ocena właściwości samego surowca przy pierwszym użyciu.","release_source":"USER_CONFIRMED_PHYSICAL_INSPECTION"}
+release_on: "2026-12-31"

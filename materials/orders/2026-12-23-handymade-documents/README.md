@@ -48,7 +48,7 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 
 ## Przyjęcia — weryfikacja etykiet
 
-- 2026-12-31: SOL010_1, 1 kg (nominalnie), LOT 12032026SZMM, EXP 12/2031; zgodny z potwierdzeniem i CoA. [Karta surowca](../../catalog/RM-0048.yaml), [lot](../../lots/RM-0048-2026-12-31-001.yaml). Stan szacowany, bez zwolnienia do użycia. Zweryfikowano sól jako pierwszą pozycję.
+- 2026-12-31: SOL010_1, 1 kg (nominalnie), LOT 12032026SZMM, EXP 12/2031; zgodny z potwierdzeniem i CoA. [Karta surowca](../../catalog/RM-0048.yaml), [lot](../../lots/RM-0048-2026-12-31-001.yaml). Stan szacowany. Zweryfikowano sól jako pierwszą pozycję przed końcową kontrolą.
 
 - 2026-12-31: ALK005_500, 500 ml nominalnie, LOT M250551N, EXP 2027-05; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0049.yaml), [lot](../../lots/RM-0049-2026-12-31-001.yaml).
 - 2026-12-31: KON111_100, 100 ml nominalnie, LOT EVI0002840, EXP 2029-01; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0050.yaml), [lot](../../lots/RM-0050-2026-12-31-001.yaml).
@@ -57,12 +57,16 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 - 2026-12-31: VO344_10, 10 ml nominalnie, LOT 2047408195, EXP 2028-06; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0053.yaml), [lot](../../lots/RM-0053-2026-12-31-001.yaml).
 - 2026-12-31: VO279_10, 10 ml nominalnie, LOT 260511MSM, EXP 2028-10; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0054.yaml), [lot](../../lots/RM-0054-2026-12-31-001.yaml).
 
-**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości ani integralności opakowań. Wszystkie 3 UFI zapachów zgodne z SDS. Status wszystkich lotów RECEIVED_NOT_RELEASED.
+**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości. Wszystkie 3 UFI zapachów zgodne z SDS. Użytkownik potwierdził integralność opakowań 2026-12-31; status wszystkich lotów RELEASED_HOBBY_ONLY.
 
 ## Przy odbiorze
 
-- Etykiety: odczytano wszystkie 7 partii, terminy i ilości nominalne. Potwierdzić stan opakowań.
+- Etykiety: odczytano wszystkie 7 partii, terminy i ilości nominalne. Stan opakowań i zabezpieczeń potwierdzony przez użytkownika.
 - CoA, IFRA i deklaracje alergenów dopasowano do faktycznych numerów partii.
 - 2026-12-31: UFI VO238_10 (K5E0-F0HE-900P-19D5) przekazany przez użytkownika z etykiety, zgodny z SDS 3.1. UFI VO344_10 (G2Y0-50GM-N005-CJ5V) przekazany przez użytkownika z etykiety, zgodny z SDS 4.0. UFI VO279_10 (YPH0-60TP-U00Y-598T) odczytany z dodatkowego zdjęcia etykiety (image-1798727645379.jpg), zgodny z SDS 4.1. Weryfikacja UFI wszystkich trzech zapachów zakończona. Nie trzeba pobierać powtórnie otrzymanych kart.
-- Katalog i loty utworzono; stany przyjęto szacunkowo według nominalnych ilości. Bez zwolnienia jakościowego.
+- Katalog i loty utworzono; stany przyjęto szacunkowo według nominalnych ilości. Dopuszczone do prób hobbystycznych po kontroli fizycznej.
 - Dokumenty nie są oceną bezpieczeństwa ani zgodą na sprzedaż. HOBBY_ONLY.
+
+## Kontrola fizyczna i ocena dostawy — 2026-12-31
+
+[Protokół kontroli przyjęcia 7/7](receipt-inspection-2026-12-31.md). Ocena użytkownika: idealny stan przesyłki i zabezpieczeń, zapachy przyjemne, Green Tea subtelna (preferowana do delikatnych kosmetyków). Przekonująca jakość dokumentacji i wykonania dostawy. Warunki przechowywania u odbiorcy niepotwierdzone; rzeczywiste ilości niezważone. Dopuszczenie wewnętrzne HOBBY_ONLY, nie ocena bezpieczeństwa produktu.

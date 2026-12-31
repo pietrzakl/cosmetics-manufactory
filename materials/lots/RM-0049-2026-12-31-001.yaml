@@ -22,7 +22,7 @@
   "purchase_price_pln_gross": 33.99,
   "traceability_status": "LABEL_MATCH_SUPPLIER_CONFIRMATION",
   "documentation_status": "SDS_TDS_COA_ARCHIVED",
-  "record_status": "RECEIVED_NOT_RELEASED",
+  "record_status": "RELEASED_HOBBY_ONLY",
   "data_source": "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy",
   "label_evidence": [
     "image-1798725486840.jpg"
@@ -32,5 +32,20 @@
     "tds": "materials/documents/RM-0049/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.pdf",
     "sds": "materials/documents/RM-0049/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.pdf"
   },
-  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego."
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia; stan opakowania potwierdzony przez użytkownika 2026-12-31. Termin miesiąc/rok zgodny z CoA. Dopuszczenie wewnętrzne do prób hobbystycznych, bez oceny bezpieczeństwa produktu.",
+  "receipt_inspection": {
+    "inspection_on": "2026-12-31",
+    "source": "USER_DECLARATION",
+    "quantity_packages": "MATCH",
+    "packaging_condition": "PASS",
+    "seals": "PASS",
+    "visible_contamination": "NONE_REPORTED",
+    "label_condition": "PASS",
+    "storage_conditions_confirmed": null,
+    "quantity_measured": false,
+    "scope": "HOBBY_ONLY",
+    "use_condition": "Przechowywanie i użycie zgodnie z dokumentacją; ocena właściwości samego surowca przy pierwszym użyciu.",
+    "release_source": "USER_CONFIRMED_PHYSICAL_INSPECTION"
+  },
+  "release_on": "2026-12-31"
 }

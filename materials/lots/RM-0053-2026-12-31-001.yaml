@@ -22,7 +22,7 @@
   "purchase_price_pln_gross": 11.99,
   "traceability_status": "LABEL_MATCH_SUPPLIER_CONFIRMATION",
   "documentation_status": "SDS_TDS_COA_IFRA_ALLERGENS_ARCHIVED",
-  "record_status": "RECEIVED_NOT_RELEASED",
+  "record_status": "RELEASED_HOBBY_ONLY",
   "data_source": "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy",
   "label_evidence": [
     "image-1798725885390.jpg"
@@ -34,9 +34,31 @@
     "allergens": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
     "sds": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf"
   },
-  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI z etykiety przekazany przez użytkownika i zgodny z SDS.",
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia; stan opakowania potwierdzony przez użytkownika 2026-12-31. Termin miesiąc/rok zgodny z CoA. Dopuszczenie wewnętrzne do prób hobbystycznych, bez oceny bezpieczeństwa produktu. UFI z etykiety przekazany przez użytkownika i zgodny z SDS.",
   "ufi_label": "G2Y0-50GM-N005-CJ5V",
   "ufi_label_verification": "MATCH_SDS",
   "ufi_label_source": "USER_TRANSCRIPTION",
-  "ufi_label_verified_on": "2026-12-31"
+  "ufi_label_verified_on": "2026-12-31",
+  "receipt_inspection": {
+    "inspection_on": "2026-12-31",
+    "source": "USER_DECLARATION",
+    "quantity_packages": "MATCH",
+    "packaging_condition": "PASS",
+    "seals": "PASS",
+    "visible_contamination": "NONE_REPORTED",
+    "label_condition": "PASS",
+    "storage_conditions_confirmed": null,
+    "quantity_measured": false,
+    "scope": "HOBBY_ONLY",
+    "use_condition": "Przechowywanie i użycie zgodnie z dokumentacją; ocena właściwości samego surowca przy pierwszym użyciu.",
+    "release_source": "USER_CONFIRMED_PHYSICAL_INSPECTION"
+  },
+  "release_on": "2026-12-31",
+  "receipt_sensory_assessment": {
+    "assessment_on": "2026-12-31",
+    "source": "USER_DECLARATION",
+    "odor": "Przyjemny, bez wyczuwalnej nieprzyjemnej syntetycznej nuty (subiektywna ocena użytkownika).",
+    "scope": "Ocena zapachu, nie badanie czystości ani bezpieczeństwa.",
+    "intensity": "Subtelna, zdaniem użytkownika może trochę za delikatna; preferowana do delikatnych kosmetyków."
+  }
 }
