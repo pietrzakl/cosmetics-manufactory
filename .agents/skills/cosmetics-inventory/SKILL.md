@@ -48,3 +48,8 @@ Używaj zweryfikowanych publicznych HTTPS URL bez sekretów; dla brakującego do
 ## D. Rezultat
 
 Podaj ID surowca, ID lotu, aktualne saldo i jego dokładność, link do rekordu, status dokumentacji oraz brakujące dane. Dla rozliczenia podaj sumarycznie przed/zużycie/po i nierozliczone pozycje.
+
+## E. Historia i oceny dostawców
+
+- Po każdym przyjęciu, otrzymaniu dokumentów lub opinii istotnej dla oceny dostawcy uzupełnij [rejestr dostawców](../../../materials/suppliers/README.md), właściwy profil oraz datowaną ocenę w assessments/. Zastosuj [plan roboczy](../../../materials/suppliers/qualification.md) i [szablon](../../../templates/supplier-assessment.md). Jeżeli dostawca nie ma kartoteki, utwórz analogiczną strukturę i dodaj do spisu. Nie zmieniaj historycznej oceny; nowy dowód dopisz w nowym rekordzie lub jawnej korekcie.
+- Rozróżnij sprzedawcę, dystrybutora i producenta; cross-linkuj ten sam lot przy różnych rolach. Nie powielaj PDF, stanów, zakupów ani nadaj formalnej kwalifikacji. W documents/README.md aktualizuj odnośniki i braki, źródłowe dokumenty surowców nadal przechowuj według RM. Oceny sensoryczne i zakupowe nie są analizami bezpieczeństwa.

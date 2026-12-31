@@ -22,7 +22,7 @@ Jeśli szukasz konkretnej wykonanej partii (np. mydła lawendowego), zacznij od 
 - [Partie surowców i dostępność](materials/lots/) — dostawy, loty i rozchody.
 - [Dokumenty dostawców](materials/documents/) — SDS, IFRA, CoA i pozostałe dokumenty według identyfikatora surowca.
 - [Zamówienia i przyjęcia](materials/orders/).
-- [Dostawcy](materials/suppliers/) i [specyfikacje](materials/specifications/).
+- [Kartoteki dostawców i historia ocen](materials/suppliers/) i [specyfikacje](materials/specifications/).
 
 ## Stanowisko, procedury i jakość
 
