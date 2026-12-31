@@ -12,7 +12,7 @@
   "product_url": "https://www.handymade.pl/olejek-zapachowy-green-tea-10-ml/",
   "country_of_origin": "EU",
   "ufi_sds": "G2Y0-50GM-N005-CJ5V",
-  "ufi_label_verification": "NOT_FULLY_VISIBLE",
+  "ufi_label_verification": "MATCH_SDS",
   "storage": "Chłodne miejsce; temperatura pokojowa; chronić przed słońcem, szczelnie zamknąć (TDS).",
   "clp_classification": "Acute Tox. 4 (doustnie) H302; Skin Sens. 1 H317; Aquatic Chronic 2 H411; Aquatic Acute 1 H400 według SDS 4.0.",
   "specification_ref": null,
@@ -35,5 +35,8 @@
     "allergens": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
     "sds": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf"
   },
-  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI z SDS, nieczytelny na zdjęciu; dopasowanie UFI pozostaje do sprawdzenia. Dokumentacja nie stanowi zwolnienia do użycia."
+  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI z etykiety przekazany przez użytkownika, zgodny z SDS. Dokumentacja nie stanowi zwolnienia do użycia.",
+  "ufi_label": "G2Y0-50GM-N005-CJ5V",
+  "ufi_label_source": "USER_TRANSCRIPTION",
+  "ufi_label_verified_on": "2026-12-31"
 }

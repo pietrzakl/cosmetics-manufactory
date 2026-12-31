@@ -34,5 +34,9 @@
     "allergens": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
     "sds": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf"
   },
-  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI nie w pełni widoczny na zdjęciu."
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI z etykiety przekazany przez użytkownika i zgodny z SDS.",
+  "ufi_label": "G2Y0-50GM-N005-CJ5V",
+  "ufi_label_verification": "MATCH_SDS",
+  "ufi_label_source": "USER_TRANSCRIPTION",
+  "ufi_label_verified_on": "2026-12-31"
 }

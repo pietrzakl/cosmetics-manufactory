@@ -121,6 +121,10 @@ items:
   received_on: '2026-12-31'
   material_id: RM-0053
   lot_id: RM-0053-2026-12-31-001
+  ufi_label: G2Y0-50GM-N005-CJ5V
+  ufi_label_verification: MATCH_SDS
+  ufi_label_source: USER_TRANSCRIPTION
+  ufi_label_verified_on: '2026-12-31'
   label_evidence: ["image-1798725885390.jpg"]
   label_verification: MATCH
   status: RECEIVED_NOT_RELEASED
@@ -178,6 +182,6 @@ documentation:
   source_zip: dokumentacia-objednavka-208893.zip
   source_zip_sha256: aef334c41edd5c8c2fe3ee7482f9b6200af3c5aa61f88ebe33da505ed2dc2295
   lot_match: ALL_SEVEN_LABEL_LOTS_MATCH
-  ufi_label_verification: PENDING_FULL_UFI_FOR_GREEN_TEA_AND_HONEY_MANGO
+  ufi_label_verification: PENDING_FULL_UFI_FOR_HONEY_MANGO
   matched_public_pdf_count: 20
   supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md

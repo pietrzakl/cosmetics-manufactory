@@ -682,7 +682,10 @@
         "image-1798725885390.jpg"
       ],
       "label_verification": "MATCH",
-      "ufi_label_verification": "NOT_FULLY_VISIBLE"
+      "ufi_label_verification": "MATCH_SDS",
+      "ufi_label": "G2Y0-50GM-N005-CJ5V",
+      "ufi_label_source": "USER_TRANSCRIPTION",
+      "ufi_label_verified_on": "2026-12-31"
     }
   ],
   "document_count": 38,
@@ -713,5 +716,5 @@
   },
   "receipt_verified_items": 7,
   "receipt_verified_on": "2026-12-31",
-  "ufi_label_verification": "PENDING_FULL_UFI_FOR_GREEN_TEA_AND_HONEY_MANGO"
+  "ufi_label_verification": "PENDING_FULL_UFI_FOR_HONEY_MANGO"
 }
