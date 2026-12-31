@@ -25,7 +25,8 @@
   "record_status": "RECEIVED_NOT_RELEASED",
   "data_source": "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy",
   "label_evidence": [
-    "image-1798725903608.jpg"
+    "image-1798725903608.jpg",
+    "image-1798727645379.jpg"
   ],
   "document_refs": {
     "coa": "materials/documents/RM-0054/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.pdf",
@@ -34,5 +35,10 @@
     "allergens": "materials/documents/RM-0054/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
     "sds": "materials/documents/RM-0054/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.pdf"
   },
-  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI nie w pełni widoczny na zdjęciu."
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI odczytany z dodatkowego zdjęcia etykiety i zgodny z SDS.",
+  "ufi_label": "YPH0-60TP-U00Y-598T",
+  "ufi_label_verification": "MATCH_SDS",
+  "ufi_label_source": "USER_LABEL_PHOTO",
+  "ufi_label_verified_on": "2026-12-31",
+  "ufi_label_evidence": "image-1798727645379.jpg"
 }

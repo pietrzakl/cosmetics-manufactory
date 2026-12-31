@@ -12,7 +12,7 @@
   "product_url": "https://www.handymade.pl/olejek-zapachowy-miodowo-slodkie-mango-10-ml/",
   "country_of_origin": "EU",
   "ufi_sds": "YPH0-60TP-U00Y-598T",
-  "ufi_label_verification": "NOT_FULLY_VISIBLE",
+  "ufi_label_verification": "MATCH_SDS",
   "storage": "Suche, czyste miejsce; 5–30 °C; szczelnie zamknięte; chronić przed słońcem i ciepłem (TDS).",
   "clp_classification": "Skin Sens. 1 H317; Eye Irrit. 2 H319; Aquatic Chronic 3 H412 według SDS 4.1.",
   "specification_ref": null,
@@ -35,5 +35,9 @@
     "allergens": "materials/documents/RM-0054/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
     "sds": "materials/documents/RM-0054/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.pdf"
   },
-  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI z SDS, nieczytelny na zdjęciu; dopasowanie UFI pozostaje do sprawdzenia. Dokumentacja nie stanowi zwolnienia do użycia."
+  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI odczytany z dodatkowego zdjęcia etykiety, zgodny z SDS. Dokumentacja nie stanowi zwolnienia do użycia.",
+  "ufi_label": "YPH0-60TP-U00Y-598T",
+  "ufi_label_source": "USER_LABEL_PHOTO",
+  "ufi_label_verified_on": "2026-12-31",
+  "ufi_label_evidence": "image-1798727645379.jpg"
 }

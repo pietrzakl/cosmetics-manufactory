@@ -57,12 +57,12 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 - 2026-12-31: VO344_10, 10 ml nominalnie, LOT 2047408195, EXP 2028-06; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0053.yaml), [lot](../../lots/RM-0053-2026-12-31-001.yaml).
 - 2026-12-31: VO279_10, 10 ml nominalnie, LOT 260511MSM, EXP 2028-10; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0054.yaml), [lot](../../lots/RM-0054-2026-12-31-001.yaml).
 
-**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości, integralności opakowań ani pełnego UFI Honey Mango. Status wszystkich lotów RECEIVED_NOT_RELEASED.
+**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości ani integralności opakowań. Wszystkie 3 UFI zapachów zgodne z SDS. Status wszystkich lotów RECEIVED_NOT_RELEASED.
 
 ## Przy odbiorze
 
 - Etykiety: odczytano wszystkie 7 partii, terminy i ilości nominalne. Potwierdzić stan opakowań.
 - CoA, IFRA i deklaracje alergenów dopasowano do faktycznych numerów partii.
-- 2026-12-31: UFI VO238_10 (K5E0-F0HE-900P-19D5) przekazany przez użytkownika z etykiety, zgodny z SDS 3.1. UFI VO344_10 (G2Y0-50GM-N005-CJ5V) przekazany przez użytkownika z etykiety, zgodny z SDS 4.0. Do sprawdzenia pozostaje UFI Honey Mango. Nie trzeba pobierać powtórnie otrzymanych kart.
+- 2026-12-31: UFI VO238_10 (K5E0-F0HE-900P-19D5) przekazany przez użytkownika z etykiety, zgodny z SDS 3.1. UFI VO344_10 (G2Y0-50GM-N005-CJ5V) przekazany przez użytkownika z etykiety, zgodny z SDS 4.0. UFI VO279_10 (YPH0-60TP-U00Y-598T) odczytany z dodatkowego zdjęcia etykiety (image-1798727645379.jpg), zgodny z SDS 4.1. Weryfikacja UFI wszystkich trzech zapachów zakończona. Nie trzeba pobierać powtórnie otrzymanych kart.
 - Katalog i loty utworzono; stany przyjęto szacunkowo według nominalnych ilości. Bez zwolnienia jakościowego.
 - Dokumenty nie są oceną bezpieczeństwa ani zgodą na sprzedaż. HOBBY_ONLY.

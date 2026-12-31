@@ -167,7 +167,12 @@ items:
   received_on: '2026-12-31'
   material_id: RM-0054
   lot_id: RM-0054-2026-12-31-001
-  label_evidence: ["image-1798725903608.jpg"]
+  ufi_label: YPH0-60TP-U00Y-598T
+  ufi_label_verification: MATCH_SDS
+  ufi_label_source: USER_LABEL_PHOTO
+  ufi_label_verified_on: '2026-12-31'
+  ufi_label_evidence: image-1798727645379.jpg
+  label_evidence: ["image-1798725903608.jpg", "image-1798727645379.jpg"]
   label_verification: MATCH
   status: RECEIVED_NOT_RELEASED
 notes: 'Źródło: zrzut zamówienia, potwierdzenie dostawcy, faktura oraz zdjęcia etykiet. 2026-12-31 zweryfikowano wszystkie pozycje i utworzono loty z nominalnymi ilościami. Nie potwierdzono rzeczywistej masy/objętości ani integralności opakowań. Przyjęcie nie oznacza zwolnienia jakościowego.'
@@ -182,6 +187,6 @@ documentation:
   source_zip: dokumentacia-objednavka-208893.zip
   source_zip_sha256: aef334c41edd5c8c2fe3ee7482f9b6200af3c5aa61f88ebe33da505ed2dc2295
   lot_match: ALL_SEVEN_LABEL_LOTS_MATCH
-  ufi_label_verification: PENDING_FULL_UFI_FOR_HONEY_MANGO
+  ufi_label_verification: ALL_THREE_FRAGRANCE_UFI_MATCH_SDS
   matched_public_pdf_count: 20
   supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md

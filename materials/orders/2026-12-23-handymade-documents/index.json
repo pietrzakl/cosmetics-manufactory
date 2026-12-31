@@ -482,10 +482,15 @@
       "material_id": "RM-0054",
       "lot_id": "RM-0054-2026-12-31-001",
       "label_evidence": [
-        "image-1798725903608.jpg"
+        "image-1798725903608.jpg",
+        "image-1798727645379.jpg"
       ],
       "label_verification": "MATCH",
-      "ufi_label_verification": "NOT_FULLY_VISIBLE"
+      "ufi_label_verification": "MATCH_SDS",
+      "ufi_label": "YPH0-60TP-U00Y-598T",
+      "ufi_label_source": "USER_LABEL_PHOTO",
+      "ufi_label_verified_on": "2026-12-31",
+      "ufi_label_evidence": "image-1798727645379.jpg"
     },
     {
       "product_code": "KON111_100",
@@ -716,5 +721,5 @@
   },
   "receipt_verified_items": 7,
   "receipt_verified_on": "2026-12-31",
-  "ufi_label_verification": "PENDING_FULL_UFI_FOR_HONEY_MANGO"
+  "ufi_label_verification": "ALL_THREE_FRAGRANCE_UFI_MATCH_SDS"
 }
