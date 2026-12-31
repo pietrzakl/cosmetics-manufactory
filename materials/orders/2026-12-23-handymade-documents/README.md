@@ -42,6 +42,10 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 | VO238_10 | [PDF](VO238_10/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.pdf) | 3.1 | 2026-11-25 |
 | VO279_10 | [PDF](VO279_10/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.pdf) | 4.1 | 2026-11-05 |
 
+## Faktura — uzgodnienie 2026-12-31
+
+[FV2026-7817](invoice-FV2026-7817.md): 7/7 pozycji zgodnych z zamówieniem, 228,92 PLN brutto, zapłacono według faktury. Oryginał pozostaje poza GH. Data dostawy z faktury nie potwierdza fizycznego odbioru. Partia oleju arganowego BB20261101 jest dodatkowo potwierdzona na fakturze.
+
 ## Przy odbiorze
 
 - Odczytać fizyczne etykiety, ilości, terminy i numery partii.

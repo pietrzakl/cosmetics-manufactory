@@ -10,12 +10,27 @@ shipment_status_source: user_declaration
 subtotal_pln_gross: 196.93
 shipping_pln_gross: 31.99
 total_pln_gross: 228.92
+invoice:
+  number: FV2026-7817
+  issued_on: '2026-12-29'
+  supply_date_declared_on_invoice: '2026-12-29'
+  payment_status_on_invoice: PAID
+  net_pln: 186.11
+  vat_rate_percent: 23
+  vat_pln: 42.81
+  gross_pln: 228.92
+  shipping_pln_net: 26.01
+  document_source: user_provided_pdf
+  document_sha256: ef31f424288f118bc8d3191de8ed189025d36f86d9cf0537a8cd6ab2f6f6e06f
+  reconciled_on: '2026-12-31'
+  evidence: materials/orders/2026-12-23-handymade-documents/invoice-FV2026-7817.md
 items:
 - name: Sól z Morza Martwego
   product_code: SOL010_1
   quantity: 1000
   unit: g
   price_pln_gross: 35.99
+  invoice_unit_price_pln_net: 29.26
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: '12032026SZMM'
@@ -30,6 +45,7 @@ items:
   quantity: 500
   unit: ml
   price_pln_gross: 33.99
+  invoice_unit_price_pln_net: 27.63
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: 'M250551N'
@@ -44,6 +60,7 @@ items:
   quantity: 100
   unit: ml
   price_pln_gross: 53.99
+  invoice_unit_price_pln_net: 43.89
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: 'EVI0002840'
@@ -58,9 +75,12 @@ items:
   quantity: 100
   unit: ml
   price_pln_gross: 44.99
+  invoice_unit_price_pln_net: 36.58
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: 'BB20261101'
+  invoice_confirmed_lot: 'BB20261101'
+  invoice_organic_control_code: SK-BIO-003
   supplier_confirmed_expiry: '2028-03'
   supplier_confirmed_expiry_precision: month
   supplier_confirmation_on: '2026-12-29'
@@ -72,6 +92,7 @@ items:
   quantity: 10
   unit: ml
   price_pln_gross: 11.99
+  invoice_unit_price_pln_net: 9.75
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: '2047408195'
@@ -86,6 +107,7 @@ items:
   quantity: 10
   unit: ml
   price_pln_gross: 7.99
+  invoice_unit_price_pln_net: 6.50
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: '20260115SF'
@@ -100,6 +122,7 @@ items:
   quantity: 10
   unit: ml
   price_pln_gross: 7.99
+  invoice_unit_price_pln_net: 6.50
   supplier_lot: null
   expires_on: null
   supplier_confirmed_lot: '260511MSM'
