@@ -20,7 +20,7 @@ ingredients:
   - {phase: B, material_id: RM-0011, name: "Guma ksantanowa", percent: 0.26, target_g: 0.13}
   - {phase: C, material_id: RM-0009, name: "Octan tokoferolu", percent: 0.5, target_g: 0.25}
   - {phase: C, material_id: RM-0008, name: "FEOG", percent: 1, target_g: 0.5, notes: "Warunkowa dawka z wcześniejszego planu; sprawdzić specyfikację i zalecenia konkretnego FEOG."}
-  - {phase: C, material_id: RM-0044, name: "Kompozycja zapachowa Kokos", percent: 0.1, target_g: 0.05, planned_lot: RM-0044-2026-12-23-001, notes: "HOLD_PENDING_CLARIFICATION — nie używać do czasu wyjaśnienia rozbieżności SDS i weryfikacji IFRA dla zamierzonego zastosowania leave-on."}
+  - {phase: C, material_id: RM-0044, name: "Kompozycja zapachowa Kokos", percent: 0.1, target_g: 0.05, planned_lot: RM-0044-2026-12-23-001, notes: "RELEASED_HOBBY_ONLY — zwolnienie wewnętrznej blokady 2026-12-31; rozbieżność SDS otwarta, przed zastosowaniem zweryfikować IFRA dla zamierzonego użycia leave-on."}
 ph_adjustment:
   material_id: RM-0034
   target_g: null
@@ -33,6 +33,6 @@ process:
   - "Poniżej 40°C dodać fazę C po potwierdzeniu zgodności surowców. Przy 30–35°C krótko napowietrzyć mechanicznie; ocenić stabilność i zanotować metodę."
   - "Po schłodzeniu zmierzyć pH, skorygować tylko w razie potrzeby, bilansować wodą do 50 g; zapisać rzeczywiste wartości. Sprawdzić pH i wygląd ponownie po 24 h."
 pending:
-  - "Kokos pozostaje HOLD_PENDING_CLARIFICATION; nie wykonywać wariantu zapachowego przed wyjaśnieniem dokumentacji. Ustalić przeznaczenie (twarz vs ciało) i właściwą kategorię IFRA; dane 5A dla ciała nie przesądzają limitu dla twarzy."
+  - "Kokos zwolniony do prób HOBBY_ONLY decyzją użytkownika 2026-12-31; rozbieżność SDS nadal otwarta. Przed zastosowaniem ustalić przeznaczenie (twarz vs ciało), zweryfikować właściwą kategorię IFRA i dawkę; dane 5A dla ciała nie przesądzają limitu dla twarzy."
   - "Potwierdzić czystość i wariant surowców, zakres stosowania FEOG, łączną dawkę phenoxyethanolu oraz kompatybilność opakowania. Krem z wodą wymaga odpowiedniej ochrony mikrobiologicznej; bez badań nie deklarować trwałości."
   - "50 ml to cel napełnienia, nie potwierdzona objętość 50 g. Kontrola pH, stabilności, rozwarstwienia, konsystencji i ocena mikrobiologiczna pozostają otwarte."

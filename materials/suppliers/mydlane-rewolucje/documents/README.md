@@ -1,6 +1,6 @@
 # Mydlane Rewolucje — indeks dokumentacji
 
-Zamówienie 94286, [przyjęcie 23.12.2026](../../../orders/2026-12-23-intake.md). Stan rekordów 2026-12-31, bez dodatkowego uzyskania dokumentów.
+Zamówienie 94286, [przyjęcie 23.12.2026](../../../orders/2026-12-23-intake.md). Stan rekordów 2026-12-31, bez dodatkowego uzyskania dokumentów. [Zwolnienie dwóch lotów do prób hobbystycznych](../assessments/2026-12-31-hobby-release.md) nie zmienia statusów dokumentacji w tabeli.
 
 | Surowiec/katalog | LOT dostawcy | Zarchiwizowane dokumenty | Stan dokumentacji | Rekord |
 |---|---|---|---|---|

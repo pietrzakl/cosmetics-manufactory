@@ -13,7 +13,7 @@ ingredients:
   - {material_id: RM-0048, name: "Sól z Morza Martwego", percent: 65, target_g: 130, planned_lot: RM-0048-2026-12-31-001}
   - {material_id: RM-0049, name: "IPM", percent: 20.8, target_g: 41.6, planned_lot: RM-0049-2026-12-31-001}
   - {material_id: RM-0022, name: "Olej rycynowy", percent: 4, target_g: 8}
-  - {material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 5, target_g: 10, notes: "Preferowany wariant po wyjaśnieniu identyfikowalności dostawy; nie przyjmować równoważności z RM-0019 bez potwierdzenia."}
+  - {material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 5, target_g: 10, planned_lot: RM-0047-2026-12-23-001, notes: "RELEASED_HOBBY_ONLY — decyzja użytkownika 2026-12-31; brak LOT dostawcy otwarty. Nie przyjmować równoważności z RM-0019 bez potwierdzenia."}
   - {material_id: RM-0013, name: "Olej jojoba", percent: 2, target_g: 4}
   - {material_id: RM-0051, name: "Olej arganowy dezodoryzowany BIO", percent: 2, target_g: 4, planned_lot: RM-0051-2026-12-31-001}
   - {material_id: RM-0038, name: "Miks naturalnych tokoferoli", percent: 0.2, target_g: 0.4, notes: "Przeciwutleniacz fazy olejowej; nie konserwant mikrobiologiczny."}
@@ -30,5 +30,5 @@ quality_controls:
   - "Kontrolować ryzyko wprowadzenia wody przy pobieraniu w łazience; suche narzędzie i opakowanie ograniczające kontakt z wodą. Bez danych aktywności wody i badań nie deklarować trwałości mikrobiologicznej."
 pending:
   - "Potwierdzić przydatność lotów, granulację soli i właściwą kategorię IFRA dla peelingu spłukiwanego; karta RM-0042 podaje ogólną kategorię 9 (100%), nie zalecaną dawkę; lot RECEIVED_NOT_RELEASED."
-  - "Zweryfikować status wybranego oleju migdałowego i pozostałych surowców; brak automatycznego zwolnienia do użycia."
+  - "Olej migdałowy zwolniony do prób HOBBY_ONLY decyzją użytkownika 2026-12-31; brak LOT dostawcy i CoA nadal otwarty. Zweryfikować przydatność pozostałych surowców."
   - "Zmierzyć objętość i ocenić konsystencję; ewentualną korektę zapisać jako odrębny draft."

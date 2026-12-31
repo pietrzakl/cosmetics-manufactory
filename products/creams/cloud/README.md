@@ -4,7 +4,7 @@ Produkt: [CREAM-001](product.yaml) · Draft [0.1.0](drafts/2026-12-31-coconut.ya
 
 **Cel napełnienia: 50 ml; wsad próbny: 50 g.** Objętość wymaga pomiaru, nie wynika automatycznie z masy.
 
-**Wstrzymane wykonanie wersji zapachowej** — lot Kokos ma status HOLD_PENDING_CLARIFICATION; wyjaśnić rozbieżność SDS i właściwą klasę IFRA.
+**Zwolnienie lotu do prób HOBBY_ONLY** — [decyzja 2026-12-31](../../../materials/suppliers/mydlane-rewolucje/assessments/2026-12-31-hobby-release.md); rozbieżność SDS pozostaje otwarta, przed zastosowaniem zweryfikować właściwą klasę IFRA i dawkę.
 
 | Faza | Surowiec | ID | Planowany lot (jeśli wskazany) | g | % |
 |---|---|---|---|---:|---:|
@@ -33,7 +33,7 @@ Docelowe pH 5.0–5.5; [RM-0034](../../../materials/catalog/RM-0034.yaml) q.s., 
 
 ## Przed wykonaniem
 
-- Kokos pozostaje HOLD_PENDING_CLARIFICATION; nie wykonywać wariantu zapachowego przed wyjaśnieniem dokumentacji. Ustalić przeznaczenie (twarz vs ciało) i właściwą kategorię IFRA; dane 5A dla ciała nie przesądzają limitu dla twarzy.
+- Kokos zwolniony do prób HOBBY_ONLY decyzją użytkownika 2026-12-31; rozbieżność SDS nadal otwarta. Przed zastosowaniem ustalić przeznaczenie (twarz vs ciało), zweryfikować właściwą kategorię IFRA i dawkę; dane 5A dla ciała nie przesądzają limitu dla twarzy.
 - Potwierdzić czystość i wariant surowców, zakres stosowania FEOG, łączną dawkę phenoxyethanolu oraz kompatybilność opakowania. Krem z wodą wymaga odpowiedniej ochrony mikrobiologicznej; bez badań nie deklarować trwałości.
 - 50 ml to cel napełnienia, nie potwierdzona objętość 50 g. Kontrola pH, stabilności, rozwarstwienia, konsystencji i ocena mikrobiologiczna pozostają otwarte.
 

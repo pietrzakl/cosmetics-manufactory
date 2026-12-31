@@ -15,7 +15,7 @@ ingredients:
   - {phase: A, material_id: RM-0001, name: "Gliceryna", percent: 2, target_g: 8}
   - {phase: B, material_id: RM-0041, name: "BTMS 25", percent: 8, target_g: 32, planned_lot: RM-0041-2026-12-23-001, notes: "Kandydat na podstawie aktualnego magazynu; wariant historycznego RM-0007 niepotwierdzony, nie mieszać lotów ani nie zakładać równoważności. Zweryfikować zawartość aktywną i zalecany zakres użycia."}
   - {phase: B, material_id: RM-0013, name: "Olej jojoba", percent: 2, target_g: 8}
-  - {phase: B, material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 2, target_g: 8, notes: "Wybór warunkowy po wyjaśnieniu identyfikowalności; nie zastępować RM-0019 bez zapisu."}
+  - {phase: B, material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 2, target_g: 8, planned_lot: RM-0047-2026-12-23-001, notes: "RELEASED_HOBBY_ONLY — decyzja użytkownika 2026-12-31; brak LOT dostawcy otwarty. Nie zastępować RM-0019 bez zapisu."}
   - {phase: B, material_id: RM-0039, name: "Lanolina bezwodna EP9", percent: 0.5, target_g: 2, planned_lot: RM-0039-2026-12-23-001, notes: "Warunkowo po pozyskaniu dokumentacji i weryfikacji przydatności."}
   - {phase: C, material_id: RM-0015, name: "D-Pantenol (surowiec handlowy)", percent: 2, target_g: 8, notes: "Nie jest to 2% substancji aktywnej; stężenie roztworu niepotwierdzone."}
   - {phase: C, material_id: RM-0016, name: "Jedwab hydrolizowany", percent: 1, target_g: 4, notes: "Wybrać i potwierdzić lot; nie utożsamiać LEGACY z nową dostawą, sprawdzić zawartość konserwantów w surowcu."}
@@ -34,5 +34,5 @@ process:
   - "Zapisać rzeczywisty pH, wygląd i konsystencję po 24 h; ocenić poślizg i rozczesywanie na mokro i po wyschnięciu dopiero po właściwej kontroli."
 pending:
   - "BTMS 25: dostępność 109 g łącznie dla dwóch odrębnych surowców nie dowodzi salda ani równoważności odmian. Zweryfikować i odważyć konkretny lot; dokumentacja RM-0041 oczekuje."
-  - "Potwierdzić dokumentację konserwantu, lanoliny, oleju migdałowego, jedwabiu i klasy IFRA Róża dla odżywki spłukiwanej (katalog dokumentuje ogólną kat. 9 19,767%, bez potwierdzenia aktualności/przypisania i zastosowania)."
+  - "Olej migdałowy zwolniony do prób HOBBY_ONLY; brak LOT i CoA nadal otwarty. Potwierdzić dokumentację konserwantu, lanoliny, jedwabiu i klasy IFRA Róża dla odżywki spłukiwanej (katalog dokumentuje ogólną kat. 9 19,767%, bez potwierdzenia aktualności/przypisania i zastosowania)."
   - "Kontrola pH, stabilności i skuteczności ochrony mikrobiologicznej; brak deklaracji terminu przydatności. 400 ml potwierdzić pomiarem napełnienia."
