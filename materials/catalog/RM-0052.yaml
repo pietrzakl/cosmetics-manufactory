@@ -12,7 +12,7 @@
   "product_url": "https://www.handymade.pl/olejek-zapachowy-kruszony-melon-10-ml/",
   "country_of_origin": "EU",
   "ufi_sds": "K5E0-F0HE-900P-19D5",
-  "ufi_label_verification": "NOT_FULLY_VISIBLE",
+  "ufi_label_verification": "MATCH_SDS",
   "storage": "Suche, czyste miejsce; temperatura pokojowa; szczelnie zamknięte; chronić przed słońcem i ciepłem (TDS).",
   "clp_classification": "Nie sklasyfikowano jako niebezpieczny według SDS 3.1; EUH208 (melonal).",
   "specification_ref": null,
@@ -35,5 +35,8 @@
     "allergens": "materials/documents/RM-0052/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.pdf",
     "sds": "materials/documents/RM-0052/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.pdf"
   },
-  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI z SDS, nieczytelny na zdjęciu; dopasowanie UFI pozostaje do sprawdzenia. Dokumentacja nie stanowi zwolnienia do użycia."
+  "notes": "INCI, nazwa, lot i termin z etykiety, IFRA i alergeny właściwe dla partii. Pełny UFI z etykiety przekazany przez użytkownika, zgodny z SDS. Dokumentacja nie stanowi zwolnienia do użycia.",
+  "ufi_label": "K5E0-F0HE-900P-19D5",
+  "ufi_label_source": "USER_TRANSCRIPTION",
+  "ufi_label_verified_on": "2026-12-31"
 }

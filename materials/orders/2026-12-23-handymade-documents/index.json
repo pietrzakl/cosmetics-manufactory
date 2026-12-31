@@ -310,7 +310,10 @@
         "image-1798725869507.jpg"
       ],
       "label_verification": "MATCH",
-      "ufi_label_verification": "NOT_FULLY_VISIBLE"
+      "ufi_label_verification": "MATCH_SDS",
+      "ufi_label": "K5E0-F0HE-900P-19D5",
+      "ufi_label_source": "USER_TRANSCRIPTION",
+      "ufi_label_verified_on": "2026-12-31"
     },
     {
       "product_code": "SOL010_1",
@@ -710,5 +713,5 @@
   },
   "receipt_verified_items": 7,
   "receipt_verified_on": "2026-12-31",
-  "ufi_label_verification": "PENDING_FULL_UFI_FOR_FRAGRANCES"
+  "ufi_label_verification": "PENDING_FULL_UFI_FOR_GREEN_TEA_AND_HONEY_MANGO"
 }

@@ -57,12 +57,12 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 - 2026-12-31: VO344_10, 10 ml nominalnie, LOT 2047408195, EXP 2028-06; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0053.yaml), [lot](../../lots/RM-0053-2026-12-31-001.yaml).
 - 2026-12-31: VO279_10, 10 ml nominalnie, LOT 260511MSM, EXP 2028-10; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0054.yaml), [lot](../../lots/RM-0054-2026-12-31-001.yaml).
 
-**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości, integralności opakowań ani pełnych UFI zapachów na zdjęciach. Status wszystkich lotów RECEIVED_NOT_RELEASED.
+**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości, integralności opakowań ani pełnych UFI Green Tea i Honey Mango na zdjęciach. Status wszystkich lotów RECEIVED_NOT_RELEASED.
 
 ## Przy odbiorze
 
 - Etykiety: odczytano wszystkie 7 partii, terminy i ilości nominalne. Potwierdzić stan opakowań.
 - CoA, IFRA i deklaracje alergenów dopasowano do faktycznych numerów partii.
-- Sprawdzić zgodność kodów produktów oraz UFI (jeśli dotyczy) na etykietach z 7 zarchiwizowanymi SDS. Nie trzeba pobierać powtórnie otrzymanych kart.
+- 2026-12-31: UFI VO238_10 (K5E0-F0HE-900P-19D5) przekazany przez użytkownika z etykiety, zgodny z SDS 3.1. Do sprawdzenia pozostają UFI Green Tea i Honey Mango. Nie trzeba pobierać powtórnie otrzymanych kart.
 - Katalog i loty utworzono; stany przyjęto szacunkowo według nominalnych ilości. Bez zwolnienia jakościowego.
 - Dokumenty nie są oceną bezpieczeństwa ani zgodą na sprzedaż. HOBBY_ONLY.
