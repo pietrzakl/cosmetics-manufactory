@@ -1,16 +1,10 @@
 # Kule kąpielowe
 
-## Wykonane partie
+| Produkt | Receptura i historia partii |
+|---|---|
+| [BATH-001](rose-shea/product.yaml) | [Rose & Shea Premium — kule kąpielowe z SCI](rose-shea/README.md) |
+| [BATH-002](shea-coconut/product.yaml) | [Shea & Coconut — kule kąpielowe bez SCI](shea-coconut/README.md) |
 
-**[Spis partii kul kąpielowych z nazwami wariantów i dziennikami produkcji](../../manufacturing/batches/README.md#kule-kąpielowe-bath-001)**
+Receptury są szkicami rozwojowymi; nie stanowią formalnego zatwierdzenia.
 
-W dziennikach znajdują się rzeczywiste naważki, przebieg produkcji oraz obserwacje i testy.
-
-## Receptury robocze
-
-- [Rose & Shea Premium — 2026-12-06](drafts/2026-12-06-rose-shea-premium.yaml).
-- [Shea & Coconut bez SCI — 2026-12-19](drafts/2026-12-19-shea-coconut-no-sci.yaml).
-
-Receptury są szkicami rozwojowymi; nie stanowią formalnego zatwierdzenia do produkcji komercyjnej.
-
-[Powrót do strony głównej](../../README.md)
+[Spis partii produkcyjnych](../../manufacturing/batches/README.md) · [Powrót](../../README.md)

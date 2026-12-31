@@ -1,0 +1,38 @@
+name: "Krem chmurka O/W — Kokos"
+product_id: CREAM-001
+draft_version: "0.1.0"
+date: "2026-12-31"
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: total_formula
+target_fill_ml: 50
+pilot_total_g: 50
+volume_note: "50 g to nominalna masa próbna. Napowietrzenie zmienia gęstość; objętość 50 ml potwierdzić przez pomiar napełnienia po ustabilizowaniu konsystencji, następnie ewentualnie przeskalować."
+source: "Wcześniejsza chmurka 100 g (30.03.2026): oliwa 8%, shea 4%, kakao 2%, SOHO 4%, Olivem 1000 5%, gliceryna 3%, ksantan 0,2–0,3%, octan tokoferolu 0,5%, konserwant 1%; wcześniejsza woda 70 g była niepełnym bilansem. Wariant 50 g z FEOG, ksantan 0,26%, aromat 0,1% jako nowa warunkowa propozycja, woda do pełnej masy."
+ingredients:
+  - {phase: A, material_id: RM-0033, name: "Oliwa z oliwek", percent: 8, target_g: 4}
+  - {phase: A, material_id: RM-0020, name: "Masło shea", percent: 4, target_g: 2}
+  - {phase: A, material_id: RM-0021, name: "Masło kakaowe", percent: 2, target_g: 1}
+  - {phase: A, material_id: RM-0035, name: "Olej słonecznikowy HO", percent: 4, target_g: 2, notes: "Tożsamość SOHO do potwierdzenia."}
+  - {phase: A, material_id: RM-0010, name: "Olivem 1000", percent: 5, target_g: 2.5}
+  - {phase: B, material_id: null, name: "Woda destylowana", percent: 72.14, target_g: 36.07, notes: "Wartość przed korektą pH; woda do 50 g minus masa roztworu korektora."}
+  - {phase: B, material_id: RM-0001, name: "Gliceryna", percent: 3, target_g: 1.5}
+  - {phase: B, material_id: RM-0011, name: "Guma ksantanowa", percent: 0.26, target_g: 0.13}
+  - {phase: C, material_id: RM-0009, name: "Octan tokoferolu", percent: 0.5, target_g: 0.25}
+  - {phase: C, material_id: RM-0008, name: "FEOG", percent: 1, target_g: 0.5, notes: "Warunkowa dawka z wcześniejszego planu; sprawdzić specyfikację i zalecenia konkretnego FEOG."}
+  - {phase: C, material_id: RM-0044, name: "Kompozycja zapachowa Kokos", percent: 0.1, target_g: 0.05, planned_lot: RM-0044-2026-12-23-001, notes: "HOLD_PENDING_CLARIFICATION — nie używać do czasu wyjaśnienia rozbieżności SDS i weryfikacji IFRA dla zamierzonego zastosowania leave-on."}
+ph_adjustment:
+  material_id: RM-0034
+  target_g: null
+  target_ph: [5.0, 5.5]
+  notes: "Proponowane pH do potwierdzenia z dokumentacją konserwantu i emulgatora. Do korekty stosować rozcieńczony, zważony roztwór kwasu po pomiarze, nie odmierzać stężonego kwasu kroplami; masa roztworu zastępuje równą masę wody."
+process:
+  - "Przygotować czyste stanowisko i zdezynfekowane, suche naczynia; skontrolować wagę i miernik pH."
+  - "Faza A: połączyć tłuszcze i Olivem; ogrzać do około 70–75°C, aż składniki się stopią. Faza B: rozetrzeć ksantan w całej glicerynie, dodać do wody i uwodnić; ogrzać do podobnej temperatury."
+  - "Połączyć obie fazy według specyfikacji emulgatora, homogenizować krótko do jednolitej emulsji; unikać nadmiernego napowietrzenia podczas emulgacji. Chłodzić przy łagodnym mieszaniu."
+  - "Poniżej 40°C dodać fazę C po potwierdzeniu zgodności surowców. Przy 30–35°C krótko napowietrzyć mechanicznie; ocenić stabilność i zanotować metodę."
+  - "Po schłodzeniu zmierzyć pH, skorygować tylko w razie potrzeby, bilansować wodą do 50 g; zapisać rzeczywiste wartości. Sprawdzić pH i wygląd ponownie po 24 h."
+pending:
+  - "Kokos pozostaje HOLD_PENDING_CLARIFICATION; nie wykonywać wariantu zapachowego przed wyjaśnieniem dokumentacji. Ustalić przeznaczenie (twarz vs ciało) i właściwą kategorię IFRA; dane 5A dla ciała nie przesądzają limitu dla twarzy."
+  - "Potwierdzić czystość i wariant surowców, zakres stosowania FEOG, łączną dawkę phenoxyethanolu oraz kompatybilność opakowania. Krem z wodą wymaga odpowiedniej ochrony mikrobiologicznej; bez badań nie deklarować trwałości."
+  - "50 ml to cel napełnienia, nie potwierdzona objętość 50 g. Kontrola pH, stabilności, rozwarstwienia, konsystencji i ocena mikrobiologiczna pozostają otwarte."

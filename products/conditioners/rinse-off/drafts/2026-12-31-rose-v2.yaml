@@ -1,0 +1,38 @@
+name: "Odżywka do włosów spłukiwana — mocniejsza V2, Róża"
+product_id: COND-001
+draft_version: "0.1.0"
+historical_design_version: "V2"
+date: "2026-12-31"
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: total_formula
+target_fill_ml: 400
+pilot_total_g: 400
+volume_note: "400 g odpowiada wcześniejszemu planowi V2; 400 ml jest celem napełnienia. Zmierzyć gęstość/masę napełnienia i skalować po próbie, jeśli potrzeba."
+source: "Odtworzony plan V2 400 g z uzgodnień 29.11.2026: zwiększone kondycjonowanie i poślizg, BTMS 8%, bez dodatkowego alkoholu tłuszczowego, pH 4,5–5,0; zapach Róża zgodnie z poleceniem 31.12.2026."
+ingredients:
+  - {phase: A, material_id: null, name: "Woda destylowana", percent: 81.2, target_g: 324.8, notes: "Woda do 400 g, pomniejszyć o masę roztworu korektora pH."}
+  - {phase: A, material_id: RM-0001, name: "Gliceryna", percent: 2, target_g: 8}
+  - {phase: B, material_id: RM-0041, name: "BTMS 25", percent: 8, target_g: 32, planned_lot: RM-0041-2026-12-23-001, notes: "Kandydat na podstawie aktualnego magazynu; wariant historycznego RM-0007 niepotwierdzony, nie mieszać lotów ani nie zakładać równoważności. Zweryfikować zawartość aktywną i zalecany zakres użycia."}
+  - {phase: B, material_id: RM-0013, name: "Olej jojoba", percent: 2, target_g: 8}
+  - {phase: B, material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 2, target_g: 8, notes: "Wybór warunkowy po wyjaśnieniu identyfikowalności; nie zastępować RM-0019 bez zapisu."}
+  - {phase: B, material_id: RM-0039, name: "Lanolina bezwodna EP9", percent: 0.5, target_g: 2, planned_lot: RM-0039-2026-12-23-001, notes: "Warunkowo po pozyskaniu dokumentacji i weryfikacji przydatności."}
+  - {phase: C, material_id: RM-0015, name: "D-Pantenol (surowiec handlowy)", percent: 2, target_g: 8, notes: "Nie jest to 2% substancji aktywnej; stężenie roztworu niepotwierdzone."}
+  - {phase: C, material_id: RM-0016, name: "Jedwab hydrolizowany", percent: 1, target_g: 4, notes: "Wybrać i potwierdzić lot; nie utożsamiać LEGACY z nową dostawą, sprawdzić zawartość konserwantów w surowcu."}
+  - {phase: C, material_id: RM-0008, name: "FEOG", percent: 0.8, target_g: 3.2, notes: "Dawka historyczna; sprawdzić aktualną dokumentację, zalecenia i całkowitą zawartość konserwantów także z hydrolizatu jedwabiu."}
+  - {phase: C, material_id: RM-0043, name: "Kompozycja zapachowa Róża", percent: 0.5, target_g: 2, planned_lot: RM-0043-2026-12-23-001, notes: "Warunkowo po sprawdzeniu IFRA dla odżywki spłukiwanej; lot RECEIVED_NOT_RELEASED, rzeczywiste saldo nieustalone."}
+ph_adjustment:
+  material_id: RM-0034
+  target_g: null
+  target_ph: [4.5, 5.0]
+  notes: "Użyć rozcieńczonego, zważonego roztworu kwasu dopiero po pomiarze; jego masa zastępuje równą masę wody."
+process:
+  - "Przygotować stanowisko, higienę, wagę i skalibrowany miernik pH; potwierdzić tożsamość i przydatność lotów."
+  - "Fazę A ogrzać do 70–75°C, fazę B do podobnej temperatury aż BTMS i tłuszcze się rozpuszczą. Bez dodatkowego alkoholu cetearylowego/cetylowego."
+  - "Połączyć fazy według specyfikacji BTMS i krótko homogenizować do jednolitej emulsji; dalej mieszać łagodnie podczas chłodzenia."
+  - "Poniżej 40°C dodać fazę C po sprawdzeniu specyfikacji. Zmierzyć pH w temperaturze pokojowej, ostrożnie skorygować i dopełnić wodą do 400 g."
+  - "Zapisać rzeczywisty pH, wygląd i konsystencję po 24 h; ocenić poślizg i rozczesywanie na mokro i po wyschnięciu dopiero po właściwej kontroli."
+pending:
+  - "BTMS 25: dostępność 109 g łącznie dla dwóch odrębnych surowców nie dowodzi salda ani równoważności odmian. Zweryfikować i odważyć konkretny lot; dokumentacja RM-0041 oczekuje."
+  - "Potwierdzić dokumentację konserwantu, lanoliny, oleju migdałowego, jedwabiu i klasy IFRA Róża dla odżywki spłukiwanej (katalog dokumentuje ogólną kat. 9 19,767%, bez potwierdzenia aktualności/przypisania i zastosowania)."
+  - "Kontrola pH, stabilności i skuteczności ochrony mikrobiologicznej; brak deklaracji terminu przydatności. 400 ml potwierdzić pomiarem napełnienia."

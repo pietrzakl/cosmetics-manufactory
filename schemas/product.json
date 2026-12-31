@@ -4,7 +4,7 @@
   "properties": {
     "product_id": {
       "type": "string",
-      "pattern": "^(SOAP|COND|SHAM|CREAM|BATH)-[0-9]{3}$"
+      "pattern": "^(SOAP|COND|SHAM|CREAM|BATH|SCRUB)-[0-9]{3}$"
     },
     "name": {
       "type": "string",

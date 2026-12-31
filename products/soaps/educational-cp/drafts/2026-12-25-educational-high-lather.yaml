@@ -1,7 +1,9 @@
 # Szkic rozwojowy, nie jest zatwierdzoną recepturą ani instrukcją dla uczniów.
 name: "Mydło szkolne"
+product_id: SOAP-002
+draft_version: "0.1.0"
 date: "2026-12-25"
-previous_draft_ref: "products/soaps/premium-cp/drafts/2026-12-07-high-lather.yaml"
+derived_from_draft_ref: "products/soaps/premium-cp/drafts/2026-12-07-high-lather.yaml"
 status: DRAFT
 regulatory_status: HOBBY_ONLY
 basis: total_oils

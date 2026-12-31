@@ -16,8 +16,8 @@ Data: 2026-12-31. Faktura FV2026-7817. Procedura: [SOP-003](../../../quality/sop
 
 ## Ocena sensoryczna
 
-Użytkownik sprawdził zapachy, wszystkie pachną przyjemnie, bez wyczuwalnej nieprzyjemnej syntetycznej nuty. Green Tea (RM-0053) jest według niego może trochę za delikatna, ale odpowiednia do delikatnych kosmetyków. Subiektywna obserwacja, a nie badanie czystości, składu czy bezpieczeństwa. Daty pierwszego otwarcia niepotwierdzone.
+Użytkownik sprawdził zapachy, wszystkie pachną przyjemnie, bez wyczuwalnej nieprzyjemnej syntetycznej nuty. Green Tea ([RM-0053](../../catalog/RM-0053.yaml)) jest według niego może trochę za delikatna, ale odpowiednia do delikatnych kosmetyków. Subiektywna obserwacja, a nie badanie czystości, składu czy bezpieczeństwa. Daty pierwszego otwarcia niepotwierdzone.
 
 ## Decyzja robocza
 
-Kontrola przyjęcia zakończona dla 7/7 pozycji RM-0048–RM-0054. Dopuszczenie wewnętrzne do prób hobbystycznych, z zachowaniem warunków przechowywania i ograniczeń dokumentacji oraz kontroli surowca przed użyciem. Nie oznacza zwolnienia produktu gotowego, potwierdzenia bezpieczeństwa ani zgody na sprzedaż. Użytkownik wysoko ocenia dokumentację oraz fizyczną jakość dostawy.
+Kontrola przyjęcia zakończona dla 7/7 pozycji [RM-0048](../../catalog/RM-0048.yaml)–[RM-0054](../../catalog/RM-0054.yaml). Dopuszczenie wewnętrzne do prób hobbystycznych, z zachowaniem warunków przechowywania i ograniczeń dokumentacji oraz kontroli surowca przed użyciem. Nie oznacza zwolnienia produktu gotowego, potwierdzenia bezpieczeństwa ani zgody na sprzedaż. Użytkownik wysoko ocenia dokumentację oraz fizyczną jakość dostawy.

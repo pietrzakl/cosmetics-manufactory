@@ -2,8 +2,8 @@ record_id: "CL-2026-12-27-001"
 date: "2026-12-27"
 stage: pre_production
 regulatory_status: HOBBY_ONLY
-working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-27-001-working-log.md"
-recipe_ref: "products/soaps/premium-cp/drafts/2026-12-25-educational-high-lather.yaml"
+working_batch_ref: "manufacturing/batches/SOAP-002/2026/2026-12-27-001-working-log.md"
+recipe_ref: "products/soaps/educational-cp/drafts/2026-12-25-educational-high-lather.yaml"
 procedure_refs:
   - "quality/sop/SOP-001-hygiene.md"
   - "quality/sop/SOP-002-cleaning.md"
@@ -68,7 +68,7 @@ lye_preparation:
   naoh_purity_confirmed: false
   calculation_independently_verified: true
   calculation_verification_scope: "Raport SoapCalc v2 potwierdza skład tłuszczów, 7% SF, 103,05 g NaOH, 237,01 g wody i aromat 15 g; czystość NaOH niezweryfikowana. Raport dołączony po produkcji."
-  calculation_report_ref: "manufacturing/batches/SOAP-001/2026/2026-12-27-001-soapcalc-v2.pdf"
+  calculation_report_ref: "manufacturing/batches/SOAP-002/2026/2026-12-27-001-soapcalc-v2.pdf"
   soapcalc_superfat_percent_confirmed_by_user: 7
   soapcalc_result_naoh_g_reported_by_user: 103.05
 status: PARTIALLY_DOCUMENTED

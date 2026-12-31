@@ -1,0 +1,38 @@
+# Retrospektywny zapis istniejącego planu z dziennika 20.12, nie nowa propozycja.
+name: "Mydło premium CP — High Lather, plan powtórzenia"
+product_id: SOAP-001
+draft_version: "0.3.0"
+date: "2026-12-20"
+recorded_on: "2026-12-31"
+previous_draft_ref: "products/soaps/premium-cp/drafts/2026-12-07-high-lather.yaml"
+reference_execution_ref: "manufacturing/batches/SOAP-001/2026/2026-12-07-001-working-log.md"
+working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-20-001-working-log.md"
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: recorded_plan_g
+oils_total_g: 750
+ingredients:
+  - {material_id: RM-0003, name: "Olej kokosowy", target_g: 210}
+  - {material_id: RM-0033, name: "Oliwa z oliwek", target_g: 180}
+  - {material_id: RM-0020, name: "Masło shea", target_g: 115}
+  - {material_id: RM-0022, name: "Olej rycynowy", target_g: 67}
+  - {material_id: RM-0021, name: "Masło kakaowe", target_g: 57}
+  - {material_id: RM-0019, name: "Olej migdałowy", target_g: 45}
+  - {material_id: RM-0035, name: "Olej słonecznikowy HO", target_g: 39, identity_status: UNCONFIRMED}
+  - {material_id: RM-0013, name: "Jojoba", target_g: 22}
+  - {material_id: RM-0017, name: "Lanolina", target_g: 15}
+  - {material_id: null, name: "Woda destylowana", target_g: 233}
+  - {material_id: RM-0032, name: "NaOH", target_g: 101.56, notes: "Historyczna wartość planu; ponowna weryfikacja wymagana."}
+  - {material_id: null, name: "Mleko kozie w proszku", target_g: 15}
+  - {material_id: null, name: "Cukier", target_g: 12}
+  - {material_id: RM-0006, name: "Glinka biała", target_g: 8}
+  - {material_id: RM-0005, name: "Mleczan sodu", target_g: 5.5}
+  - {material_id: RM-0016, name: "Jedwab hydrolizowany", target_g: 0.81}
+  - {material_id: RM-0009, name: "Octan tokoferolu", target_g: 5}
+  - {material_id: RM-0036, name: "Olejek lawandynowy (plan)", target_g: 10, planned_lot: RM-0036-LEGACY-001, notes: "Warunkowo po potwierdzeniu dokumentacji i zakresu zastosowania."}
+  - {material_id: RM-0028, name: "Mika (identyfikator roboczy)", target_g: 2.94, identity_status: UNCONFIRMED}
+lye:
+  superfat_percent: 6
+  water_to_naoh_mass_ratio: 2.294
+  notes: "Wartości historyczne planu 20.12, nie stanowią potwierdzonego przeliczenia dla przyszłych partii."
+notes: "Wersja odtwarza kolumnę Plan dziennika 20.12 (1143,81 g); plan bazował na naważkach wykonania 07.12, a nie na pierwotnym drafcie 0.2.0. Faktyczne zamienniki, korekty i rebatch są wyłącznie w dzienniku produkcyjnym. Nie stanowi zatwierdzonej pełnej receptury."

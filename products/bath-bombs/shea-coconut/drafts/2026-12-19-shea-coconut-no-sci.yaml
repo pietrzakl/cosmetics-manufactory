@@ -1,6 +1,7 @@
 name: "Shea & Coconut — kule kąpielowe bez SCI"
+product_id: BATH-002
+draft_version: "0.1.0"
 date: "2026-12-19"
-product_id: BATH-001
 status: DRAFT
 regulatory_status: HOBBY_ONLY
 basis: base_formula
@@ -42,7 +43,7 @@ pending:
   - "Wybrać i zweryfikować zapach przed dozowaniem; bez potwierdzenia nie dodawać. Pełna formuła i procenty do obliczenia dopiero po decyzji o zapachu i ilości wody."
   - "Kontrola przedprodukcyjna, rzeczywiste ilości, loty, proces, rozliczenie i QC pozostają otwarte."
 lessons_learned:
-  - source: "manufacturing/batches/BATH-001/2026/2026-12-19-001-working-log.md"
+  - source: "manufacturing/batches/BATH-002/2026/2026-12-19-001-working-log.md"
     date: "2026-12-19"
     observation: "Po zastosowaniu rozpuszczonych tłuszczów kule były bardzo miękkie, trudno wychodziły z formy i szybko deformowały się na blasze do kształtu bułek (deklaracja użytkownika)."
     hypothesis: "Płynna faza tłuszczowa i jej wysoki udział mogą sprzyjać utracie kształtu; wpływu temperatury i proporcji nie rozdzielono eksperymentalnie."

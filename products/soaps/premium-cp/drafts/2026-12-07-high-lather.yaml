@@ -1,6 +1,8 @@
 # Szkic rozwojowy, nie jest zatwierdzoną recepturą produkcyjną.
 # Po inwentaryzacji i przeliczeniu ługu należy przenieść do recipes/ zgodnie ze schematem total_formula.
 name: "Mydło premium CP — zwiększone pienienie"
+product_id: SOAP-001
+draft_version: "0.2.0"
 date: "2026-12-07"
 previous_draft_ref: "products/soaps/premium-cp/drafts/2026-12-06-high-lather.yaml"
 working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-07-001-working-log.md"

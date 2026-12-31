@@ -1,0 +1,34 @@
+name: "Scrub solny — Morze Martwe, Kawa"
+product_id: SCRUB-001
+draft_version: "0.1.0"
+date: "2026-12-31"
+status: DRAFT
+regulatory_status: HOBBY_ONLY
+basis: total_formula
+target_fill_ml: 200
+pilot_total_g: 200
+volume_note: "200 g to wsad próbny, nie gwarantowane 200 ml. Sól i faza olejowa mają różne gęstości, a objętość zależy od upakowania. Zmierzyć rzeczywistą masę napełnienia 200 ml po wymieszaniu i skalować wszystkie udziały proporcjonalnie."
+source: "Uzgodnienia 14–22.12.2026: scrub solny inspirowany analizą INCI SABON, rozdział faz zamierzony, 200 g pilot, argan dezodoryzowany 1–2%, zapach początkowo 1%. Nie ustalono wcześniej dokładnych proporcji. Poniższe gramatury są nową propozycją formulacji, bez odwzorowywania zastrzeżonej formuły."
+ingredients:
+  - {material_id: RM-0048, name: "Sól z Morza Martwego", percent: 65, target_g: 130, planned_lot: RM-0048-2026-12-31-001}
+  - {material_id: RM-0049, name: "IPM", percent: 20.8, target_g: 41.6, planned_lot: RM-0049-2026-12-31-001}
+  - {material_id: RM-0022, name: "Olej rycynowy", percent: 4, target_g: 8}
+  - {material_id: RM-0047, name: "Olej migdałowy rafinowany", percent: 5, target_g: 10, notes: "Preferowany wariant po wyjaśnieniu identyfikowalności dostawy; nie przyjmować równoważności z RM-0019 bez potwierdzenia."}
+  - {material_id: RM-0013, name: "Olej jojoba", percent: 2, target_g: 4}
+  - {material_id: RM-0051, name: "Olej arganowy dezodoryzowany BIO", percent: 2, target_g: 4, planned_lot: RM-0051-2026-12-31-001}
+  - {material_id: RM-0038, name: "Miks naturalnych tokoferoli", percent: 0.2, target_g: 0.4, notes: "Przeciwutleniacz fazy olejowej; nie konserwant mikrobiologiczny."}
+  - {material_id: RM-0042, name: "Kompozycja zapachowa Kawa", percent: 1, target_g: 2, planned_lot: RM-0042-2026-12-23-001, notes: "Wyłącznie po weryfikacji dokumentacji odpowiedniej kategorii IFRA i przydatności lotu."}
+excluded:
+  - {material_id: RM-0050, name: "Pentylene Glycol", reason: "Pierwsza próba bez celowo dodanej wody; nie zakładać, że glikol sam wystarczy jako system konserwujący; dodatkowa faza polarna wymaga odrębnej formulacji."}
+process:
+  - "Przygotować czyste, suche stanowisko, naczynia i opakowanie; ocenić granulację soli i stan surowców."
+  - "Odważyć IPM, oleje i tokoferole; wymieszać ręcznie w temperaturze pokojowej. Dodać zweryfikowany zapach, ujednorodnić fazę olejową."
+  - "Stopniowo wsypywać sól i delikatnie wymieszać; bez podgrzewania, homogenizatora i dodawania wody."
+  - "Napełnić suche opakowanie, zmierzyć masę dla rzeczywistej objętości i zanotować; rozwarstwienie oleju i soli zamierzone, wymieszać przed pobraniem."
+quality_controls:
+  - "Ocenić wyciek, granulację, rozwarstwienie, zapach, film tłuszczowy oraz śliskość po spłukaniu; nie stosować na uszkodzonej skórze."
+  - "Kontrolować ryzyko wprowadzenia wody przy pobieraniu w łazience; suche narzędzie i opakowanie ograniczające kontakt z wodą. Bez danych aktywności wody i badań nie deklarować trwałości mikrobiologicznej."
+pending:
+  - "Potwierdzić przydatność lotów, granulację soli i właściwą kategorię IFRA dla peelingu spłukiwanego; karta RM-0042 podaje ogólną kategorię 9 (100%), nie zalecaną dawkę; lot RECEIVED_NOT_RELEASED."
+  - "Zweryfikować status wybranego oleju migdałowego i pozostałych surowców; brak automatycznego zwolnienia do użycia."
+  - "Zmierzyć objętość i ocenić konsystencję; ewentualną korektę zapisać jako odrębny draft."

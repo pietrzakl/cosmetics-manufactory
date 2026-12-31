@@ -2,9 +2,9 @@ record_id: "CL-2026-12-19-001"
 date: "2026-12-19"
 stage: pre_production
 regulatory_status: HOBBY_ONLY
-recipe_ref: "products/bath-bombs/drafts/2026-12-19-shea-coconut-no-sci.yaml"
+recipe_ref: "products/bath-bombs/shea-coconut/drafts/2026-12-19-shea-coconut-no-sci.yaml"
 batch_id: null
-batch_working_log_ref: "manufacturing/batches/BATH-001/2026/2026-12-19-001-working-log.md"
+batch_working_log_ref: "manufacturing/batches/BATH-002/2026/2026-12-19-001-working-log.md"
 procedure_refs:
   - "quality/sop/SOP-001-hygiene.md"
   - "quality/sop/SOP-002-cleaning.md"

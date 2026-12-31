@@ -8,11 +8,12 @@ Jeśli szukasz konkretnej wykonanej partii (np. mydła lawendowego), zacznij od 
 
 | Produkt | Receptury i szkice | Dzienniki produkcji |
 |---|---|---|
-| Mydła (CP i inne) | [Mydła](products/soaps/README.md) | [SOAP-001](manufacturing/batches/README.md#mydła-soap-001) |
-| Kule kąpielowe | [Kule kąpielowe](products/bath-bombs/README.md) | [BATH-001](manufacturing/batches/README.md#kule-kąpielowe-bath-001) |
-| Odżywki do włosów | [Odżywki](products/conditioners/) | — |
+| Mydła (CP i inne) | [Mydła](products/soaps/README.md) | [SOAP-001](manufacturing/batches/README.md#mydła-soap-001) · [SOAP-002](manufacturing/batches/README.md#mydła-soap-002) |
+| Kule kąpielowe | [Kule kąpielowe](products/bath-bombs/README.md) | [BATH-001](manufacturing/batches/README.md#kule-kąpielowe-bath-001) · [BATH-002](manufacturing/batches/README.md#kule-kąpielowe-bath-002) |
+| Odżywki do włosów | [COND-001 — V2 Róża](products/conditioners/rinse-off/README.md) | — |
 | Szampony | [Szampony](products/shampoos/) | — |
-| Kremy i emulsje | [Kremy](products/creams/) | — |
+| Kremy i emulsje | [CREAM-001 — chmurka Kokos](products/creams/cloud/README.md) | — |
+| Scruby | [SCRUB-001 — solny Kawa](products/scrubs/dead-sea-salt/README.md) | — |
 
 **Receptura a partia:** szkic w `products/` opisuje plan; dziennik `*-working-log.md` w `manufacturing/batches/` dokumentuje faktyczne naważki, przebieg, odchylenia i obserwacje. Dzienniki odsyłają do powiązanych receptur, kontroli i innych dowodów. Szkic ani dziennik roboczy nie oznaczają formalnego zatwierdzenia.
 

@@ -2,7 +2,7 @@ record_id: "CL-2026-12-06-001"
 date: "2026-12-06"
 stage: pre_production
 regulatory_status: HOBBY_ONLY
-recipe_ref: "products/bath-bombs/drafts/2026-12-06-rose-shea-premium.yaml"
+recipe_ref: "products/bath-bombs/rose-shea/drafts/2026-12-06-rose-shea-premium.yaml"
 batch_id: null
 procedure_refs:
   - "quality/sop/SOP-001-hygiene.md"

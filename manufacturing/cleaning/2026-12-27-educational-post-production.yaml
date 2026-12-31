@@ -2,7 +2,7 @@ record_id: "CL-2026-12-27-002"
 date: "2026-12-27"
 stage: post_production
 regulatory_status: HOBBY_ONLY
-working_batch_ref: "manufacturing/batches/SOAP-001/2026/2026-12-27-001-working-log.md"
+working_batch_ref: "manufacturing/batches/SOAP-002/2026/2026-12-27-001-working-log.md"
 procedure_refs:
   - "quality/sop/SOP-002-cleaning.md"
   - "manufacturing/facilities/kitchen-risk.md"
