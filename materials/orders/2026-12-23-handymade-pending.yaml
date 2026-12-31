@@ -2,7 +2,7 @@ retailer: HandyMade
 order_number: '208893'
 ordered_on: null
 recorded_on: '2026-12-23'
-status: AWAITING_DELIVERY
+status: RECEIPT_VERIFICATION_IN_PROGRESS
 delivery: GLS
 shipment_status_reported: IN_TRANSIT
 shipment_status_reported_on: '2026-12-29'
@@ -31,15 +31,19 @@ items:
   unit: g
   price_pln_gross: 35.99
   invoice_unit_price_pln_net: 29.26
-  supplier_lot: null
-  expires_on: null
+  supplier_lot: '12032026SZMM'
+  expires_on: '2031-12-31'
+  expiry_precision: month
   supplier_confirmed_lot: '12032026SZMM'
   supplier_confirmed_expiry: '2031-12'
   supplier_confirmed_expiry_precision: month
   supplier_confirmation_on: '2026-12-29'
-  received_on: null
-  material_id: null
-  status: AWAITING_DELIVERY
+  received_on: '2026-12-31'
+  material_id: RM-0048
+  lot_id: RM-0048-2026-12-31-001
+  label_evidence: image-1798725314387.jpg
+  label_verification: MATCH
+  status: RECEIVED_NOT_RELEASED
 - name: Mirystynian izopropylu IPM 98%
   product_code: ALK005_500
   quantity: 500
@@ -146,6 +150,6 @@ documentation:
   matched_pdf_count: 27
   source_zip: dokumentacia-objednavka-208893.zip
   source_zip_sha256: aef334c41edd5c8c2fe3ee7482f9b6200af3c5aa61f88ebe33da505ed2dc2295
-  lot_match: SUPPLIER_CONFIRMED_PENDING_PHYSICAL_LABEL_VERIFICATION
+  lot_match: PARTIAL_PHYSICAL_LABEL_VERIFICATION
   matched_public_pdf_count: 20
   supplier_confirmation: materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md

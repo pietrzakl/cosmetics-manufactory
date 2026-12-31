@@ -46,6 +46,10 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 
 [FV2026-7817](invoice-FV2026-7817.md): 7/7 pozycji zgodnych z zamówieniem, 228,92 PLN brutto, zapłacono według faktury. Oryginał pozostaje poza GH. Data dostawy z faktury nie potwierdza fizycznego odbioru. Partia oleju arganowego BB20261101 jest dodatkowo potwierdzona na fakturze.
 
+## Przyjęcia — weryfikacja etykiet
+
+- 2026-12-31: SOL010_1, 1 kg (nominalnie), LOT 12032026SZMM, EXP 12/2031; zgodny z potwierdzeniem i CoA. [Karta surowca](../../catalog/RM-0048.yaml), [lot](../../lots/RM-0048-2026-12-31-001.yaml). Stan szacowany, bez zwolnienia do użycia. Zweryfikowano 1/7 pozycji.
+
 ## Przy odbiorze
 
 - Odczytać fizyczne etykiety, ilości, terminy i numery partii.
