@@ -1,0 +1,37 @@
+{
+  "lot_id": "RM-0050-2026-12-31-001",
+  "material_id": "RM-0050",
+  "supplier_lot": "EVI0002840",
+  "purchased_on": null,
+  "invoice_number": "FV2026-7817",
+  "invoice_date": "2026-12-29",
+  "received_on": "2026-12-31",
+  "received_on_source": "data przekazania zdjęć etykiet przez użytkownika",
+  "opened_on": null,
+  "expires_on": "2029-01-31",
+  "expiry_precision": "month",
+  "expiry_type": "expiry",
+  "record_origin": "PURCHASE",
+  "inventory_date": "2026-12-31",
+  "nominal_package_ml": 100,
+  "purchased_quantity_ml": 100,
+  "quantity_ml": 100,
+  "quantity_accuracy": "ESTIMATED",
+  "retailer": "HandyMade",
+  "order_reference": "208893",
+  "purchase_price_pln_gross": 53.99,
+  "traceability_status": "LABEL_MATCH_SUPPLIER_CONFIRMATION",
+  "documentation_status": "SDS_TDS_COA_ARCHIVED",
+  "record_status": "RECEIVED_NOT_RELEASED",
+  "data_source": "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy",
+  "label_evidence": [
+    "image-1798725494481.jpg",
+    "image-1798725507337.jpg"
+  ],
+  "document_refs": {
+    "coa": "materials/documents/RM-0050/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf",
+    "tds": "materials/documents/RM-0050/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf",
+    "sds": "materials/documents/RM-0050/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.pdf"
+  },
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego."
+}

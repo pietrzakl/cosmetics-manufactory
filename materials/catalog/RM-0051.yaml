@@ -1,0 +1,39 @@
+{
+  "material_id": "RM-0051",
+  "name": "Olej arganowy tłoczony na zimno, dezodoryzowany BIO — HandyMade",
+  "inci": "Argania Spinosa Kernel Oil",
+  "category": "oil",
+  "grade": "cosmetic",
+  "supplier": "Handymade s.r.o.",
+  "supplier_role": "supplier",
+  "supplier_website": "https://www.handymade.pl/",
+  "product_code": "OL006",
+  "retailer_sku": "OL006_100",
+  "product_url": "https://www.handymade.pl/olej-arganowy-tloczony-na-zimno-bio-dezodoryzowany-100-ml/",
+  "cas": [
+    "223747-87-3",
+    "299184-75-1"
+  ],
+  "ec": "607-015-7",
+  "country_of_origin": "Morocco",
+  "processing": "cold_pressed_deodorized_filtered",
+  "organic_label": true,
+  "organic_control_code_invoice": "SK-BIO-003",
+  "storage": "Suche, chłodne, czyste miejsce; chronić przed światłem, słońcem i ciepłem; szczelnie zamknięte oryginalne opakowanie (TDS).",
+  "clp_classification": "Nie sklasyfikowano jako niebezpieczny według SDS 2.2.",
+  "specification_ref": null,
+  "data_source": "product_label_supplier_tds_and_sds",
+  "coa_url": "https://www.handymade.pl/api/product-doc/01M7R6BW4GGAY1H9GSBBQJPGSF",
+  "coa_date": "2026-12-19",
+  "tds_url": "https://www.handymade.pl/api/product-doc/01M54M3EBPK7HDRG3WMZJW3Z4N",
+  "tds_date": "2026-11-13",
+  "sds_url": null,
+  "sds_date": "2026-11-05",
+  "documentation_status": "SDS_TDS_COA_ARCHIVED",
+  "document_refs": {
+    "coa": "materials/documents/RM-0051/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.pdf",
+    "tds": "materials/documents/RM-0051/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.pdf",
+    "sds": "materials/documents/RM-0051/sds/9e4949a1f2e7255fef67bf9e5805d41c7fcfa2627e11cfbe696638dab923115f.pdf"
+  },
+  "notes": "INCI i lot z etykiety; pozostałe dane z dokumentów dostawcy. Dokumentacja nie stanowi zwolnienia do użycia."
+}

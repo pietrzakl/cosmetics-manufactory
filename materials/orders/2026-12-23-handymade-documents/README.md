@@ -48,12 +48,21 @@ Przekazane przez użytkownika archiwum `dokumentacia-objednavka-208893.zip` zawi
 
 ## Przyjęcia — weryfikacja etykiet
 
-- 2026-12-31: SOL010_1, 1 kg (nominalnie), LOT 12032026SZMM, EXP 12/2031; zgodny z potwierdzeniem i CoA. [Karta surowca](../../catalog/RM-0048.yaml), [lot](../../lots/RM-0048-2026-12-31-001.yaml). Stan szacowany, bez zwolnienia do użycia. Zweryfikowano 1/7 pozycji.
+- 2026-12-31: SOL010_1, 1 kg (nominalnie), LOT 12032026SZMM, EXP 12/2031; zgodny z potwierdzeniem i CoA. [Karta surowca](../../catalog/RM-0048.yaml), [lot](../../lots/RM-0048-2026-12-31-001.yaml). Stan szacowany, bez zwolnienia do użycia. Zweryfikowano sól jako pierwszą pozycję.
+
+- 2026-12-31: ALK005_500, 500 ml nominalnie, LOT M250551N, EXP 2027-05; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0049.yaml), [lot](../../lots/RM-0049-2026-12-31-001.yaml).
+- 2026-12-31: KON111_100, 100 ml nominalnie, LOT EVI0002840, EXP 2029-01; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0050.yaml), [lot](../../lots/RM-0050-2026-12-31-001.yaml).
+- 2026-12-31: OL006_100, 100 ml nominalnie, LOT BB20261101, EXP 2028-03; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0051.yaml), [lot](../../lots/RM-0051-2026-12-31-001.yaml).
+- 2026-12-31: VO238_10, 10 ml nominalnie, LOT 20260115SF, EXP 2028-01; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0052.yaml), [lot](../../lots/RM-0052-2026-12-31-001.yaml).
+- 2026-12-31: VO344_10, 10 ml nominalnie, LOT 2047408195, EXP 2028-06; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0053.yaml), [lot](../../lots/RM-0053-2026-12-31-001.yaml).
+- 2026-12-31: VO279_10, 10 ml nominalnie, LOT 260511MSM, EXP 2028-10; zgodność etykiety i CoA. [Karta surowca](../../catalog/RM-0054.yaml), [lot](../../lots/RM-0054-2026-12-31-001.yaml).
+
+**7/7 pozycji odebranych, numery partii i terminy zgodne z zapowiedzią dostawcy.** 27 PDF przypisano do katalogu i lotów (w tym 7 SDS na poziomie produktu); 11 alternatywnych dokumentów pozostaje w historii zamówienia. Nie potwierdzono rzeczywistej masy/objętości, integralności opakowań ani pełnych UFI zapachów na zdjęciach. Status wszystkich lotów RECEIVED_NOT_RELEASED.
 
 ## Przy odbiorze
 
-- Odczytać fizyczne etykiety, ilości, terminy i numery partii.
-- Dopasować CoA oraz (dla zapachów) IFRA i deklarację alergenów do faktycznego numeru partii; jeśli nie pasuje, uzyskać właściwe dokumenty.
+- Etykiety: odczytano wszystkie 7 partii, terminy i ilości nominalne. Potwierdzić stan opakowań.
+- CoA, IFRA i deklaracje alergenów dopasowano do faktycznych numerów partii.
 - Sprawdzić zgodność kodów produktów oraz UFI (jeśli dotyczy) na etykietach z 7 zarchiwizowanymi SDS. Nie trzeba pobierać powtórnie otrzymanych kart.
-- Fakt przyjęcia, identyfikatory RM i loty utworzyć dopiero po weryfikacji dostawy. Nie zwiększać stanu magazynowego teraz.
+- Katalog i loty utworzono; stany przyjęto szacunkowo według nominalnych ilości. Bez zwolnienia jakościowego.
 - Dokumenty nie są oceną bezpieczeństwa ani zgodą na sprzedaż. HOBBY_ONLY.

@@ -1,0 +1,38 @@
+{
+  "lot_id": "RM-0053-2026-12-31-001",
+  "material_id": "RM-0053",
+  "supplier_lot": "2047408195",
+  "purchased_on": null,
+  "invoice_number": "FV2026-7817",
+  "invoice_date": "2026-12-29",
+  "received_on": "2026-12-31",
+  "received_on_source": "data przekazania zdjęć etykiet przez użytkownika",
+  "opened_on": null,
+  "expires_on": "2028-06-30",
+  "expiry_precision": "month",
+  "expiry_type": "expiry",
+  "record_origin": "PURCHASE",
+  "inventory_date": "2026-12-31",
+  "nominal_package_ml": 10,
+  "purchased_quantity_ml": 10,
+  "quantity_ml": 10,
+  "quantity_accuracy": "ESTIMATED",
+  "retailer": "HandyMade",
+  "order_reference": "208893",
+  "purchase_price_pln_gross": 11.99,
+  "traceability_status": "LABEL_MATCH_SUPPLIER_CONFIRMATION",
+  "documentation_status": "SDS_TDS_COA_IFRA_ALLERGENS_ARCHIVED",
+  "record_status": "RECEIVED_NOT_RELEASED",
+  "data_source": "zdjęcie etykiety użytkownika, faktura, potwierdzenie partii i dokumenty dostawcy",
+  "label_evidence": [
+    "image-1798725885390.jpg"
+  ],
+  "document_refs": {
+    "coa": "materials/documents/RM-0053/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.pdf",
+    "tds": "materials/documents/RM-0053/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.pdf",
+    "ifra": "materials/documents/RM-0053/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.pdf",
+    "allergens": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
+    "sds": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf"
+  },
+  "notes": "Stan szacowany według pojemności nominalnej; brak ważenia i potwierdzenia stanu opakowania. Termin miesiąc/rok zgodny z CoA. Nie oznacza zwolnienia jakościowego. UFI nie w pełni widoczny na zdjęciu."
+}

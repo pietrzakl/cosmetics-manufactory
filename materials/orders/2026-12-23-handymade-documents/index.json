@@ -2,8 +2,8 @@
   "retailer": "HandyMade",
   "order_record": "materials/orders/2026-12-23-handymade-pending.yaml",
   "prepared_on": "2026-12-23",
-  "status": "RECEIPT_VERIFICATION_IN_PROGRESS",
-  "scope": "Publiczne dokumenty dostawcy; kandydaci do przypisania po porównaniu z etykietą. Nie potwierdzają przyjęcia, faktycznej partii ani dopuszczenia do użycia.",
+  "status": "RECEIVED_LABELS_VERIFIED",
+  "scope": "Archiwum dokumentacji dostawcy (publiczne PDF i SDS z ZIP): dokumenty przypisane po weryfikacji etykiet 2026-12-31, alternatywne partie zachowane dla historii. Nie stanowi zwolnienia do użycia.",
   "items": [
     {
       "product_code": "OL006_100",
@@ -12,7 +12,7 @@
       "offer_supplier_lot": "BB20261101",
       "offer_expiry": "2028-03",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "BB20261101",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -24,7 +24,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M7R6BW4GGAY1H9GSBBQJPGSF",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0051/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.pdf",
+          "canonical_metadata": "materials/documents/RM-0051/coa/c4d6db1472167bffd73777a53b2f1c4a2a52cf49b7a416c6a611ede3da07faea.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "coa",
@@ -46,7 +49,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/OL006_100/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M54M3EBPK7HDRG3WMZJW3Z4N",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0051/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.pdf",
+          "canonical_metadata": "materials/documents/RM-0051/tds/ecd04d31bd1c3519caa4795547b01a184076a7cc7b424d34b9ee523bb2c7dcc4.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "sds",
@@ -59,13 +65,23 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/OL006_100/sds/9e4949a1f2e7255fef67bf9e5805d41c7fcfa2627e11cfbe696638dab923115f.json",
           "source_url": null,
           "source_archive_entry": "OL006_100/OL006-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0051/sds/9e4949a1f2e7255fef67bf9e5805d41c7fcfa2627e11cfbe696638dab923115f.pdf",
+          "canonical_metadata": "materials/documents/RM-0051/sds/9e4949a1f2e7255fef67bf9e5805d41c7fcfa2627e11cfbe696638dab923115f.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "BB20261101",
       "supplier_confirmed_expiry": "2028-03",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0051",
+      "lot_id": "RM-0051-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725518459.jpg"
+      ],
+      "label_verification": "MATCH"
     },
     {
       "product_code": "ALK005_500",
@@ -74,7 +90,7 @@
       "offer_supplier_lot": "M250551N",
       "offer_expiry": "2027-05",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "M250551N",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -86,7 +102,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/ALK005_500/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/ALK005_500/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M1Y3F9H7P62BH77TW96S2TBZ",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0049/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.pdf",
+          "canonical_metadata": "materials/documents/RM-0049/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "tds",
@@ -97,7 +116,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/ALK005_500/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/ALK005_500/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M1Y5WTRWE6PQNTMM045ZJZYV",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0049/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.pdf",
+          "canonical_metadata": "materials/documents/RM-0049/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "sds",
@@ -110,13 +132,23 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/ALK005_500/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.json",
           "source_url": null,
           "source_archive_entry": "ALK005_500/ALK005-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0049/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.pdf",
+          "canonical_metadata": "materials/documents/RM-0049/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "M250551N",
       "supplier_confirmed_expiry": "2027-05",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0049",
+      "lot_id": "RM-0049-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725486840.jpg"
+      ],
+      "label_verification": "MATCH"
     },
     {
       "product_code": "VO238_10",
@@ -125,7 +157,7 @@
       "offer_supplier_lot": "20260115SF",
       "offer_expiry": "2028-01",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "20260115SF",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -148,7 +180,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M6VWE866Z9WV4V3YXYB0D6CD",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0052/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.pdf",
+          "canonical_metadata": "materials/documents/RM-0052/coa/387fa601dd3b2cd611f2bee142eb2ab3f68a92fe09eda09925004545d56cfcf6.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "coa",
@@ -170,7 +205,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M1Y7SH97VG5G9NBMAXD7C8H0",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0052/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.pdf",
+          "canonical_metadata": "materials/documents/RM-0052/tds/13995b1d06798ef12ca9667d33cfaca35488e4c7576becb12201c54842196ee9.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "ifra",
@@ -192,7 +230,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M59SRCPY87SXJRCFKZE6ZH1K",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0052/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.pdf",
+          "canonical_metadata": "materials/documents/RM-0052/ifra/db4105414fb96d0bc2a0d0d0a3b81efb3a9fa0ae3657edfeda0b5640767f77ff.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "ifra",
@@ -225,7 +266,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M59STHNP5W1QMFM6PDYTX7K1",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0052/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.pdf",
+          "canonical_metadata": "materials/documents/RM-0052/allergens/54dffb8c615650fc473e0ddf6e306368ae7157534141598305fb316951df778a.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "allergens",
@@ -249,13 +293,24 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO238_10/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.json",
           "source_url": null,
           "source_archive_entry": "VO238_10/VO238-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0052/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.pdf",
+          "canonical_metadata": "materials/documents/RM-0052/sds/aa766f760fe318769f1369cb3296cf0fe302586dca093309e7855fd708f0dbc8.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "20260115SF",
       "supplier_confirmed_expiry": "2028-01",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0052",
+      "lot_id": "RM-0052-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725869507.jpg"
+      ],
+      "label_verification": "MATCH",
+      "ufi_label_verification": "NOT_FULLY_VISIBLE"
     },
     {
       "product_code": "SOL010_1",
@@ -329,7 +384,7 @@
       "offer_supplier_lot": "260511MSM",
       "offer_expiry": "2028-10",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "260511MSM",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -341,7 +396,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M6RHPPGPR0R50T4JBEP2R2VD",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0054/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.pdf",
+          "canonical_metadata": "materials/documents/RM-0054/coa/2ea00198f5ac0720afd91ec56042535132b2b5b4d90e51dc75c8bda7aec26a02.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "coa",
@@ -363,7 +421,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M4TGXVYDCDAME590EFVEXC4C",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0054/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.pdf",
+          "canonical_metadata": "materials/documents/RM-0054/tds/f1141baf16389c8f1511cde79ab31288b72ac6e5e57b3c3d67251a4851e48172.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "ifra",
@@ -374,7 +435,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M6NT4GFE1BW1QGCZ94XVP8XH",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0054/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.pdf",
+          "canonical_metadata": "materials/documents/RM-0054/ifra/210a959438893e020710798036474a650d4720cef5c1ed698d7b3c05643219e2.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "allergens",
@@ -385,7 +449,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO279_10/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M6NT3GSNTK3CRT41BBE08BM1",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0054/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.pdf",
+          "canonical_metadata": "materials/documents/RM-0054/allergens/cd978d4f823e55510172181debcf0d849272d725735fa8e061aeeff8ee3e1b5f.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "sds",
@@ -398,13 +465,24 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO279_10/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.json",
           "source_url": null,
           "source_archive_entry": "VO279_10/VO279-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0054/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.pdf",
+          "canonical_metadata": "materials/documents/RM-0054/sds/261cf89c75b819f7bb724b1b6a63e92f10b4da25c133db72b43f814e38d88f9c.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "260511MSM",
       "supplier_confirmed_expiry": "2028-10",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0054",
+      "lot_id": "RM-0054-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725903608.jpg"
+      ],
+      "label_verification": "MATCH",
+      "ufi_label_verification": "NOT_FULLY_VISIBLE"
     },
     {
       "product_code": "KON111_100",
@@ -413,7 +491,7 @@
       "offer_supplier_lot": "EVI0002840",
       "offer_expiry": "2029-01",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "EVI0002840",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -425,7 +503,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M1Y4QS9T85CTGWRZ7E3W9SAD",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0050/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf",
+          "canonical_metadata": "materials/documents/RM-0050/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "coa",
@@ -447,7 +528,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/KON111_100/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M1Y24WSH1ZTY2E67XKTNE6F1",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0050/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf",
+          "canonical_metadata": "materials/documents/RM-0050/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "sds",
@@ -460,13 +544,24 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/KON111_100/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.json",
           "source_url": null,
           "source_archive_entry": "KON111_100/KON111-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0050/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.pdf",
+          "canonical_metadata": "materials/documents/RM-0050/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "EVI0002840",
       "supplier_confirmed_expiry": "2029-01",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0050",
+      "lot_id": "RM-0050-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725494481.jpg",
+        "image-1798725507337.jpg"
+      ],
+      "label_verification": "MATCH"
     },
     {
       "product_code": "VO344_10",
@@ -475,7 +570,7 @@
       "offer_supplier_lot": "2047408195",
       "offer_expiry": "2028-06",
       "offer_expiry_precision": "MONTH",
-      "received_supplier_lot": null,
+      "received_supplier_lot": "2047408195",
       "sds_status": "ARCHIVED_FROM_ORDER_ZIP",
       "documents": [
         {
@@ -487,7 +582,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M77WRVZ7CRQF470ZPDAGPV5M",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0053/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.pdf",
+          "canonical_metadata": "materials/documents/RM-0053/coa/b5b73af745cb7116da88030c4b4bdc8b9c78363b9f65982379a99eececf9ceda.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "tds",
@@ -498,7 +596,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M2T126B59WGHFPBNTTSX1KPP",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0053/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.pdf",
+          "canonical_metadata": "materials/documents/RM-0053/tds/81b4512da1760ca6d284cbb2628b7722515624ee378b9fc78690a1292ac39c8a.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         },
         {
           "type": "ifra",
@@ -509,7 +610,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M77XCFMC0781ZJR2K7PX09Y5",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0053/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.pdf",
+          "canonical_metadata": "materials/documents/RM-0053/ifra/a2c9e3b5b28e0834376c87d23f5fcf334ec00ca22425125014d4245b2bb3dc00.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "ifra",
@@ -531,7 +635,10 @@
           "pdf": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.json",
           "source_url": "https://www.handymade.pl/api/product-doc/01M77XBM0A7A19JW22PRDBTCWP",
-          "match_to_supplier_confirmation": "MATCH"
+          "match_to_supplier_confirmation": "MATCH",
+          "canonical_pdf": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.pdf",
+          "canonical_metadata": "materials/documents/RM-0053/allergens/ec5b73951c9b7b11083c173e9df49d71f715b72a88a8970ebc60c6e88bed35b5.json",
+          "received_lot_match": "LABEL_MATCH"
         },
         {
           "type": "allergens",
@@ -555,13 +662,24 @@
           "metadata": "materials/orders/2026-12-23-handymade-documents/VO344_10/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.json",
           "source_url": null,
           "source_archive_entry": "VO344_10/VO344-msds-pl.pdf",
-          "match_to_supplier_confirmation": "PRODUCT_LEVEL"
+          "match_to_supplier_confirmation": "PRODUCT_LEVEL",
+          "canonical_pdf": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.pdf",
+          "canonical_metadata": "materials/documents/RM-0053/sds/1cea11174e4016390b79ba219a106889ead99436112cffd655b4be102619c853.json",
+          "received_lot_match": "PRODUCT_LEVEL"
         }
       ],
       "supplier_confirmed_lot": "2047408195",
       "supplier_confirmed_expiry": "2028-06",
       "supplier_confirmed_expiry_precision": "MONTH",
-      "supplier_confirmation_on": "2026-12-29"
+      "supplier_confirmation_on": "2026-12-29",
+      "received_on": "2026-12-31",
+      "material_id": "RM-0053",
+      "lot_id": "RM-0053-2026-12-31-001",
+      "label_evidence": [
+        "image-1798725885390.jpg"
+      ],
+      "label_verification": "MATCH",
+      "ufi_label_verification": "NOT_FULLY_VISIBLE"
     }
   ],
   "document_count": 38,
@@ -577,7 +695,7 @@
     "date": "2026-12-29",
     "evidence": "materials/orders/2026-12-23-handymade-documents/supplier-confirmation-2026-12-29.md",
     "source": "supplier_email_transcribed_by_user",
-    "status": "SUPPLIER_CONFIRMED_PENDING_PHYSICAL_LABEL_VERIFICATION"
+    "status": "SUPPLIER_CONFIRMED_ALL_SEVEN_LABEL_LOTS_MATCH"
   },
   "matched_public_pdf_count": 20,
   "matched_pdf_count": 27,
@@ -590,5 +708,7 @@
     "identical_to_previous_archive": 31,
     "new_sds_count": 7
   },
-  "receipt_verified_items": 1
+  "receipt_verified_items": 7,
+  "receipt_verified_on": "2026-12-31",
+  "ufi_label_verification": "PENDING_FULL_UFI_FOR_FRAGRANCES"
 }

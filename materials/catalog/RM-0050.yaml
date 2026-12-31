@@ -1,0 +1,36 @@
+{
+  "material_id": "RM-0050",
+  "name": "Pentylene Glycol ECO — HandyMade",
+  "inci": "Pentylene Glycol",
+  "category": "humectant_preservative_booster",
+  "grade": "cosmetic",
+  "supplier": "Handymade s.r.o.",
+  "supplier_role": "supplier",
+  "supplier_website": "https://www.handymade.pl/",
+  "product_code": "KON111",
+  "retailer_sku": "KON111_100",
+  "product_url": "https://www.handymade.pl/pentylene-glycol-eco-naturalny-konserwant-100-ml/",
+  "cas": [
+    "5343-92-0"
+  ],
+  "ec": "226-285-3",
+  "processing": "chemical_synthesis",
+  "purity_percent_coa": 99.9,
+  "storage": "Suche i czyste otoczenie; chronić przed słońcem i ciepłem (TDS).",
+  "clp_classification": "Eye Dam. 1, H318; GHS05. Ochrona oczu/twarzy zgodnie z SDS 2.2 i etykietą.",
+  "specification_ref": null,
+  "data_source": "product_label_supplier_tds_and_sds",
+  "coa_url": "https://www.handymade.pl/api/product-doc/01M1Y4QS9T85CTGWRZ7E3W9SAD",
+  "coa_date": "2026-12-19",
+  "tds_url": "https://www.handymade.pl/api/product-doc/01M1Y24WSH1ZTY2E67XKTNE6F1",
+  "tds_date": "2026-11-23",
+  "sds_url": null,
+  "sds_date": "2026-11-05",
+  "documentation_status": "SDS_TDS_COA_ARCHIVED",
+  "document_refs": {
+    "coa": "materials/documents/RM-0050/coa/96e8306fec37433f7d66e5a2ff8c68eb5ca3e04d9c29d557434103cb3523b62f.pdf",
+    "tds": "materials/documents/RM-0050/tds/39b86117a1f3d0031ebfcf7d6ff105f1f9bd6b9328993a06a3e176f338750138.pdf",
+    "sds": "materials/documents/RM-0050/sds/144b7cfda8c3d8b8d809a8ce36f6dd0857c6a5e6a71f28687efc11a0a37ba933.pdf"
+  },
+  "notes": "INCI i lot z etykiety; pozostałe dane z dokumentów dostawcy. Dokumentacja nie stanowi zwolnienia do użycia. Deklaracja handlowa «naturalny konserwant» nie potwierdza samodzielnej skuteczności systemu konserwującego w gotowym produkcie."
+}

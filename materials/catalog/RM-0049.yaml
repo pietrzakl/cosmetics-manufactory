@@ -1,0 +1,36 @@
+{
+  "material_id": "RM-0049",
+  "name": "Mirystynian izopropylu IPM 98% — HandyMade",
+  "inci": "Isopropyl Myristate",
+  "category": "emollient",
+  "grade": "cosmetic",
+  "supplier": "Handymade s.r.o.",
+  "supplier_role": "supplier",
+  "supplier_website": "https://www.handymade.pl/",
+  "product_code": "ALK005",
+  "retailer_sku": "ALK005_500",
+  "product_url": "https://www.handymade.pl/mirystynian-izopropylu-ipm-98-500-ml/",
+  "cas": [
+    "110-27-0"
+  ],
+  "ec": "203-751-4",
+  "declared_grade": "IPM 98%",
+  "processing": "esterification",
+  "storage": "Suche, czyste i chłodne otoczenie; szczelnie zamknięte opakowanie; z dala od agresywnych chemikaliów (TDS).",
+  "clp_classification": "Nie sklasyfikowano jako niebezpieczny według SDS 2.2.",
+  "specification_ref": null,
+  "data_source": "product_label_supplier_tds_and_sds",
+  "coa_url": "https://www.handymade.pl/api/product-doc/01M1Y3F9H7P62BH77TW96S2TBZ",
+  "coa_date": "2026-12-19",
+  "tds_url": "https://www.handymade.pl/api/product-doc/01M1Y5WTRWE6PQNTMM045ZJZYV",
+  "tds_date": "2026-11-13",
+  "sds_url": null,
+  "sds_date": "2026-11-05",
+  "documentation_status": "SDS_TDS_COA_ARCHIVED",
+  "document_refs": {
+    "coa": "materials/documents/RM-0049/coa/9ec20093fda01cb434b2691046f5cdf526af7b05510ab56b3f22e1554fd395e3.pdf",
+    "tds": "materials/documents/RM-0049/tds/c0224241bdd16223fe4dd831694d672dd13256e761170e9e3b50e32fffc48678.pdf",
+    "sds": "materials/documents/RM-0049/sds/3d75ea5b7d2ace514e6116b668fdcee8967a60974146a78c6c89b9e5ae2a908a.pdf"
+  },
+  "notes": "INCI i lot z etykiety; pozostałe dane z dokumentów dostawcy. Dokumentacja nie stanowi zwolnienia do użycia."
+}
