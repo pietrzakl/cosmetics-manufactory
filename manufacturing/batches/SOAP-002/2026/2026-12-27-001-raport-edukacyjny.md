@@ -510,6 +510,7 @@ Paski uniwersalne dają przybliżony odczyt, zależny m.in. od skali, barwy pró
 | Data | Dni od pierwszego ważenia kostki | Masa [g] | Ubytek masy od m₀ [g] | Ubytek [%] |
 |---|---:|---:|---:|---:|
 | 30.12.2026 | 0 | **113,60** | 0,00 | 0,00 |
+| 31.12.2026 | 1 | 112,07 | 1,53 | 1,35 |
 
 Temperatury i wilgotności podczas pierwszego ważenia kostki nie podano.
 
