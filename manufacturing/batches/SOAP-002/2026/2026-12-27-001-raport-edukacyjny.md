@@ -511,6 +511,7 @@ Paski uniwersalne dają przybliżony odczyt, zależny m.in. od skali, barwy pró
 |---|---:|---:|---:|---:|
 | 30.12.2026 | 0 | **113,60** | 0,00 | 0,00 |
 | 31.12.2026 | 1 | 112,07 | 1,53 | 1,35 |
+| 01.01.2027 | 2 | 110,99 | 2,61 | 2,30 |
 
 Temperatury i wilgotności podczas pierwszego ważenia kostki nie podano.
 
